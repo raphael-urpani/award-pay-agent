@@ -43,7 +43,7 @@ flowchart TB
         G -- "passes" --> O["Result"]
         G -- "rejected twice" --> T["Template"] --> O
     end
-    C -- "all clear" --> R
+    read -- "all clear" --> decide
     classDef ai fill:#E5F26B,stroke:#0B0B0C,color:#0B0B0C
     classDef code fill:#1E1E22,stroke:#A6A6AD,color:#F4F4EF
     class E,X ai
