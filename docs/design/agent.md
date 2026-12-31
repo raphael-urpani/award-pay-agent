@@ -51,6 +51,32 @@ documents ──► 1 extraction ──► 2 parse ──► 3 checks ──► 
 
 **Limits on a run:** at most 3 rounds of questions. After that, any reason still open stays in the final result as "needs confirmation" or "can't check", and is explained.
 
+The README shows this flow as an image (`docs/assets/architecture.png` in the public repo, drawn by `src/award_agent/app/banner.py`). Its Mermaid source:
+
+```mermaid
+flowchart TB
+    subgraph read ["1. Read"]
+        direction LR
+        D["Payslip and roster<br/>PDF, scan or photo"] --> E["Extraction<br/>Claude Sonnet 5.5"]
+        E --> C["Checks C1–C8"]
+        C -- "gap or mismatch" --> Q["Question to the user<br/>up to 3 rounds"]
+        Q -- "answer" --> C
+    end
+    subgraph decide ["2. Check and explain"]
+        direction LR
+        R["Rules engine<br/>award rates"] --> V["Verdict"]
+        V --> X["Explanation<br/>Claude Sonnet 5.5"]
+        X --> G["Grounding check"]
+        G -- "passes" --> O["Result"]
+        G -- "rejected twice" --> T["Template"] --> O
+    end
+    read -- "all clear" --> decide
+    classDef ai fill:#E5F26B,stroke:#0B0B0C,color:#0B0B0C
+    classDef code fill:#1E1E22,stroke:#A6A6AD,color:#F4F4EF
+    class E,X ai
+    class C,Q,R,V,G,T code
+```
+
 ### 1.1 Why a workflow, not a free agent
 
 Version 1 is a **fixed pipeline**: code decides every step, and the LLM only extracts (step 1) and explains (step 7).

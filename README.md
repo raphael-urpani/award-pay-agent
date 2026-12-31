@@ -20,35 +20,24 @@ checks the pay against the Restaurant Industry Award 2020, line by line.
 </tr>
 </table>
 
+## Why it matters
+
+[In August 2026, Fair Work Ombudsman surprise inspections found 22 of 28
+Hobart fast food, restaurant and café businesses non-compliant, most often for
+underpaying base rates (20 businesses) and penalty rates (18); the Ombudsman
+recovered more than $129,000 for 180 workers.](https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/august-2026/20260804-hobart-fast-food-restaurants-and-cafes-inspections-results-media-release)
+The Ombudsman says it has ['consistently found fast food, restaurant and café
+employers across the nation to be at high risk of
+non-compliance'](https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/november-2026/20261113-operation-resonance-melbourne-inspections-fwo-ato-media-release).
+Penalty rates and base rates are exactly what this app checks.
+
 Not legal advice: for an official answer, use the Fair Work Ombudsman's
 [Pay and Conditions Tool](https://calculate.fairwork.gov.au). Demo mode is
 open to anyone and makes no API calls; live mode needs an access code.
 
 ## Architecture
 
-```mermaid
-flowchart TB
-    subgraph read ["1. Read"]
-        direction LR
-        D["Payslip and roster<br/>PDF, scan or photo"] --> E["Extraction<br/>Claude Sonnet 5.5"]
-        E --> C["Checks C1–C8"]
-        C -- "gap or mismatch" --> Q["Question to the user<br/>up to 3 rounds"]
-        Q -- "answer" --> C
-    end
-    subgraph decide ["2. Check and explain"]
-        direction LR
-        R["Rules engine<br/>award rates"] --> V["Verdict"]
-        V --> X["Explanation<br/>Claude Sonnet 5.5"]
-        X --> G["Grounding check"]
-        G -- "passes" --> O["Result"]
-        G -- "rejected twice" --> T["Template"] --> O
-    end
-    read -- "all clear" --> decide
-    classDef ai fill:#E5F26B,stroke:#0B0B0C,color:#0B0B0C
-    classDef code fill:#1E1E22,stroke:#A6A6AD,color:#F4F4EF
-    class E,X ai
-    class C,Q,R,V,G,T code
-```
+![The pipeline in two rows. 1. Read: payslip and roster, extraction (AI), checks C1–C8, with questions to the user on a gap or mismatch. 2. Check and explain: rules engine, verdict, explanation (AI), grounding check, then the result, or the template if rejected twice.](docs/assets/architecture.png)
 
 **Lime: the AI** (it reads and it explains). **Dark: code** (it checks,
 asks, calculates and decides). The model never calculates a rate or a total
