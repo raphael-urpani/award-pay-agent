@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3008,
+      "output_tokens": 504,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0164",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "bee16507a622",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09a-0be7-745a-9bb8-f7cdbba87962",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 1 February 2027 to 7 February 2027 against the Restaurant Industry Award 2020, and it matches the award minimum. I worked out $1261.99 as the expected gross, and you were paid a gross of $1261.99.\n\nHere is how it breaks down for a full-time Level 4 employee:\n\n- **Ordinary hours:** 28.5 hours at $29.45, which is $839.33 (cl. 18.1 and Schedule B.1.1). These were your shifts on 2, 3 and 5 February 2027.\n- **Sunday hours:** 9.5 hours at $44.18, which is $419.71. Sunday work is paid at 150% of the minimum hourly rate (cl. 24.2 and Schedule B.1.1). This was your shift on 7 February 2027.\n- **Late-night addition:** 1 addition at $2.95, which is $2.95. Monday to Friday work between 10 pm and midnight earns an extra amount for each hour or part of an hour (cl. 24.2). This applied to your shift on 3 February 2027, which finished at 10:30 pm.\n\nYou gave me your gross pay of $1,261.99, and I used it as the paid amount.\n\nI made a few assumptions:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nNothing more is needed for this pay period.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "c5276e55b200644e02f444514bd728ce",
+          "id": "msgbatch_01DWJ5zyDuSxaZVgkFWVkNBS"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpfiyzM7EM1WpKBKwxJ",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a09a-0be7-745a-9bb8-f7cc03b37a4e",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:55:28.405179Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005528",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3008,
+          "output_tokens": 504
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3008,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 504
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3008,
+    "output_tokens": 504,
+    "requests": 1
+  },
+  "user": "main"
+}

@@ -1,0 +1,72 @@
+{
+  "run_id": "20261222T234825263527Z-agent-claude-sonnet-5-5",
+  "model": "claude-sonnet-5-5",
+  "user": "main",
+  "batch": false,
+  "cases": [
+    {
+      "case_id": "DEV-0040",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "template",
+      "first_attempt_passed": false,
+      "fallback_used": true,
+      "latency_s": 6.832,
+      "cost_usd": "0.017188"
+    },
+    {
+      "case_id": "DEV-0050",
+      "outcome": "underpaid",
+      "underpayment": "321.58",
+      "expected": "underpaid",
+      "match": true,
+      "explanation_source": "template",
+      "first_attempt_passed": false,
+      "fallback_used": true,
+      "latency_s": 7.924,
+      "cost_usd": "0.024156"
+    },
+    {
+      "case_id": "DEV-0007",
+      "outcome": "underpaid",
+      "underpayment": "241.12",
+      "expected": "underpaid",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": false,
+      "fallback_used": false,
+      "latency_s": 7.048,
+      "cost_usd": "0.018500"
+    },
+    {
+      "case_id": "DEV-0015",
+      "outcome": "cant_check",
+      "underpayment": null,
+      "expected": "cant_check",
+      "match": true,
+      "explanation_source": "template",
+      "first_attempt_passed": false,
+      "fallback_used": true,
+      "latency_s": 7.833,
+      "cost_usd": "0.016834"
+    },
+    {
+      "case_id": "DEV-0097",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 3.304,
+      "cost_usd": "0.007418"
+    }
+  ],
+  "stopped": null,
+  "spent_usd": "0.084096",
+  "prompt_version": "135ee57f38ea",
+  "schema_version": "e9779ba55da8"
+}

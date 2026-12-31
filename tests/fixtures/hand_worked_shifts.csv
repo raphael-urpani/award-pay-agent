@@ -1,0 +1,23 @@
+id,date,start,finish,employment_type,level,expected_result,hours_1,rate_1,hours_2,rate_2,hours_3,rate_3,flat_additions,expected_pay
+S01,2026-08-04,09:00,14:00,full_time,Level 2,calculate,5.00,27.08,,,,,,135.40
+S02,2026-08-04,09:00,14:00,casual,Level 2,calculate,5.00,33.85,,,,,,169.25
+S03,2026-08-05,11:00,16:00,part_time,Introductory,calculate,5.00,25.74,,,,,,128.70
+S04,2026-08-06,12:00,18:00,casual,Level 6,calculate,6.00,40.16,,,,,,240.96
+S05,2026-08-08,10:00,16:00,full_time,Level 3,calculate,6.00,34.96,,,,,,209.76
+S06,2026-08-08,10:00,16:00,casual,Level 3,calculate,6.00,41.96,,,,,,251.76
+S07,2026-08-09,10:00,15:00,part_time,Level 2,calculate,5.00,40.62,,,,,,203.10
+S08,2026-10-04,10:00,15:00,casual,Level 2,calculate,5.00,40.62,,,,,,203.10
+S09,2026-08-07,18:00,23:00,full_time,Level 2,calculate,5.00,27.08,,,,,2.95,138.35
+S10,2026-08-05,20:00,23:30,casual,Level 1,calculate,3.50,33.05,,,,,5.90,121.58
+S11,2026-08-06,22:00,02:00,casual,Level 2,calculate,4.00,33.85,,,,,14.74,150.14
+S12,2026-08-08,20:00,01:00,casual,Level 2,calculate,4.00,40.62,1.00,40.62,,,,203.10
+S13,2026-08-09,21:00,01:00,part_time,Level 4,calculate,3.00,44.18,1.00,29.45,,,4.42,166.41
+S14,2026-11-03,10:00,16:00,full_time,Level 2,calculate,6.00,60.93,,,,,,365.58
+S15,2026-11-03,10:00,16:00,casual,Level 2,calculate,6.00,67.70,,,,,,406.20
+S16,2026-09-25,12:00,17:00,casual,Level 3,calculate,5.00,69.93,,,,,,349.65
+S17,2026-12-25,10:00,15:00,part_time,Level 2,calculate,5.00,60.93,,,,,,304.65
+S18,2026-12-26,10:00,15:00,casual,Level 2,calculate,5.00,67.70,,,,,,338.50
+S19,2026-12-28,10:00,15:00,casual,Level 2,calculate,5.00,67.70,,,,,,338.50
+S20,2026-06-28,10:00,15:00,casual,Level 2,cant_check,,,,,,,,
+S21,2026-08-09,10:00,15:00,casual,Level 3,calculate,5.00,48.95,,,,,,244.75
+S22,2026-08-05,22:30,23:30,casual,Level 2,cant_check,,,,,,,,

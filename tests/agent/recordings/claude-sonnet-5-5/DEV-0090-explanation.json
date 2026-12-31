@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3841,
+      "output_tokens": 492,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0090",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "8f817a5bd462",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a0bb-f5cc-77e5-a34b-0131a335ce07",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 21 to 27 September 2026 against the Restaurant Industry Award 2020, and it matches. The expected gross is $1585.21 and the paid gross is $1585.21.\n\nHere is how each part of the pay came out, with what was paid equal to what was due:\n\n- Ordinary hours: 22.5 hours at $31.30, which is $704.25 (cl. 18.1 and Schedule B.1.1).\n- Saturday hours: 7.25 hours at $39.13, which is $283.69. This is 125% of the minimum rate (cl. 24.2 and Schedule B.1.1).\n- Public holiday hours: 8.25 hours at $70.43, which is $581.05. This is 225% of the minimum rate (cl. 24.2 and Schedule B.1.1).\n- Late-night addition: 4 at $2.95, which is $11.80, for work between 10 pm and midnight Monday to Friday (cl. 24.2).\n- Early-morning addition: 1 at $4.42, which is $4.42, for the hours after midnight on your shift that started on 23 September 2026 (cl. 24.2).\n\nI made these assumptions:\n\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee, at Level 5, under the Restaurant Industry Award 2020.\n- I did not check rostering rules or overtime.\n\nNext step: Nothing more is needed for this pay period.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "a5fa2104768d3cbeb0debc15175cefb1",
+          "id": "msgbatch_01DU9i6db8fJSfzr8KgbxBWW"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHsXCv6udHTZKfPnMyt9",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a0bb-f5cc-77e5-a34b-01305d6cbf3d",
+      "state": "complete",
+      "timestamp": "2026-12-23T02:31:21.781078Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006301",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3841,
+          "output_tokens": 492
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3841,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 492
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3841,
+    "output_tokens": 492,
+    "requests": 1
+  },
+  "user": "main"
+}

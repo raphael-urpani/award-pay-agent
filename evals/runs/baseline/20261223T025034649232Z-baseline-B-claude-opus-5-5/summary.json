@@ -1,0 +1,73 @@
+{
+  "run_id": "20261223T025034649232Z-baseline-B-claude-opus-5-5",
+  "variant": "B",
+  "model": "claude-opus-5-5",
+  "cases": [
+    "DEV-0091",
+    "DEV-0097",
+    "DEV-0105",
+    "DEV-0110",
+    "DEV-0132",
+    "DEV-0004",
+    "DEV-0007",
+    "DEV-0011",
+    "DEV-0013",
+    "DEV-0016"
+  ],
+  "stopped": "DEV-0004 costs $0.47 in the batch (1,835 output tokens), over the $0.22 a case the plan allows: stopped to ask",
+  "spent_usd": "1.1063616",
+  "chunks": [
+    {
+      "cases": [
+        "DEV-0091"
+      ],
+      "batch": false,
+      "cost_usd": "0.0842752",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0097"
+      ],
+      "batch": false,
+      "cost_usd": "0.1485144",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0105"
+      ],
+      "batch": false,
+      "cost_usd": "0.0972592",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0110"
+      ],
+      "batch": false,
+      "cost_usd": "0.0703592",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0132"
+      ],
+      "batch": false,
+      "cost_usd": "0.0808472",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0004",
+        "DEV-0007",
+        "DEV-0011",
+        "DEV-0013",
+        "DEV-0016"
+      ],
+      "batch": true,
+      "cost_usd": "0.6251064",
+      "cache_hit": 0.8
+    }
+  ]
+}

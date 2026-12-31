@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9524,
+      "output_tokens": 1824,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0093",
+  "followed_up": false,
+  "latency_s": 20.144,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b7-4b0f-73af-bd10-fc25ec3c4227",
+      "duration": "PT20.139513S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"2378.88\",\"paid_gross\":\"2372.98\",\"underpayment\":\"5.90\",\"lines\":[{\"kind\":\"Ordinary hours (Mon\u2013Fri)\",\"paid_hours\":\"66.00\",\"paid_rate\":\"29.45\",\"paid_amount\":\"1943.70\",\"correct_hours\":\"66.00\",\"correct_rate\":\"29.45\",\"correct_amount\":\"1943.70\"},{\"kind\":\"Saturday\",\"paid_hours\":\"2.50\",\"paid_rate\":\"36.81\",\"paid_amount\":\"92.03\",\"correct_hours\":\"2.50\",\"correct_rate\":\"36.81\",\"correct_amount\":\"92.03\"},{\"kind\":\"Sunday\",\"paid_hours\":\"7.50\",\"paid_rate\":\"44.18\",\"paid_amount\":\"331.35\",\"correct_hours\":\"7.50\",\"correct_rate\":\"44.18\",\"correct_amount\":\"331.35\"},{\"kind\":\"Late night addition (Mon\u2013Fri 10pm\u2013midnight)\",\"paid_hours\":\"2\",\"paid_rate\":\"2.95\",\"paid_amount\":\"5.90\",\"correct_hours\":\"4\",\"correct_rate\":\"2.95\",\"correct_amount\":\"11.80\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You are a full-time Level 4 employee. From the pay guide, your minimum hourly rate is $29.45 (clause 18). The Saturday rate is $36.81, the Sunday rate is $44.18, and there is an extra $2.95 per hour or part of an hour for work between 10pm and midnight Monday to Friday (penalty rates, clause 29).\\n\\nYour timesheet shows these hours, after taking out the 30-minute meal breaks:\\n- 66 ordinary weekday hours.\\n- 2.5 hours on Saturday. This is the part of your Friday 23 October shift worked after midnight, from 12am to 2:30am.\\n- 7.5 hours on Sunday 1 November.\\n\\nYour payslip pays all of these correctly.\\n\\nThe problem is the late night addition. You worked from 10pm to midnight on two Fridays:\\n- Friday 23 October (4:30pm to 2:30am).\\n- Friday 30 October (4pm to midnight).\\n\\nThat is 4 hours in total that attract the $2.95 late night addition, which comes to $11.80. Your payslip only paid 2 hours ($5.90).\\n\\nYour minimum gross pay for the fortnight is $2,378.88. You were paid $2,372.98, so you were underpaid by $5.90.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhh86WjuLMkeRcTKMtB",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:43:02.673919Z",
+      "run_id": "01a2a5b7-4b0f-73af-bd10-fc24e3cbd920",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:43:08.950638Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0965552",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9524,
+          "output_tokens": 1824,
+          "thinking_tokens": 968
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119420,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 968,
+        "output_tokens": 1824
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9524,
+    "output_tokens": 1824,
+    "requests": 1
+  },
+  "variant": "B"
+}

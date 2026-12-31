@@ -1,0 +1,132 @@
+{
+  "answer": {
+    "expected_gross": "284.34",
+    "expected_payslip": {
+      "classification": "casual Level 2",
+      "employee_code": "EMP-0075",
+      "employer_code": "ER-10",
+      "gross": "284.34",
+      "lines": [
+        {
+          "amount": "284.34",
+          "count": null,
+          "kind": "saturday",
+          "minutes": 420,
+          "rate": "40.62"
+        }
+      ],
+      "pay_date": "2027-01-20",
+      "period_end": "2027-01-17",
+      "period_start": "2027-01-11"
+    },
+    "expected_verdict": "underpaid",
+    "paid_gross": "243.72",
+    "planted_errors": [
+      {
+        "dollar_effect": "40.62",
+        "error_type": "hours_underpaid",
+        "payslip_lines": [
+          "saturday"
+        ],
+        "shift_ids": [
+          "DEV-0075-S01"
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "284.34",
+        "pay_lines": [
+          {
+            "amount": "284.34",
+            "day_kind": "saturday",
+            "hours": "7",
+            "minutes": 420,
+            "rate": "40.62",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "saturday",
+              "employment_group": "casual",
+              "hourly": "40.62",
+              "level": "Level 2",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Saturday",
+              "penalty_fixed_id": "5095",
+              "percent": "150",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0075-S01",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "40.62"
+  },
+  "case_id": "DEV-0075",
+  "employee": {
+    "code": "EMP-0075",
+    "employment_type": "casual",
+    "level": "Level 2"
+  },
+  "employer": {
+    "code": "ER-10",
+    "name": "Synthetic Restaurant 10"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:casual",
+      "error:hours_underpaid",
+      "frequency:weekly",
+      "level:Level 2",
+      "verdict:underpaid"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-01-17",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-01-20",
+    "start": "2027-01-11"
+  },
+  "payslip": {
+    "classification": "casual Level 2",
+    "employee_code": "EMP-0075",
+    "employer_code": "ER-10",
+    "gross": "243.72",
+    "lines": [
+      {
+        "amount": "243.72",
+        "count": null,
+        "kind": "saturday",
+        "minutes": 360,
+        "rate": "40.62"
+      }
+    ],
+    "pay_date": "2027-01-20",
+    "period_end": "2027-01-17",
+    "period_start": "2027-01-11"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-01-16",
+        "finish": "14:00:00",
+        "meal_break_end": "10:15:00",
+        "meal_break_start": "09:45:00",
+        "shift_id": "DEV-0075-S01",
+        "start": "06:30:00"
+      }
+    ]
+  }
+}

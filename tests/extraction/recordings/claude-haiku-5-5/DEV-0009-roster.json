@@ -1,0 +1,78 @@
+{
+  "case_id": "DEV-0009",
+  "document": "roster",
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e56-5390-7362-a8b2-2e9a414d9a99",
+      "duration": "PT5.007536S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-haiku-5-5",
+      "model_name": "claude-haiku-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQStQsKEAgkGAI4AUIIdGhpbmtpbmcSDDTdFcjw4MyIK0xpsxoMtgLOnRi1fx25eFciIjB9eHMtOtHH8beLNa+gMzocq4B6K+LsSSBulxEc+3/3/e/yFmy5aIQ1NsaQka7kI0Iq0gocSmz211FS4Ul6eGVCIMQpzBbCCjgesBeaSgWgiYjiyDdkuEeyyZ8Wx0Hup0+QcxldCa/UjuCKIUIlImWBNPYg9rbDDLOmIWxGOIdDgUpmFDVe83cpjqKxGFcmgy4tdzxEPzqhgmO+c8J+0NbPM+AvpHLXVMDlrFF4TIYD6kD9jsBepr+LAMDZrSUkiXrcYEyUuEMzsiHmN+hVDsCLAyHF49MCe6gbLUMLuFpncSRZ3DuZx7mr2J7QpyoXv3qSIlRDKYWtb0m07mVCpo9SMSLIKG5dxZd/lY/r+jKT2qoPbT5s56+PN1t3EP+uJ93hJzcYk+39ZhJKqKq9U3jWz/LYf6/VFEn9/YB59xpG35XwNc8vYLRqSVOsHyFajDuzLAckum7OZUT8itPBkfpMDU1GKTtZs5Q4D3glkXmuLVmGhlMWUzYFfihFTz0iGvvYCtlWS6dKp5gkLA2HNjIvJZMrMxMAuZiMhFw5oOuwLFSHZP0cL1CXdID2eJcmT/ULEPWq2ETisMvyTZRJ/Myw3w2N98sFahKYHplx7vst1CLSYlKggSsxD5L+eBPAn+Zk3Dnio2S8tSn+hirctUmBO/wJ40Bg0Q6n6bInUPQ2ZnTN6QflHsJKnnrtTzoa/HdE+wJIdkRKJAPuDuJdInXhY7Ysfhk9iRwqYsfUDRRNipxLgCJFW/uNypxuZq5lV6C6uSzhdjNvT2ZGVIc1FdcPL6NrvHl5vYSEY8NGSkxWDoE0HCHpoJyz0lJmmGJ11D2ciwDoLlCgaKK6xkHEv+vBIDRgwZWvrpZKnkkyxTGbanuyCB2I/olDU8syNaHqHZ/L86NEa7TXle8HlG+BQfEwjO8Kby7rCiBZ03flt7s6zrAalfJInHm3JHUXfhemSwzJJGTNtoQ1SwcNlJ6b6ePlyeW9J0MtQLBfVwqnRQ0ksCnI+uIZCElH4BNa5cdRY3Z4fBe57rzgudpelHizrDg16j5HSDO9Ky0Hm16z+FpNG4MNeAbSwp8gjLFyN8IeqXq4VpxXpdZxXHTAACM77wk5QXyDlhm8zkYeOLaQ7GmhOI/SD6Cxw8m7xJcD02bNwF7YsmZnijiUjjPNf8Ve/4hX44UvJxqT4bLakFyOtncrGcMA0AU4JmJC0Hhpa3vtmojoQEPCfubQ//Z7osE7sTTfiKHx54a5B6BHdYWbQ3akgERFbRt/ixdQeC7c2I1GwmpveGOwjTAHmyKJ0GXggI26Rz1BYmyDOfH/MyCLD2FqPFukGpb1uJl1Gct4o2zB+HBMCT9g8td9NHzl/ZDA/gT8U4qMS5e+UWq6gIDYBZB/Mml30gQaIjH6J03N4g8ghhRVgY6cwPqFixG7cokbqulGa04bTWbsDN3r1rKBHzHebPObiwzK9JiO0PHd7eQYjWsS4ok+SLVI+wyvHH7dtA10jbT4WCwMHa97FjziI/Ku75HgEaTlxftCYp218jJNF6bhyGpVyV1vCl4kcpDZMuKVJMUyyTQ8FWrarwo5PQCW/WD+PUXqIdtc5zn9MPYV1VcWLaoXaeGvs0F29N9/HgJRXFuQXPVHL5DQmnL+xEoJiP70iydcUTgcXv0yp4tfBEBRVFayeJ7TC/HYitj6Cn9PQwyb+Qd0gm+E5pWAGm6xHqFAxnkvKytQwUTnqKkaCLUtPzf0V4eqeaT6gjk2w08j/dlkAbywf+q7WwvinIT99SFxC+eAiB1qELb+UYWVyZBIbXMUs5mEz5Abl4i9odQh1gxi9dsTDBauIli1zvPYd2Prm2uuNwqzrVgno5zbapg4rm+a/OtQ/sVGgRcbwcIl0fWvBYcYAQ=="
+        },
+        {
+          "citations": null,
+          "content": "{\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0009\"},\"classification\":{\"status\":\"read\",\"text\":\"Casual Introductory\"},\"period_start\":{\"status\":\"read\",\"text\":\"2026-08-17\"},\"period_end\":{\"status\":\"read\",\"text\":\"2026-08-23\"},\"shifts\":[{\"date\":{\"status\":\"read\",\"text\":\"2026-08-17\"},\"start\":{\"status\":\"read\",\"text\":\"11:30\"},\"finish\":{\"status\":\"read\",\"text\":\"14:30\"},\"meal_break_start\":{\"status\":\"not_shown\"},\"meal_break_end\":{\"status\":\"not_shown\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"3.00\"}},{\"date\":{\"status\":\"read\",\"text\":\"2026-08-19\"},\"start\":{\"status\":\"read\",\"text\":\"07:15\"},\"finish\":{\"status\":\"read\",\"text\":\"14:15\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"09:00\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"09:30\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"6.50\"}},{\"date\":{\"status\":\"read\",\"text\":\"2026-08-21\"},\"start\":{\"status\":\"read\",\"text\":\"16:15\"},\"finish\":{\"status\":\"read\",\"text\":\"00:00\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"20:00\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"20:30\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"7.25\"}},{\"date\":{\"status\":\"read\",\"text\":\"2026-08-22\"},\"start\":{\"status\":\"read\",\"text\":\"06:00\"},\"finish\":{\"status\":\"read\",\"text\":\"09:30\"},\"meal_break_start\":{\"status\":\"not_shown\"},\"meal_break_end\":{\"status\":\"not_shown\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"3.50\"}},{\"date\":{\"status\":\"read\",\"text\":\"2026-08-23\"},\"start\":{\"status\":\"read\",\"text\":\"10:15\"},\"finish\":{\"status\":\"read\",\"text\":\"16:45\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"13:45\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"14:15\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"6.00\"}}]}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB7BoMLxTuiuNeWmhYxN",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T12:45:51.896377Z",
+      "run_id": "01a28e56-5390-7362-a8b2-2e9972782176",
+      "state": "complete",
+      "timestamp": "2026-12-19T12:45:53.104470Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0008670",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3145,
+          "output_tokens": 1105,
+          "thinking_tokens": 377
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3145,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 377,
+        "output_tokens": 1105
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3145,
+    "output_tokens": 1105,
+    "requests": 1
+  }
+}

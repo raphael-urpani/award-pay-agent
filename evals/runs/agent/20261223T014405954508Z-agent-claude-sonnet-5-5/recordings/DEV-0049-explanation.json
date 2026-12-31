@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1714,
+      "output_tokens": 409,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0049",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "2280184a029e",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a092-0935-73fd-90bc-93c4dbccb804",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I couldn't check your pay for 6 to 12 July 2026. New award rates start from the first full pay period on or after 1 July, not from 1 July itself. Without the start date of that pay period, I can't check your July shifts. Nothing has been compared with what you were paid, so I can't say whether the $446.82 paid gross is right or wrong.\n\nI did read your three shifts as a part-time Level 2 employee: 7 July (10:30 am to 8:30 pm, with an unpaid break from 3:00 pm to 3:30 pm, so 9.5 hours worked), 8 July (8:45 am to 12:30 pm, 3.75 hours) and 9 July (11:00 am to 2:15 pm, 3.25 hours). I haven't worked out what was due for any of them.\n\nWhat would let me check it: if you can tell me the start date of your first full pay period on or after 1 July, I can check your July shifts. It's usually the start date on your first payslip after 1 July.\n\nI made these assumptions:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "5c2ead2d542956b9376e08c5ca894efb",
+          "id": "msgbatch_011pNp6aGDY4kTqk1XUedtqT"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHoze9SeSp1Wj8K38P6W",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a092-0935-73fd-90bc-93c3abaea424",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:45:35.039595Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.003759",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1714,
+          "output_tokens": 409
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1714,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 409
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1714,
+    "output_tokens": 409,
+    "requests": 1
+  },
+  "user": "main"
+}

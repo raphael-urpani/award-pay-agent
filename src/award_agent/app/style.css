@@ -1,0 +1,169 @@
+/* The front end's look (step 8b; decision 53). Colours, fonts and corner
+   radius come from .streamlit/config.toml; this adds only the grain, the
+   heading accent, the result card, the outcome badges and the buttons.
+   Nothing here is loaded from another site. */
+
+:root {
+  --ink: #0B0B0C;
+  --card: #161618;
+  --text: #F4F4EF;
+  --grey: #A6A6AD;
+  --lime: #E5F26B;
+  --lavender: #C9B8FF;
+  --line: #2C2C31;
+  --badge-correct: #7DDCB4;
+  --badge-underpaid: #FF8F80;
+  --badge-cant-check: #B9B9C2;
+  --badge-needs-confirmation: #9CC9FF;
+  --sample: #F2C879;
+}
+
+/* A subtle grain over the near-black page: an inline SVG, no file fetched.
+   Its angle brackets are percent-encoded: Streamlit drops a style holding one. */
+.stApp {
+  background-color: var(--ink);
+  background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+
+/* The main heading, with a wavy lime underline under its key word. */
+h1.hero {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  padding-bottom: 0.2rem;
+}
+.wavy {
+  text-decoration: underline wavy var(--lime);
+  text-decoration-thickness: 0.07em;
+  text-underline-offset: 0.2em;
+}
+
+/* The one handwritten accent. */
+[data-testid="stMarkdownContainer"] p.scribble {
+  font-family: "Caveat", cursive;
+  font-size: 1.7rem;
+  color: var(--lime);
+  display: inline-block;
+  line-height: 1.1;
+  transform: rotate(-2deg);
+  margin: 0.4rem 0 0.6rem;
+}
+
+/* Secondary text in grey. */
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+  color: var(--grey);
+}
+
+/* Cards: thin light borders on the card colour. */
+[class*="st-key-card-"] {
+  background: var(--card);
+  border-color: var(--line);
+}
+
+/* The result card: a soft lime glow at its foot (decoration only). */
+.st-key-card-result {
+  background:
+    radial-gradient(90% 45% at 50% 115%, rgba(229, 242, 107, 0.13), transparent 70%),
+    var(--card);
+}
+
+/* The result card's headline in big display type. */
+.st-key-card-result h3 {
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+/* Outcome badges, each its own colour (never the lime accent). */
+.badge {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+.badge-correct { background: var(--badge-correct); }
+.badge-underpaid { background: var(--badge-underpaid); }
+.badge-cant-check { background: var(--badge-cant-check); }
+.badge-needs-confirmation { background: var(--badge-needs-confirmation); }
+.sample-line { color: var(--grey); font-size: 0.85rem; margin-left: 0.2rem; }
+.badge-sample { background: var(--sample); padding: 0.15rem 0.7rem; margin-right: 0.4rem; font-size: 0.75rem; }
+
+/* Pill buttons; the main one lime with a round arrow. */
+button[data-testid^="stBaseButton-primary"] {
+  color: var(--ink);
+  font-weight: 700;
+  padding-right: 0.4rem;
+}
+button[data-testid^="stBaseButton-primary"]::after {
+  content: "\2192";
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  margin-left: 0.75rem;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--lime);
+}
+button[data-testid^="stBaseButton-secondary"] {
+  background: transparent;
+  border: 1px solid var(--line);
+}
+
+/* Choices as cards: still radios underneath, so tab and the arrow keys work.
+   The selected card, and the focused one, get the lavender outline. */
+.st-key-mode [role="radiogroup"],
+.st-key-demo_case [role="radiogroup"] {
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+}
+.st-key-mode, .st-key-mode [data-testid="stRadio"] { width: 100%; }
+.st-key-mode [role="radiogroup"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.st-key-demo_case [role="radiogroup"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 760px) {
+  .st-key-mode [role="radiogroup"],
+  .st-key-demo_case [role="radiogroup"] { grid-template-columns: 1fr; }
+}
+[role="radiogroup"] > div {
+  position: relative;
+  margin: 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  background: var(--card);
+  cursor: pointer;
+}
+.st-key-mode [role="radiogroup"] > div { padding: 1.3rem 1.4rem; }
+.st-key-mode [data-testid="stRadioOption"] p {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.st-key-demo_case [data-testid="stRadioOption"] p { font-weight: 600; }
+[data-testid="stRadioOption"] > div > div:first-child { display: none; }
+[data-testid="stRadioCaption"] { padding-left: 0; margin-top: 0.3rem; }
+/* The whole card picks the option, not only its title. */
+[data-testid="stRadioOption"]::after { content: ""; position: absolute; inset: 0; }
+[role="radiogroup"] > div[data-selected="true"] {
+  border-color: var(--lavender);
+  box-shadow: inset 0 0 0 1px var(--lavender);
+}
+[role="radiogroup"] > div:has(input:focus-visible) {
+  outline: 2px solid var(--lavender);
+  outline-offset: 3px;
+}
+:focus-visible {
+  outline: 2px solid var(--lavender) !important;
+  outline-offset: 2px;
+}
+
+/* The line table: thin rules. */
+[data-testid="stTable"] th,
+[data-testid="stTable"] td {
+  border-color: var(--line) !important;
+}

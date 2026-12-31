@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3733,
+      "output_tokens": 1197,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0072",
+  "followed_up": false,
+  "latency_s": 33.93,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5bb-cb84-7301-9c28-ea38e560ab63",
+      "duration": "PT33.92504S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"cant_check\",\"paid_gross\":\"3001.88\",\"cant_check_reasons\":[\"Part of a shift on a Monday-to-Friday public holiday falls between 10 pm and 6 am. On Monday 8 March 2027 (Labour Day) the shift ran 4:00 pm to midnight, so 10 pm to midnight was worked on the public holiday.\"],\"explanation\":\"I can't give a verdict on this payslip. On Monday 8 March 2027, which was the Labour Day public holiday, you worked from 4:00 pm to midnight. That means two hours (10 pm to midnight) fall within the late-night period on a weekday public holiday. The award's public holiday penalty rate (clause 29.2) and the Monday-to-Friday late-night addition (clause 29.4) overlap during those hours. The checking rules used here don't settle how the two combine, so this situation is treated as one that can't be checked. As a result, I haven't worked out the minimum pay due for the period or compared it with the $3,001.88 gross on your payslip. Your classification is Level 6, cook grade 5, full-time. For the rest of the period, the relevant minimum rates from the pay guide are: $32.13 an hour for ordinary weekday hours, $40.16 on Saturdays, $48.20 on Sundays and $72.29 on public holidays. Weekday work is also paid an extra $2.95 for each hour or part of an hour between 10 pm and midnight. To confirm what you were owed for the Labour Day shift, contact the Fair Work Ombudsman or use their Pay and Conditions Tool.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKi6BuMJMciS9jeqXpLV",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:47:57.703052Z",
+      "run_id": "01a2a5bb-cb84-7301-9c28-ea37ab58ea75",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:48:21.828212Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0608512",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 3733,
+          "output_tokens": 1197,
+          "thinking_tokens": 662
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 113629,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 662,
+        "output_tokens": 1197
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3733,
+    "output_tokens": 1197,
+    "requests": 1
+  },
+  "variant": "B"
+}

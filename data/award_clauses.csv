@@ -1,0 +1,11 @@
+clause,title,quote,page,source,checked_on
+11.1,Casual loading,An employer must pay a casual employee for each hour worked a loading of 25% in addition to the minimum hourly rate otherwise applicable under clause 18—Minimum rates.,14,data/raw/ma000119.pdf,2026-12-22
+11.3,Casual minimum engagement,A casual employee must be engaged and paid for at least 2 consecutive hours of work on each occasion they are required to attend work.,14,data/raw/ma000119.pdf,2026-12-22
+18.1,Adult minimum rates,An employer must pay an adult employee (other than an apprentice) the rate applicable to the employee classification specified in column 1 of Table 3—Minimum rates for ordinary hours of work,23,data/raw/ma000119.pdf,2026-12-22
+19.1,Pay period,"The employer may determine the pay period of an employee as being either weekly or fortnightly. However, the employer and an individual employee may agree to a monthly pay period.",29,data/raw/ma000119.pdf,2026-12-23
+24.2,"Penalty rates (Table 8), including the late-night and early-morning additional amounts","An employer must pay an employee as follows for hours worked by the employee during a period, or on a day, specified in Column 1 of Table 8—Penalty rates",38,data/raw/ma000119.pdf,2026-12-22
+24.3,Penalty rates not cumulative,"Where more than one penalty rate would be payable for hours worked at a particular time, the employer must pay the employee the higher of the penalty rates, but not more than one.",39,data/raw/ma000119.pdf,2026-12-22
+24.4(a),"Public holiday minimum, full-time and part-time",A full-time or part-time employee who works on a public holiday is entitled to be paid for a minimum of 4 hours’ work even if the employee works for a shorter time.,39,data/raw/ma000119.pdf,2026-12-22
+24.4(b),"Public holiday minimum, casual",A casual employee who works on a public holiday is entitled to be paid for a minimum of 2 hours’ work even if the employee works for a shorter time.,40,data/raw/ma000119.pdf,2026-12-22
+B.1.1,"Summary of ordinary and penalty rates, full-time and part-time adults",Full-time and part-time adult employees—ordinary and penalty rates,64,data/raw/ma000119.pdf,2026-12-22
+B.1.3,"Summary of ordinary and penalty rates, casual adults",Casual adult employees—ordinary and penalty rates,65,data/raw/ma000119.pdf,2026-12-22

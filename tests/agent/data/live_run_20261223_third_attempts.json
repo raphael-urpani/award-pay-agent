@@ -1,0 +1,35 @@
+{
+  "source": "evals/runs/agent/20261223T002452864813Z-agent-claude-sonnet-5-5/recordings/ (the third live explanation run, 2026-12-23, claude-sonnet-5-5, prompt c9179a6b00cf)",
+  "attempts": [
+    {
+      "case_id": "DEV-0007",
+      "attempt": 1,
+      "prompt_version": "c9179a6b00cf",
+      "text": "I checked your pay for 14 to 20 December 2026 as a casual Level 4 employee. You were underpaid by $241.12. I worked out you were due $1262.65 gross, but you were paid $1021.53.\n\nTwo lines were short:\n\n- **Ordinary hours:** You were paid for 25 hours at $29.45, which is $736.25. You were due 25 hours at $36.81, which is $920.25. Casual ordinary hours are paid at the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3). This covers your shifts on 14, 15, 16 and 17 December 2026 and leaves you $184.00 short.\n\n- **Saturday hours:** You were paid for 7.75 hours at $36.81, which is $285.28. You were due 7.75 hours at $44.18, which is $342.40. Saturday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.3). This covers your shift on 19 December 2026 and leaves you $57.12 short.\n\nTogether, the two shortfalls make up the $241.12 underpayment.\n\nI assumed the workplace is in metropolitan Melbourne, that only the meal break shown on your roster is unpaid, and that you are an adult employee under the Restaurant Industry Award 2020. I didn't check rostering rules or overtime."
+    },
+    {
+      "case_id": "DEV-0015",
+      "attempt": 1,
+      "prompt_version": "c9179a6b00cf",
+      "text": "I checked your pay for 18 to 31 January 2027, but I can't check this pay period. Your paid gross was $1134.28, and I haven't compared anything with that amount.\n\nThe problem is your shift on Tuesday 26 January 2027, from 4:00 pm to midnight. That was a public holiday, and part of the shift fell between 10 pm and 6 am. It isn't settled whether the late-night or early-morning additions are paid on top of the public holiday rate (cl. 24.2 and cl. 24.3), so I can't work out what was due for that shift. The Fair Work Ombudsman can help with that question. Once it's settled, I can check the period.\n\nFor the other four shifts, I worked out what was due as a casual at the Introductory level, at $32.18 an hour on weekdays:\n- 20 January: 6.5 hours, $209.17\n- 25 January: 3.5 hours, $112.63\n- 28 January: 6.25 hours, $201.13\n- 29 January: 4 hours, $128.72\n\nI didn't compare these with what you were paid.\n\nI assumed that:\n- the workplace is in metropolitan Melbourne;\n- only the meal break shown on the roster is unpaid;\n- you are an adult employee under the Restaurant Industry Award 2020.\n\nI didn't check rostering rules or overtime."
+    },
+    {
+      "case_id": "DEV-0040",
+      "attempt": 1,
+      "prompt_version": "c9179a6b00cf",
+      "text": "I checked your pay for 7 to 13 December 2026 as a casual employee at Level 5, and you were paid at least the award minimum. The expected gross is $1277.59 and the paid gross is $1277.59.\n\nOrdinary hours: you were paid for 22.5 hours at $39.13, which comes to $880.43. That matches what was due. Casual ordinary hours are paid at the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1 and Schedule B.1.3). These hours came from your shifts on 7, 8, 10 and 11 December 2026.\n\nSunday hours: you were paid for 7.25 hours at $54.78, which comes to $397.16. That also matches what was due. Sunday work is paid at 175% of the minimum hourly rate (cl. 24.2 and Schedule B.1.3). This was your shift on 13 December 2026.\n\nI made these assumptions:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I did not check rostering rules or overtime."
+    },
+    {
+      "case_id": "DEV-0050",
+      "attempt": 1,
+      "prompt_version": "c9179a6b00cf",
+      "text": "I checked your pay for 18 to 31 January 2027 against the Restaurant Industry Award 2020 (Level 2, full-time). You were underpaid by $321.58. I worked out $2575.56 was due, and your paid gross was $2253.98.\n\nThe shortfall is on the public holiday. 9.5 hours worked on 26 January 2027 were paid as ordinary hours at $27.08 an hour instead of $60.93. Public holiday work is paid at 225% of the minimum hourly rate (cl. 24.2, Schedule B.1.1). You were due $578.84 for those hours but were paid $257.26 for them as ordinary hours, so you are $321.58 short ($578.84 − $257.26 = $321.58).\n\nOn the ordinary hours line, you were paid for 57 hours at $27.08 ($1543.56), but only 47.5 hours were due on that line ($1286.30), under cl. 18.1 and Schedule B.1.1. The difference is those public holiday hours, which belong on the public holiday line. The public holiday line itself shows nothing paid.\n\nYour Saturday hours (9.5 hours at $33.85, $321.58), Sunday hours (9.5 hours at $40.62, $385.89) and late-night addition ($2.95) all matched what was due.\n\nI assumed:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break on the roster is unpaid.\n- You are an adult employee.\n- I didn't check rostering rules or overtime."
+    },
+    {
+      "case_id": "DEV-0097",
+      "attempt": 1,
+      "prompt_version": "c9179a6b00cf",
+      "text": "I checked your pay for 28 December 2026 to 3 January 2027 as a part-time Level 6 employee, and you were paid at least the award minimum. The expected gross pay was $602.43 and the gross pay you received was $602.43.\n\nTwo lines made up the pay:\n\n- **Ordinary hours:** 7.5 hours on 30 December 2026 at $32.13 an hour, which is $240.98. This is the minimum hourly rate for your classification (cl. 18.1 and Schedule B.1.1).\n- **Public holiday hours:** 5 hours on 1 January 2027 at $72.29 an hour, which is $361.45. Public holiday work is paid at 225% of the minimum rate (cl. 24.2 and Schedule B.1.1).\n\nBoth lines matched what was due.\n\nYou supplied one value, the finish time of your 1 January 2027 shift (shift S02), which was 9:45 pm. I used it as given.\n\nI made these assumptions:\n\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I didn't check rostering rules or overtime."
+    }
+  ]
+}

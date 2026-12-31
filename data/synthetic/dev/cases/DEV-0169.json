@@ -1,0 +1,170 @@
+{
+  "answer": {
+    "expected_gross": "321.80",
+    "expected_payslip": {
+      "classification": "casual Introductory",
+      "employee_code": "EMP-0169",
+      "employer_code": "ER-09",
+      "gross": "321.80",
+      "lines": [
+        {
+          "amount": "321.80",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 600,
+          "rate": "32.18"
+        }
+      ],
+      "pay_date": "2026-08-26",
+      "period_end": "2026-08-23",
+      "period_start": "2026-08-17"
+    },
+    "expected_verdict": "underpaid",
+    "paid_gross": "257.40",
+    "planted_errors": [
+      {
+        "dollar_effect": "64.40",
+        "error_type": "casual_loading_missing",
+        "payslip_lines": [
+          "ordinary"
+        ],
+        "shift_ids": [
+          "DEV-0169-S01",
+          "DEV-0169-S02"
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "160.90",
+        "pay_lines": [
+          {
+            "amount": "160.90",
+            "day_kind": "weekday",
+            "hours": "5",
+            "minutes": 300,
+            "rate": "32.18",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "weekday",
+              "employment_group": "casual",
+              "hourly": "32.18",
+              "level": "Introductory",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5094",
+              "percent": "125",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0169-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "160.90",
+        "pay_lines": [
+          {
+            "amount": "160.90",
+            "day_kind": "weekday",
+            "hours": "5",
+            "minutes": 300,
+            "rate": "32.18",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "weekday",
+              "employment_group": "casual",
+              "hourly": "32.18",
+              "level": "Introductory",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5094",
+              "percent": "125",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0169-S02",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "64.40"
+  },
+  "case_id": "DEV-0169",
+  "employee": {
+    "code": "EMP-0169",
+    "employment_type": "casual",
+    "level": "Introductory"
+  },
+  "employer": {
+    "code": "ER-09",
+    "name": "Synthetic Restaurant 09"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:casual",
+      "error:casual_loading_missing",
+      "frequency:weekly",
+      "level:Introductory",
+      "verdict:underpaid"
+    ]
+  },
+  "pay_period": {
+    "end": "2026-08-23",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2026-08-26",
+    "start": "2026-08-17"
+  },
+  "payslip": {
+    "classification": "casual Introductory",
+    "employee_code": "EMP-0169",
+    "employer_code": "ER-09",
+    "gross": "257.40",
+    "lines": [
+      {
+        "amount": "257.40",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 600,
+        "rate": "25.74"
+      }
+    ],
+    "pay_date": "2026-08-26",
+    "period_end": "2026-08-23",
+    "period_start": "2026-08-17"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2026-08-18",
+        "finish": "14:00:00",
+        "meal_break_end": "11:15:00",
+        "meal_break_start": "10:45:00",
+        "shift_id": "DEV-0169-S01",
+        "start": "08:30:00"
+      },
+      {
+        "date": "2026-08-21",
+        "finish": "16:00:00",
+        "meal_break_end": "15:30:00",
+        "meal_break_start": "15:00:00",
+        "shift_id": "DEV-0169-S02",
+        "start": "10:30:00"
+      }
+    ]
+  }
+}

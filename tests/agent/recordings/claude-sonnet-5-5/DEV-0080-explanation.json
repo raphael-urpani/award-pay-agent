@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2282,
+      "output_tokens": 433,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0080",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "3d2452fcdcd1",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a095-f96b-729f-9ea6-4e7e43cee7a4",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 15 to 21 March 2027 as a part-time Level 4 employee and found you were underpaid by $27.75. I worked out $552.23 was due, but $524.48 was paid.\n\nOrdinary hours on 15 March 2027: you were paid for 6 hours at $27.97, which is $167.82. Ordinary hours are paid at the minimum hourly rate for your classification, so 6 hours at $29.45 was due, which is $176.70 (cl. 18.1, Schedule B.1.1).\n\nSunday hours on 21 March 2027: you were paid for 8.5 hours at $41.96, which is $356.66. Sunday work is paid at 150% of the minimum hourly rate, so 8.5 hours at $44.18 was due, which is $375.53 (cl. 24.2, Schedule B.1.1).\n\nThe $27.75 is $8.88 short on ordinary hours plus $18.87 short on Sunday hours.\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nI did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "d622ac41c3f3748687903ff313ecc30e",
+          "id": "msgbatch_016hiS6JGP3iubntcfVsyZFm"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpLBz9Ed5w28aFcmCoD",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a095-f96b-729f-9ea6-4e7d110f8a3c",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:49:51.691909Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.004447",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2282,
+          "output_tokens": 433
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2282,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 433
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2282,
+    "output_tokens": 433,
+    "requests": 1
+  },
+  "user": "main"
+}

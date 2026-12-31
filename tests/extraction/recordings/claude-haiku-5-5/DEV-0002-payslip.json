@@ -1,0 +1,69 @@
+{
+  "case_id": "DEV-0002",
+  "document": "payslip",
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e55-ed4b-7381-a234-8f8729395d5e",
+      "duration": "PT2.333814S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-haiku-5-5",
+      "model_name": "claude-haiku-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "{\"employer_code\":{\"status\":\"read\",\"text\":\"ER-10\"},\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0002\"},\"classification\":{\"status\":\"read\",\"text\":\"Part-time Introductory\"},\"period_start\":{\"status\":\"read\",\"text\":\"2026-08-10\"},\"period_end\":{\"status\":\"read\",\"text\":\"2026-08-23\"},\"pay_date\":{\"status\":\"read\",\"text\":\"2026-08-26\"},\"frequency\":{\"status\":\"read\",\"text\":\"Fortnightly\"},\"lines\":[{\"label\":{\"status\":\"read\",\"text\":\"Ordinary hours\"},\"kind\":\"ordinary\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"27.50\"},\"rate\":{\"status\":\"read\",\"text\":\"$25.74\"},\"amount\":{\"status\":\"read\",\"text\":\"$707.85\"}},{\"label\":{\"status\":\"read\",\"text\":\"Saturday\"},\"kind\":\"saturday\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"7.25\"},\"rate\":{\"status\":\"read\",\"text\":\"$32.18\"},\"amount\":{\"status\":\"read\",\"text\":\"$233.31\"}},{\"label\":{\"status\":\"read\",\"text\":\"Sunday\"},\"kind\":\"sunday\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"6.00\"},\"rate\":{\"status\":\"read\",\"text\":\"$38.61\"},\"amount\":{\"status\":\"read\",\"text\":\"$231.66\"}},{\"label\":{\"status\":\"read\",\"text\":\"Late night addition\"},\"kind\":\"late_night\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"3\"},\"rate\":{\"status\":\"read\",\"text\":\"$2.95\"},\"amount\":{\"status\":\"read\",\"text\":\"$8.85\"}}],\"gross\":{\"status\":\"read\",\"text\":\"$1,181.67\"}}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB79sN8e65UoEDpc2V45",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T12:45:25.714364Z",
+      "run_id": "01a28e55-ed4b-7381-a234-8f86185bc850",
+      "state": "complete",
+      "timestamp": "2026-12-19T12:45:26.309144Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0006446",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3516,
+          "output_tokens": 586
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3516,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 586
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3516,
+    "output_tokens": 586,
+    "requests": 1
+  }
+}

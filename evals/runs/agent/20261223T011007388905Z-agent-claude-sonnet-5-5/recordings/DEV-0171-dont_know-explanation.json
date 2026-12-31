@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1149,
+      "output_tokens": 269,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0171",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "b60fccd052eb",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "16c085fc1945",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a073-713d-7065-a06c-fe73a2daa146",
+      "duration": "PT2.685731S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I couldn't finish checking this pay yet. For the pay period 24 May 2027 to 30 May 2027, I couldn't read the gross pay on your payslip, so I have nothing to compare the correct pay against.\n\nTo check it, I need the gross pay amount for that period. You could re-upload a clearer copy of the payslip or tell me the gross figure shown on it. Once I have that, I can work out what was due and compare it with what you were paid.\n\nFor now, I've assumed the following:\n- You're a full-time adult employee at Level 1 under the Restaurant Industry Award 2020.\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- I'm not checking rostering rules or overtime.\n\nIf any of those are wrong, let me know, because they could change the result.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHmRSHQmbyPKPKzkH6fu",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:10:49.918924Z",
+      "run_id": "01a2a073-713d-7065-a06c-fe7236bca8b7",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:10:52.604492Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.004988",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1149,
+          "output_tokens": 269
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1149,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 269
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1149,
+    "output_tokens": 269,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

@@ -1,0 +1,49 @@
+# The front end's look and local-only settings (step 8b; decision 53).
+# Streamlit reads this from the folder it runs in: scripts/run_app.py runs it
+# from the repo root. Fonts are served from src/award_agent/app/static/.
+
+[server]
+enableStaticServing = true
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#E5F26B"
+backgroundColor = "#0B0B0C"
+secondaryBackgroundColor = "#161618"
+textColor = "#F4F4EF"
+linkColor = "#C9B8FF"
+linkUnderline = true
+borderColor = "#2C2C31"
+showWidgetBorder = true
+grayTextColor = "#D9D9DF"
+grayBackgroundColor = "#2A2A30"
+baseRadius = "1.25rem"
+buttonRadius = "full"
+font = "Inter, sans-serif"
+headingFont = "Unbounded, sans-serif"
+headingFontWeights = [800, 800, 700, 700, 600, 600]
+
+[[theme.fontFaces]]
+family = "Unbounded"
+url = "app/static/fonts/unbounded/Unbounded-Variable.ttf"
+weight = "200 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter/Inter-Variable.ttf"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Caveat"
+url = "app/static/fonts/caveat/Caveat-Variable.ttf"
+weight = "400 700"
+style = "normal"

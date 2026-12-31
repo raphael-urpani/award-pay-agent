@@ -1,0 +1,175 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 7612,
+      "output_tokens": 798,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 8446,
+      "output_tokens": 2208,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0097",
+  "followed_up": true,
+  "latency_s": 264.421,
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "8626b3433112",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a60e-7379-7776-a0bd-503ac50dba08",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSxAoKEAgkGAI4AUIIdGhpbmtpbmcSDAKYRe/9+Uj2aCNlOhoM5eEG3VACaKgoqXTfIjCM9C3eplDM3QCQN98fkWgFklf4LArf3PZpRXQwfpQTMHNrMfMFM5//C0LQIhd12Ocq4QnDpqBP3CLvPNrHZSSxtGqpRz55TsnUJdQHdKMfUeOpnO18bG/F40VS7VBC0Mkdr0qi/F61jJLX9q9AJULtnGbBz8wtI8iAO95/Hxm1eJV8csAPrJzg/TZLy5NwQvViJa5vtgpDBvNmoPKkrR/lkq1im/xlco5nqgqIcSRez+28aW7AIQQmosxjuNCfl+dqBaeqAtTgez6MQbpO9HXu0+QVUy2/XrD3/8P/Y2lGcJ5TqrZfJpfw64cR6fdBEBJBfOQz4eLHJgJCqK4ht4BTu5wCXuLhH4mnMSyZ5dupV7C/axe7TTIcaLUzbXhbkcISGANbYPVIlp4iPP877kwcSJZi4yWVuiqRmiEJDHkWbhkwWWST1HvGrqR+0V6Y+y7spuNJk8XEkXyv3UOkZnHnSA9kNvOQk1LVs3C9mZ5CyZENYP1bQ4KkGmKOYFfZ3xlybTUI+EW/jyR9S6BzLgrJTcgFrOLXYEhrm1y/zF1MHqTFFwIUv+o4OpoS0q7xyNFDhysjINdnuuZ5l3IvFtOyEn2hf5G7xjEYkUj/GcWkFOKxXL91g3izREz3gU2hKW1DHRSQJi3V9t9pciiZWUEjPqETrB68pBjTGeFLg+EbFqxzY7CHbe3NRmjW0KfbeOGBgPuDUk+c1P6c2774CYX2H9XkjpnM4hoJMhkAnNNhQyauMzjz+pRrYAEN86vvTTmDEx1YuQOdJSnxbTPGhnbkWNQ+hokjUbGwOdCQ8YGuB3V7p/4wpxtyS5QX4IB8HReCzX1F7NkKAYvcRzsfKYIRvmYnqFwWZ9Fs3b3Vd8lA1RNMnJjLPzIfb8tZiU3EOWxFxfoaKOTXJpH1NpYRag2J3wMu2Sg9JexIATsLZk9DYVKjUPEibZjGXD3LtUm83V1fkPdX06SIa4rHvvhTG5vfLihCUdXmfm7AIC/IalUicz4OPn+Vs/DgL2NdA1EmBkSQLFjoMFcmXON7rMelShYXQ0CL89lV5PBpuJdlhLWmiOP2GI6IU/S5ozureQWKfb32GWDYFuCpOQ8mCSiAVhAB6++3H1B0cBOVkCvwbpPz8Hs/XWJVm0zJ4S+k77AlOxnHH5RzLdmuqRuHQdOCA39v+agARkul3mvN1hh3kbdvMIBZ9nN6t/RkANNY4f0HQDtEJd3+eOfhNIQubeZDyhYIwxe56xv0Ss+A9XHXqnSQjXeJZG/TYC/jB8/G9cLBvy1W1ePPdyZqy7SKgNBxdqK2moEJzA6roUXmyxOpKNBevwqigW3xxESSQ1moNMEmcizlcki3CQ//9UfwMLbRO/WR2ZFgrbh65lKZnmdcSSO+/x0Isxf4/BMZduW7CWA2as5zKZsJ1hXBLbEHNoXCbmtbX40xANKLebvrlXK8fhNAbXJ+ydj3yvyxNZaSXo5LLYu/z9j2WMFUDYqOjkmqK1L3uH2HhrT3Z+kiH+0OLwk3kNHgFJjE2rsPQNEoP4BueD1g0i8JgD9VEF9vUMzia/Ky9KssO68Jgx0IG7ZzgKeiLibMrfbafGcYzpYCMxbrl3Un8S594151C3UFCEYX7LXgF2oecJikny5dXqUmj7kWC+XYdNvwllmMtWVIyzzdNP/vDe1ld5Bh558n65nv/+THsJMT1Si/jeGL8qlRJ9zGBOFvE2GqWWcxsnhQWBioo0LyIXMKGAE="
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"need_information\",\"missing_information\":[{\"field\":\"Friday 1 January 2027 shift finish time\",\"reason\":\"The roster shows a 4:15 pm start and a 7:45 pm to 8:15 pm break, but the finish time is blank or unreadable. Without it I can't work out the hours worked on the New Year's Day public holiday. I also can't tell whether the shift ran past 10 pm, which would make it a public-holiday shift I can't check.\"}],\"explanation\":\"I can't give a verdict yet because the roster doesn't show when your shift ended on Friday 1 January 2027, which was New Year's Day, a public holiday. Wednesday 30 December looks consistent with your payslip. You worked 9:30 am to 5:30 pm with a 30 minute unpaid break, which is 7.5 hours, and the payslip shows 7.5 ordinary hours. The public holiday shift is different. Under the award's public holiday clause (clause 29 and the penalty rates in clause 28), the hours you worked on the holiday must be paid at the public holiday rate. The payslip shows 5.00 hours at $72.29, but I can't confirm the 5 hours because the finish time is missing. If the shift ran past 10 pm, the check can't be done at all under the rules I'm working to. Please provide the finish time for the Friday 1 January shift, for example from the original roster or timesheet, and I'll complete the check.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "b8d7589a3664eef43504ccf590fad694",
+          "id": "msgbatch_01BRE6g7VweGKYbyS1es6AFR"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKpznvAU9SoRQZzLV8XB",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a60e-7379-7776-a0bd-50397bf9dc19",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:20:48.294981Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.011602",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 7612,
+          "output_tokens": 798,
+          "thinking_tokens": 325
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 7612,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 325,
+        "output_tokens": 798
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a60e-7379-7776-a0bd-503ac50dba08",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"602.43\",\"paid_gross\":\"602.43\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours, Wed 30 Dec 2026 (9:30 am to 5:30 pm, less 30 min break)\",\"paid_hours\":\"7.50\",\"paid_rate\":\"32.13\",\"paid_amount\":\"240.98\",\"correct_hours\":\"7.50\",\"correct_rate\":\"32.13\",\"correct_amount\":\"240.98\"},{\"kind\":\"Public holiday, Fri 1 Jan 2027 (4:15 pm to 9:45 pm, less 30 min break)\",\"paid_hours\":\"5.00\",\"paid_rate\":\"72.29\",\"paid_amount\":\"361.45\",\"correct_hours\":\"5.00\",\"correct_rate\":\"72.29\",\"correct_amount\":\"361.45\"}],\"explanation\":\"Your pay looks correct. You worked two shifts in this pay period. Monday 28 December (Boxing Day) was a public holiday, but you were off, so nothing is owed for it. On Wednesday 30 December you worked 9:30 am to 5:30 pm with a 30 minute unpaid meal break, which is 7.5 hours. That is an ordinary weekday daytime shift with no penalty, paid at the Level 6 rate of $32.13 an hour (clause 14 and the rates in Schedule B). 7.5 x $32.13 = $240.98, which matches your payslip. On Friday 1 January 2027 (New Year's Day) you worked 4:15 pm to 9:45 pm with a 30 minute unpaid break, which is 5 hours. The shift finished before 10 pm. Under the public holiday provisions (clause 29 and the penalty rates in clause 28), work on a public holiday is paid at 225% of the ordinary rate. $32.13 x 225% = $72.29 an hour, and 5 x $72.29 = $361.45, which matches your payslip. The total minimum due is $240.98 + $361.45 = $602.43. Your payslip gross pay is $602.43, so you were paid the full minimum. I have taken the $32.13 Level 6 base rate on your payslip as the correct award rate. I did not check it independently.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "17947584488335a62a416563c7809552",
+          "id": "msgbatch_01LRSYrw4ts5wYd9L3v51Lca"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKqD9VFT9yUvmRpcZHXd",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a610-cbaf-76b2-b8f9-df17eae7db24",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:22:39.054626Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.019486",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 8446,
+          "output_tokens": 2208,
+          "thinking_tokens": 1470
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 8446,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1470,
+        "output_tokens": 2208
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 16058,
+    "output_tokens": 3006,
+    "requests": 2
+  },
+  "variant": "A"
+}

@@ -1,0 +1,188 @@
+{
+  "classification": {
+    "reason": null,
+    "status": "printed",
+    "text": "Level 4 (Full-time)"
+  },
+  "document": "roster",
+  "employee_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "EMP-0018"
+  },
+  "format": "pdf",
+  "gaps": [],
+  "layout": "B",
+  "period_end": {
+    "reason": null,
+    "status": "printed",
+    "text": "20 Dec 2026"
+  },
+  "period_start": {
+    "reason": null,
+    "status": "printed",
+    "text": "14 Dec 2026"
+  },
+  "shifts": [
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "Tue 15 Dec"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "5:15 pm"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "12:45 pm"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "12:15 pm"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "9:15 am"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "Thu 17 Dec"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "1:15 pm"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "8:45 am"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "8:15 am"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "6:00 am"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "Fri 18 Dec"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "4:45 pm"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "12:45 pm"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "12:15 pm"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "8:45 am"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "Sat 19 Dec"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "5:30 pm"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "2:15 pm"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1:45 pm"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "9:30 am"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "Sun 20 Dec"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "7:45 pm"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "3:00 pm"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "2:30 pm"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "10:30 am"
+      }
+    }
+  ]
+}

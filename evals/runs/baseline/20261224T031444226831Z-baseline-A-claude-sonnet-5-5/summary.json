@@ -1,0 +1,113 @@
+{
+  "run_id": "20261224T031444226831Z-baseline-A-claude-sonnet-5-5",
+  "variant": "A",
+  "model": "claude-sonnet-5-5",
+  "cases": [
+    "DEV-0014",
+    "DEV-0032",
+    "DEV-0036",
+    "DEV-0040",
+    "DEV-0057",
+    "DEV-0091",
+    "DEV-0097",
+    "DEV-0105",
+    "DEV-0110",
+    "DEV-0132",
+    "DEV-0004",
+    "DEV-0007",
+    "DEV-0011",
+    "DEV-0013",
+    "DEV-0016",
+    "DEV-0019",
+    "DEV-0023",
+    "DEV-0027",
+    "DEV-0029",
+    "DEV-0037",
+    "DEV-0043",
+    "DEV-0046",
+    "DEV-0050",
+    "DEV-0059",
+    "DEV-0063",
+    "DEV-0065",
+    "DEV-0095",
+    "DEV-0015",
+    "DEV-0049",
+    "DEV-0054"
+  ],
+  "stopped": null,
+  "spent_usd": "0.749367",
+  "chunks": [
+    {
+      "cases": [
+        "DEV-0014",
+        "DEV-0032",
+        "DEV-0036",
+        "DEV-0040",
+        "DEV-0057"
+      ],
+      "batch": true,
+      "cost_usd": "0.174522",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0091",
+        "DEV-0097",
+        "DEV-0105",
+        "DEV-0110",
+        "DEV-0132"
+      ],
+      "batch": true,
+      "cost_usd": "0.127361",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0004",
+        "DEV-0007",
+        "DEV-0011",
+        "DEV-0013",
+        "DEV-0016"
+      ],
+      "batch": true,
+      "cost_usd": "0.109337",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0019",
+        "DEV-0023",
+        "DEV-0027",
+        "DEV-0029",
+        "DEV-0037"
+      ],
+      "batch": true,
+      "cost_usd": "0.111639",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0043",
+        "DEV-0046",
+        "DEV-0050",
+        "DEV-0059",
+        "DEV-0063"
+      ],
+      "batch": true,
+      "cost_usd": "0.124222",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0065",
+        "DEV-0095",
+        "DEV-0015",
+        "DEV-0049",
+        "DEV-0054"
+      ],
+      "batch": true,
+      "cost_usd": "0.102286",
+      "cache_hit": null
+    }
+  ]
+}

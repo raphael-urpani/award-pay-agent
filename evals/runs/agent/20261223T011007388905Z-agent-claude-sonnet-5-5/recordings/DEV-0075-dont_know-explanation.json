@@ -1,0 +1,151 @@
+{
+  "attempts": 2,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1147,
+      "output_tokens": 277,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1188,
+      "output_tokens": 261,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0075",
+  "failures": [
+    "contradicts the headline: paid correctly",
+    "contradicts the headline: paid correctly"
+  ],
+  "fallback_used": true,
+  "input_hash": "bca43203c3d4",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "16c085fc1945",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a073-04df-73a1-8361-e433fbf7eafb",
+      "duration": "PT3.264319S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I couldn't finish checking your pay for 11 to 17 January 2027. Your payslip doesn't show the gross pay, so I have nothing to compare the correct amount against. I haven't worked out whether you were paid correctly.\n\nIf you can find the gross pay figure, I can check it. It's usually on the payslip as \"gross pay\" or \"total earnings\" before tax. If it's missing from this payslip, another payslip for the same period or a pay summary from your employer might show it.\n\nI based the check on a few assumptions:\n\n- You're an adult casual employee at Level 2 under the Restaurant Industry Award 2020.\n- Your workplace is in metropolitan Melbourne.\n- Only the meal break shown on your roster is unpaid.\n- I don't check rostering rules or overtime.\n\nIf any of these are wrong, tell me, because they could change the result.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHmPPgq9DeikSdMyogSM",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:10:22.177338Z",
+      "run_id": "01a2a073-04df-73a1-8361-e4328db61c97",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:10:25.441522Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005064",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1147,
+          "output_tokens": 277
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1147,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 277
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a073-11a4-7140-81a3-4851dabb1cfc",
+      "duration": "PT2.712243S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't tell yet whether you were paid correctly, because I need one more detail. Your payslip doesn't show the gross pay for the pay period from 11 January 2027 to 17 January 2027, so I have nothing to compare the expected pay against.\n\nIf you can give me the gross pay figure from your payslip, I can check it against what you were due as a casual employee at Level 2. It is usually shown near the top or in the totals section of the payslip, before tax is taken out.\n\nSo far I have assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I haven't checked rostering rules or overtime.\n\nOnce I have the gross pay, I can complete the check.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHmPdnerxBgizzGqDTFg",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:10:25.447311Z",
+      "run_id": "01a2a073-11a4-7140-81a3-48503ebd9ad4",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:10:28.159440Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.004986",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1188,
+          "output_tokens": 261
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1188,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 261
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "template",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2335,
+    "output_tokens": 538,
+    "requests": 2
+  },
+  "user": "dont-know"
+}

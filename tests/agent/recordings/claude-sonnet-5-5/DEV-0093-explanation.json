@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4444,
+      "output_tokens": 450,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0093",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "edd6ce88251b",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a095-f977-779f-a72f-7d15991c896c",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 19 October to 1 November 2026 against the Restaurant Industry Award 2020, and you were underpaid by $5.90.\n\nThe whole $5.90 shortfall is on the late-night addition. You were paid for 2 late-night additions at $2.95 each, which is $5.90. I found 4 were due at $2.95 each, which is $11.80. Monday to Friday work between 10 pm and midnight earns an extra amount for each hour or part of an hour (cl. 24.2). The shifts affected are 23 October 2026 and 30 October 2026.\n\nThe other lines matched what was due:\n- Ordinary hours: 66 hours at $29.45, which is $1,943.70 (cl. 18.1).\n- Saturday hours: 2.5 hours at $36.81, which is $92.03 (cl. 24.2).\n- Sunday hours: 7.5 hours at $44.18, which is $331.35 (cl. 24.2).\n\nThe expected gross was $2378.88 and the paid gross was $2372.98.\n\nI assumed the workplace is in metropolitan Melbourne, that only the meal break shown on the roster is unpaid, and that you are an adult employee under the Restaurant Industry Award 2020. I didn't check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "3262177735eda7031023958483a0c03a",
+          "id": "msgbatch_016hiS6JGP3iubntcfVsyZFm"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpLC2d1oHpruskRL2Tt",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a095-f977-779f-a72f-7d14ccbe65d4",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:49:51.696333Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006694",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4444,
+          "output_tokens": 450
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4444,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 450
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4444,
+    "output_tokens": 450,
+    "requests": 1
+  },
+  "user": "main"
+}

@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1259,
+      "output_tokens": 225,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0097",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "0369f3d33c62",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09f-8c8f-70c8-a9a4-39f8f31a1951",
+      "duration": "PT2.232304S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't finish checking this pay yet. Your roster doesn't show the finish time of your shift on Friday 1 January 2027, so I can't work out what you were due for the pay period from 28 December 2026 to 3 January 2027. Your paid gross for that period was $602.43.\n\nIf you can tell me the finish time of your shift on Friday 1 January 2027, I can finish the check.\n\nSo far I've assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult part-time employee at Level 6 under the Restaurant Industry Award 2020.\n\nI don't check rostering rules or overtime.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHq6WKvoZcMG8NjhmyaU",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:59:00.497401Z",
+      "run_id": "01a2a09f-8c8f-70c8-a9a4-39f70ef8e714",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:59:02.729669Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.004768",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1259,
+          "output_tokens": 225
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1259,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 225
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1259,
+    "output_tokens": 225,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

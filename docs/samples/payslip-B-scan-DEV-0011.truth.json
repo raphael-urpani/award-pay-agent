@@ -1,0 +1,96 @@
+{
+  "classification": {
+    "reason": null,
+    "status": "printed",
+    "text": "Level 2 (Part-time)"
+  },
+  "document": "payslip",
+  "employee_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "EMP-0011"
+  },
+  "employer_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "ER-12"
+  },
+  "format": "scan",
+  "frequency": {
+    "reason": "layout",
+    "status": "missing",
+    "text": null
+  },
+  "gaps": [],
+  "gross": {
+    "reason": null,
+    "status": "printed",
+    "text": "405.33"
+  },
+  "layout": "B",
+  "lines": [
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "399.43"
+      },
+      "component": "full",
+      "kind": "ordinary",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Base rate"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "14:45"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "27.0800"
+      }
+    },
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "5.90"
+      },
+      "component": "full",
+      "kind": "late_night",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Late night penalty"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "2"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "2.9500"
+      }
+    }
+  ],
+  "pay_date": {
+    "reason": null,
+    "status": "printed",
+    "text": "23/06/2027"
+  },
+  "period_end": {
+    "reason": null,
+    "status": "printed",
+    "text": "20/06/2027"
+  },
+  "period_start": {
+    "reason": null,
+    "status": "printed",
+    "text": "14/06/2027"
+  }
+}

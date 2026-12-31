@@ -1,0 +1,413 @@
+{
+  "answer": {
+    "expected_gross": "1705.86",
+    "expected_payslip": {
+      "classification": "part_time Level 5",
+      "employee_code": "EMP-0101",
+      "employer_code": "ER-07",
+      "gross": "1705.86",
+      "lines": [
+        {
+          "amount": "1118.98",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 2145,
+          "rate": "31.30"
+        },
+        {
+          "amount": "586.88",
+          "count": null,
+          "kind": "sunday",
+          "minutes": 750,
+          "rate": "46.95"
+        }
+      ],
+      "pay_date": "2027-05-19",
+      "period_end": "2027-05-16",
+      "period_start": "2027-05-03"
+    },
+    "expected_verdict": "underpaid",
+    "paid_gross": "1605.09",
+    "planted_errors": [
+      {
+        "dollar_effect": "100.77",
+        "error_type": "wrong_level",
+        "payslip_lines": [
+          "ordinary",
+          "sunday"
+        ],
+        "shift_ids": [
+          "DEV-0101-S01",
+          "DEV-0101-S02",
+          "DEV-0101-S03",
+          "DEV-0101-S04",
+          "DEV-0101-S05",
+          "DEV-0101-S06",
+          "DEV-0101-S07",
+          "DEV-0101-S08"
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "258.23",
+        "pay_lines": [
+          {
+            "amount": "258.225",
+            "day_kind": "weekday",
+            "hours": "8.25",
+            "minutes": 495,
+            "rate": "31.30",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "31.30",
+              "level": "Level 5",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0101-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "93.90",
+        "pay_lines": [
+          {
+            "amount": "93.90",
+            "day_kind": "weekday",
+            "hours": "3",
+            "minutes": 180,
+            "rate": "31.30",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "31.30",
+              "level": "Level 5",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0101-S02",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "125.20",
+        "pay_lines": [
+          {
+            "amount": "125.20",
+            "day_kind": "weekday",
+            "hours": "4",
+            "minutes": 240,
+            "rate": "31.30",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "31.30",
+              "level": "Level 5",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0101-S03",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "352.13",
+        "pay_lines": [
+          {
+            "amount": "352.125",
+            "day_kind": "sunday",
+            "hours": "7.5",
+            "minutes": 450,
+            "rate": "46.95",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "sunday",
+              "employment_group": "ft_pt",
+              "hourly": "46.95",
+              "level": "Level 5",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Sunday",
+              "penalty_fixed_id": "5085",
+              "percent": "150",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0101-S04",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "219.10",
+        "pay_lines": [
+          {
+            "amount": "219.10",
+            "day_kind": "weekday",
+            "hours": "7",
+            "minutes": 420,
+            "rate": "31.30",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "31.30",
+              "level": "Level 5",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0101-S05",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "164.33",
+        "pay_lines": [
+          {
+            "amount": "164.325",
+            "day_kind": "weekday",
+            "hours": "5.25",
+            "minutes": 315,
+            "rate": "31.30",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "31.30",
+              "level": "Level 5",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0101-S06",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "258.23",
+        "pay_lines": [
+          {
+            "amount": "258.225",
+            "day_kind": "weekday",
+            "hours": "8.25",
+            "minutes": 495,
+            "rate": "31.30",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "31.30",
+              "level": "Level 5",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0101-S07",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "234.75",
+        "pay_lines": [
+          {
+            "amount": "234.75",
+            "day_kind": "sunday",
+            "hours": "5",
+            "minutes": 300,
+            "rate": "46.95",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "sunday",
+              "employment_group": "ft_pt",
+              "hourly": "46.95",
+              "level": "Level 5",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Sunday",
+              "penalty_fixed_id": "5085",
+              "percent": "150",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0101-S08",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "100.77"
+  },
+  "case_id": "DEV-0101",
+  "employee": {
+    "code": "EMP-0101",
+    "employment_type": "part_time",
+    "level": "Level 5"
+  },
+  "employer": {
+    "code": "ER-07",
+    "name": "Synthetic Restaurant 07"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:part_time",
+      "error:wrong_level",
+      "frequency:fortnightly",
+      "level:Level 5",
+      "verdict:underpaid"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-05-16",
+    "first_full_pay_period_start": null,
+    "frequency": "fortnightly",
+    "pay_date": "2027-05-19",
+    "start": "2027-05-03"
+  },
+  "payslip": {
+    "classification": "part_time Level 5",
+    "employee_code": "EMP-0101",
+    "employer_code": "ER-07",
+    "gross": "1605.09",
+    "lines": [
+      {
+        "amount": "1052.84",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 2145,
+        "rate": "29.45"
+      },
+      {
+        "amount": "552.25",
+        "count": null,
+        "kind": "sunday",
+        "minutes": 750,
+        "rate": "44.18"
+      }
+    ],
+    "pay_date": "2027-05-19",
+    "period_end": "2027-05-16",
+    "period_start": "2027-05-03"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-05-05",
+        "finish": "21:30:00",
+        "meal_break_end": "17:45:00",
+        "meal_break_start": "17:15:00",
+        "shift_id": "DEV-0101-S01",
+        "start": "12:45:00"
+      },
+      {
+        "date": "2027-05-06",
+        "finish": "19:30:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0101-S02",
+        "start": "16:30:00"
+      },
+      {
+        "date": "2027-05-07",
+        "finish": "12:30:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0101-S03",
+        "start": "08:30:00"
+      },
+      {
+        "date": "2027-05-09",
+        "finish": "19:15:00",
+        "meal_break_end": "16:00:00",
+        "meal_break_start": "15:30:00",
+        "shift_id": "DEV-0101-S04",
+        "start": "11:15:00"
+      },
+      {
+        "date": "2027-05-12",
+        "finish": "18:45:00",
+        "meal_break_end": "14:00:00",
+        "meal_break_start": "13:30:00",
+        "shift_id": "DEV-0101-S05",
+        "start": "11:15:00"
+      },
+      {
+        "date": "2027-05-13",
+        "finish": "12:15:00",
+        "meal_break_end": "10:15:00",
+        "meal_break_start": "09:45:00",
+        "shift_id": "DEV-0101-S06",
+        "start": "06:30:00"
+      },
+      {
+        "date": "2027-05-14",
+        "finish": "15:15:00",
+        "meal_break_end": "11:30:00",
+        "meal_break_start": "11:00:00",
+        "shift_id": "DEV-0101-S07",
+        "start": "06:30:00"
+      },
+      {
+        "date": "2027-05-16",
+        "finish": "17:00:00",
+        "meal_break_end": "14:15:00",
+        "meal_break_start": "13:45:00",
+        "shift_id": "DEV-0101-S08",
+        "start": "11:30:00"
+      }
+    ]
+  }
+}

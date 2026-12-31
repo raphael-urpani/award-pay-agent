@@ -1,0 +1,120 @@
+{
+  "answer": {
+    "expected_gross": "247.88",
+    "expected_payslip": {
+      "classification": "casual Level 1",
+      "employee_code": "EMP-0185",
+      "employer_code": "ER-07",
+      "gross": "247.88",
+      "lines": [
+        {
+          "amount": "247.88",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 450,
+          "rate": "33.05"
+        }
+      ],
+      "pay_date": "2027-01-27",
+      "period_end": "2027-01-24",
+      "period_start": "2027-01-18"
+    },
+    "expected_verdict": "correct",
+    "paid_gross": "247.88",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "247.88",
+        "pay_lines": [
+          {
+            "amount": "247.875",
+            "day_kind": "weekday",
+            "hours": "7.5",
+            "minutes": 450,
+            "rate": "33.05",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "weekday",
+              "employment_group": "casual",
+              "hourly": "33.05",
+              "level": "Level 1",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5094",
+              "percent": "125",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0185-S01",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "0.00"
+  },
+  "case_id": "DEV-0185",
+  "employee": {
+    "code": "EMP-0185",
+    "employment_type": "casual",
+    "level": "Level 1"
+  },
+  "employer": {
+    "code": "ER-07",
+    "name": "Synthetic Restaurant 07"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:casual",
+      "frequency:weekly",
+      "level:Level 1",
+      "verdict:correct"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-01-24",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-01-27",
+    "start": "2027-01-18"
+  },
+  "payslip": {
+    "classification": "casual Level 1",
+    "employee_code": "EMP-0185",
+    "employer_code": "ER-07",
+    "gross": "247.88",
+    "lines": [
+      {
+        "amount": "247.88",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 450,
+        "rate": "33.05"
+      }
+    ],
+    "pay_date": "2027-01-27",
+    "period_end": "2027-01-24",
+    "period_start": "2027-01-18"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-01-18",
+        "finish": "19:00:00",
+        "meal_break_end": "14:00:00",
+        "meal_break_start": "13:30:00",
+        "shift_id": "DEV-0185-S01",
+        "start": "11:00:00"
+      }
+    ]
+  }
+}

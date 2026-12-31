@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5823,
+      "output_tokens": 772,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0140",
+  "followed_up": false,
+  "latency_s": 16.786,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5bc-5014-71da-ab76-133c021081e8",
+      "duration": "PT16.78026S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQS+gcKEAgkGAI4AUIIdGhpbmtpbmcSDPlrQztwiSxA12HstBoM5WTumt7o00ZbvvkvIjDW3si1/GHATLoapvHosx1yCx3lMOOcczxIYVoyvTVoxFTmPrlV9EqXOICMY2i4QUAqlwfxezz43N53AXg09SnRy5WpuIlJozUIrOy1RL0OtloINSk2A0y8w0jpJf4A/9mJfYB16uuI0WFlhcY/ScZb0Zyt+dCU2iHA8e2EfPQhhJxLKFOwYJC2vbS1/z9iGXCkLLmIDAOI5dPYjGLG4rPW4bNHXoVU0Sd1CrS+lRTw85Il7fkzvTMC72FVRZswkMlaETD+i2jtLOqFDhJX45jyl7qjgWG71xwqIGNHTwIdHWQYb0IdPe0o3lPycWMtte20eZwExXoGXjO4oB9myeowOd1y3fyUxYODngLit1Y4pH+lrOnKIIF5xDZHjkvJoN+/WTM8e067Gh5jVkNPvIINVNgLv+tqY+/68535ue0nnXtuyrBSVW9ZMCcB6cGAfOX5ENUas1G86BZaaDa5lmsDLS33GKDHKc0Co0IECoxxDW5Qc6swn+Or3G75Su4Cp27Pymu7ONpJoao70p7qb2jJUj0C5a1LEOfPYHhHgp61nCoW5dPSvzzTDnGhoiVNhTvfNML68rqSishfhz/PgN89WJdcfKDyPu+uXFe8POWwyzj6daorM3lY2SQbLLy31PIsAz1y2MKmfcwFzIH9xF94EmA++6dWSefrvDR7qd9IuLYJYPxcYSOQgdO+nKfTMP8C1hMhrIxul9kmFWv3HKwWStKnMdAj/0N2IPsnyfYhWXRQdR+0KhdyuYR9dZFXZgaTxWS4Xm39WGEd7HvodkZlTAnFgfjk39vqpi48NufSRkSf7twIV20Nd7bylbozKjJcy44KPAzQxDy1Rr1NB7MhyKRVsxjpn0f2/GLaiZqGqDeD+IGWXLsLZXOrOj7OyUeoaRa4icx/LFn204kE6il20jxvNtTKW14uZlBN8KyBNeAXF0/9q6tjkWyXQ5EBv3bXuU7u4gIY66EWE4eNjW7Fd0JVlS843ADtQMs6fAmwLPBlZ75p7C9s8Hy3alHVTD5aJHiu8hZhJCPkDr9sQt/ikQe1a9Y+AyNr9D0vrJROSWFxSod8ahkGHA3EU/gM3QlO5LQtKcs4eA6uNcfNmRweA7B2+Yq4pQyKx426lni67tly2UdyXWs5ob+1jJeE7DTxf0vjuSy5ECr7pWLdCU+mzBcqp2BL9Yu7twfdIOB/oMIDL4Vnyb3r8lakxfTPj9/CD2tHBTYJgJu07v6aV1ivLomvZLGmUHtYAQnj1754hgegIWj66FVNfmHHeh7J4jqD6UOFVYvPymwVGAE="
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"cant_check\",\"paid_gross\":\"2475.64\",\"lines\":[],\"cant_check_reasons\":[\"Every shift on the roster (26 July 2027 to 8 August 2027) is after 30 June 2027. The pay guide provided only covers 1 July 2026 to 30 June 2027, so the minimum rates for this pay period can't be confirmed.\"],\"missing_information\":[],\"explanation\":\"I can't check this payslip. Your roster covers 26 July 2027 to 8 August 2027, and every shift falls after 30 June 2027. The pay guide provided sets the Restaurant Industry Award 2020 [MA000119] minimum rates from the first full pay period starting on or after 1 July 2026. Award minimum rates (clause 18, minimum rates) are usually increased each year from 1 July after the Annual Wage Review. That means the rates in this guide, such as $29.45 ordinary, $36.81 Saturday and $44.18 Sunday for a full-time Level 4 employee, may not be the minimums that applied in July and August 2027. Your payslip uses exactly those 2026\u201327 rates. If the rates went up on 1 July 2027, you may have been underpaid, but I can't confirm that without the pay guide for 2027\u201328. To check this pay, get the Fair Work Ombudsman pay guide for this award that applies from 1 July 2027, or use the Fair Work Pay and Conditions Tool. Compare those rates against your hours: 51.00 ordinary weekday hours, 17.75 Saturday hours (clause 29, penalty rates) and 7.25 Sunday hours. Also include the late-night addition for weekday work between 10 pm and midnight (clause 29). Your Monday 26 July and Wednesday 28 July shifts both finish at exactly 10 pm, so no time was worked after 10 pm and no late-night addition applies to them.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKi7dPYvP6V2vouavuLV",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:48:31.640015Z",
+      "run_id": "01a2a5bc-5014-71da-ab76-133bab3ef4dc",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:48:41.550797Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0607112",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 5823,
+          "output_tokens": 772,
+          "thinking_tokens": 142
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 115719,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 142,
+        "output_tokens": 772
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 5823,
+    "output_tokens": 772,
+    "requests": 1
+  },
+  "variant": "B"
+}

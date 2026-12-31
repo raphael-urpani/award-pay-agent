@@ -1,0 +1,139 @@
+{
+  "answer": {
+    "expected_gross": null,
+    "expected_payslip": null,
+    "expected_verdict": "cant_check",
+    "paid_gross": "824.60",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0192-S01",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0192-S02",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0192-S03",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0192-S04",
+        "status": "cant_check"
+      }
+    ],
+    "underpayment": null
+  },
+  "case_id": "DEV-0192",
+  "employee": {
+    "code": "EMP-0192",
+    "employment_type": "part_time",
+    "level": "Level 4"
+  },
+  "employer": {
+    "code": "ER-04",
+    "name": "Synthetic Restaurant 04"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "cant_check:no_rates_for_date",
+      "employment_type:part_time",
+      "frequency:weekly",
+      "level:Level 4",
+      "verdict:cant_check"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-08-08",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-08-11",
+    "start": "2027-08-02"
+  },
+  "payslip": {
+    "classification": "part_time Level 4",
+    "employee_code": "EMP-0192",
+    "employer_code": "ER-04",
+    "gross": "824.60",
+    "lines": [
+      {
+        "amount": "824.60",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 1680,
+        "rate": "29.45"
+      }
+    ],
+    "pay_date": "2027-08-11",
+    "period_end": "2027-08-08",
+    "period_start": "2027-08-02"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-08-02",
+        "finish": "19:30:00",
+        "meal_break_end": "15:15:00",
+        "meal_break_start": "14:45:00",
+        "shift_id": "DEV-0192-S01",
+        "start": "10:15:00"
+      },
+      {
+        "date": "2027-08-03",
+        "finish": "16:30:00",
+        "meal_break_end": "13:45:00",
+        "meal_break_start": "13:15:00",
+        "shift_id": "DEV-0192-S02",
+        "start": "08:45:00"
+      },
+      {
+        "date": "2027-08-05",
+        "finish": "14:30:00",
+        "meal_break_end": "11:30:00",
+        "meal_break_start": "11:00:00",
+        "shift_id": "DEV-0192-S03",
+        "start": "09:00:00"
+      },
+      {
+        "date": "2027-08-06",
+        "finish": "14:30:00",
+        "meal_break_end": "10:00:00",
+        "meal_break_start": "09:30:00",
+        "shift_id": "DEV-0192-S04",
+        "start": "07:00:00"
+      }
+    ]
+  }
+}

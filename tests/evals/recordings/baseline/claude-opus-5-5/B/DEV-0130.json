@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9560,
+      "output_tokens": 2572,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0130",
+  "followed_up": false,
+  "latency_s": 27.631,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b3-542a-77ee-83ff-43d81d643722",
+      "duration": "PT27.625072S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"3335.20\",\"paid_gross\":\"3335.20\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours (Mon-Fri)\",\"paid_hours\":\"41.75\",\"paid_rate\":\"31.30\",\"paid_amount\":\"1306.78\",\"correct_hours\":\"41.75\",\"correct_rate\":\"31.30\",\"correct_amount\":\"1306.78\"},{\"kind\":\"Saturday\",\"paid_hours\":\"7.25\",\"paid_rate\":\"39.13\",\"paid_amount\":\"283.69\",\"correct_hours\":\"7.25\",\"correct_rate\":\"39.13\",\"correct_amount\":\"283.69\"},{\"kind\":\"Sunday\",\"paid_hours\":\"8.00\",\"paid_rate\":\"46.95\",\"paid_amount\":\"375.60\",\"correct_hours\":\"8.00\",\"correct_rate\":\"46.95\",\"correct_amount\":\"375.60\"},{\"kind\":\"Public holiday\",\"paid_hours\":\"19.00\",\"paid_rate\":\"70.43\",\"paid_amount\":\"1338.17\",\"correct_hours\":\"19.00\",\"correct_rate\":\"70.43\",\"correct_amount\":\"1338.17\"},{\"kind\":\"Late night addition (Mon-Fri 10pm-midnight)\",\"paid_hours\":\"6\",\"paid_rate\":\"2.95\",\"paid_amount\":\"17.70\",\"correct_hours\":\"6\",\"correct_rate\":\"2.95\",\"correct_amount\":\"17.70\"},{\"kind\":\"Early morning addition (Mon-Fri midnight-6am)\",\"paid_hours\":\"3\",\"paid_rate\":\"4.42\",\"paid_amount\":\"13.26\",\"correct_hours\":\"3\",\"correct_rate\":\"4.42\",\"correct_amount\":\"13.26\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were paid correctly for this fortnight (28 December 2026 to 10 January 2027). You are an adult full-time Level 5 employee, so the 1 July 2026 pay guide rates apply: $31.30 an hour for ordinary hours (clause 18, minimum rates), $39.13 on Saturday, $46.95 on Sunday and $70.43 on public holidays (clause 29, penalty rates). Your roster gives 41.75 ordinary weekday hours (29 Dec 9.5, 31 Dec 9.5, 4 Jan 7, 5 Jan 8.25, 7 Jan 7.5) = $1,306.78; 7.25 Saturday hours on 9 Jan = $283.69; 8 Sunday hours on 10 Jan = $375.60; and 19 public holiday hours (9.5 on Boxing Day, Monday 28 Dec, and 9.5 on New Year's Day, Friday 1 Jan) = $1,338.17. Unpaid 30-minute meal breaks shown on the roster were excluded. For work late at night on weekdays, the award adds $2.95 per hour or part of an hour between 10pm and midnight and $4.42 per hour or part of an hour between midnight and 6am (clause 29). You worked 10pm-midnight on 29 Dec (2 units), 10pm-11:45pm on 4 Jan (2 units) and 10pm-midnight on 7 Jan (2 units), giving 6 x $2.95 = $17.70; and midnight-2:45am on Wednesday 30 Dec (3 units), giving 3 x $4.42 = $13.26. The minimum due is $3,335.20, which is exactly the gross pay on your payslip, so you were not underpaid.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhN8GQK7GdLkakENFfi",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:38:42.861311Z",
+      "run_id": "01a2a5b3-542a-77ee-83ff-43d75627e95f",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:38:51.202448Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.1116592",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9560,
+          "output_tokens": 2572,
+          "thinking_tokens": 1397
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119456,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1397,
+        "output_tokens": 2572
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9560,
+    "output_tokens": 2572,
+    "requests": 1
+  },
+  "variant": "B"
+}

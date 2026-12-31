@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1268,
+      "output_tokens": 239,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0192",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "405f3aced144",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09f-ec4a-72f0-8d53-06ebe3be94a3",
+      "duration": "PT2.770641S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't finish checking this pay yet. I need to confirm one detail first.\n\nYour payslip for 2 August to 8 August 2027 shows a paid gross of $824.60. I checked it as a part-time employee at Level 4. However, the payslip doesn't show the rate on the \"Ordinary hours\" line, so I can't compare what you were paid with what was due.\n\nIf you can tell me the rate on the \"Ordinary hours\" line, I can finish the check.\n\nI made these assumptions:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHq8K6oVfHcK2qgmVHug",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:59:25.003748Z",
+      "run_id": "01a2a09f-ec4a-72f0-8d53-06ea2738878c",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:59:27.774359Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.004926",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1268,
+          "output_tokens": 239
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1268,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 239
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1268,
+    "output_tokens": 239,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

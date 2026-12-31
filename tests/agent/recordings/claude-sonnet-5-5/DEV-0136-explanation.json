@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3470,
+      "output_tokens": 489,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0136",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "c8abd41e4135",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a0bb-f5d3-7438-859c-b0b41457ceb7",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 9 to 15 November 2026 as a part-time Level 3 employee, and it matches what the award requires. I worked out $818.92 as the expected gross, and your paid gross was also $818.92.\n\nHere is how it came together:\n\n- **Ordinary hours:** 16.75 hours at $27.97, which is $468.50 (cl. 18.1 and Schedule B.1.1). These were worked on 9, 10, 11 and 13 November 2026.\n- **Sunday hours:** 8 hours at $41.96, which is $335.68. This is 150% of the minimum hourly rate (cl. 24.2 and Schedule B.1.1), for your shift on 15 November 2026.\n- **Late-night addition:** 2 at $2.95, which is $5.90, for work between 10 pm and midnight on your shift of 9 November 2026 (cl. 24.2).\n- **Early-morning addition:** 2 at $4.42, which is $8.84, for work between midnight and 6 am. These hours were on your shift that started on 9 November 2026 (cl. 24.2).\n\nEach of these lines was paid at the amount I worked out was due.\n\nI made these assumptions:\n\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nNothing more is needed for this pay period.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "0d1b1bdef83bc62be09ff018bb94d477",
+          "id": "msgbatch_01DU9i6db8fJSfzr8KgbxBWW"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHsXD2ZF861UWeJTRk8U",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a0bb-f5d3-7438-859c-b0b3bcdcb18f",
+      "state": "complete",
+      "timestamp": "2026-12-23T02:31:21.782280Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005915",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3470,
+          "output_tokens": 489
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3470,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 489
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3470,
+    "output_tokens": 489,
+    "requests": 1
+  },
+  "user": "main"
+}

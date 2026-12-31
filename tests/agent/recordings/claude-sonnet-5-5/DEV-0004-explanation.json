@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3867,
+      "output_tokens": 478,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0004",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "f4563e978c50",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a092-0913-734d-9ae4-d7af926b8436",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 17 May 2027 to 30 May 2027 (Level 6, full-time) and found you were underpaid by $67.07. The expected gross was $2597.50 and the paid gross was $2530.43.\n\nThe $67.07 is $55.20 short on ordinary hours plus $11.87 short on Sunday hours.\n\nOrdinary hours: you were paid for 66.5 hours at $31.30, which is $2081.45. You were due 66.5 hours at $32.13, which is $2136.65. Ordinary hours are paid at the minimum hourly rate for your classification (cl. 18.1, Schedule B.1.1).\n\nSunday hours: you were paid for 9.5 hours at $46.95, which is $446.03. You were due 9.5 hours at $48.20, which is $457.90. Sunday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.1). This was your shift on 23 May 2027.\n\nThe late-night addition of $2.95 for 18 May 2027 was paid correctly, so there is no difference on that line.\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nI did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "32b7bb3ef44bdde901cddab1a8322b28",
+          "id": "msgbatch_011pNp6aGDY4kTqk1XUedtqT"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHozdpbg8enPeo6fAdsr",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a092-0913-734d-9ae4-d7ae0b17c1ab",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:45:35.026057Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006257",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3867,
+          "output_tokens": 478
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3867,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 478
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3867,
+    "output_tokens": 478,
+    "requests": 1
+  },
+  "user": "main"
+}

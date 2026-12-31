@@ -1,0 +1,69 @@
+{
+  "case_id": "DEV-0073",
+  "document": "roster",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e72-5380-7109-86a5-092b1828e08e",
+      "duration": "PT2.691247S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "{\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0073\"},\"classification\":{\"status\":\"read\",\"text\":\"Casual \u2013 L1\"},\"period_start\":{\"status\":\"read\",\"text\":\"16/11/2026\"},\"period_end\":{\"status\":\"read\",\"text\":\"22/11/2026\"},\"shifts\":[{\"date\":{\"status\":\"read\",\"text\":\"17/11/2026\"},\"start\":{\"status\":\"read\",\"text\":\"1245\"},\"finish\":{\"status\":\"read\",\"text\":\"2000\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"1615\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"1645\"},\"hours_shown\":{\"status\":\"not_shown\"}}]}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB9X5r3TFJVmcFyT9jip",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T13:16:26.889142Z",
+      "run_id": "01a28e72-5380-7109-86a5-092aff6020db",
+      "state": "complete",
+      "timestamp": "2026-12-19T13:16:28.514706Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.01445",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6110,
+          "output_tokens": 223
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 6110,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 223
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 6110,
+    "output_tokens": 223,
+    "requests": 1
+  }
+}

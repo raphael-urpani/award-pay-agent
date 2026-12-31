@@ -1,0 +1,48 @@
+{
+  "run_id": "20261223T023159899315Z-agent-claude-sonnet-5-5",
+  "model": "claude-sonnet-5-5",
+  "user": "dont-know",
+  "batch": true,
+  "cases": [
+    {
+      "case_id": "DEV-0117",
+      "outcome": "needs_confirmation",
+      "underpayment": null,
+      "expected": "needs_confirmation",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 78.355,
+      "cost_usd": "0.002631"
+    },
+    {
+      "case_id": "DEV-0171",
+      "outcome": "needs_confirmation",
+      "underpayment": null,
+      "expected": "needs_confirmation",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 78.355,
+      "cost_usd": "0.002352"
+    },
+    {
+      "case_id": "DEV-0177",
+      "outcome": "needs_confirmation",
+      "underpayment": null,
+      "expected": "needs_confirmation",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 78.355,
+      "cost_usd": "0.002619"
+    }
+  ],
+  "stopped": null,
+  "spent_usd": "0.007602",
+  "prompt_version": "095ec2129a8c",
+  "schema_version": "3ae03e183fbf"
+}

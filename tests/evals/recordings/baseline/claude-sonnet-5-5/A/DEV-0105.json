@@ -1,0 +1,100 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5552,
+      "output_tokens": 3709,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0105",
+  "followed_up": false,
+  "latency_s": 153.66,
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "8626b3433112",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a60e-737b-725f-a927-e0aabf476c0e",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"1939.28\",\"paid_gross\":\"1939.28\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Base rate (Mon-Fri ordinary hours)\",\"paid_hours\":\"24.25\",\"paid_rate\":\"29.45\",\"paid_amount\":\"714.16\",\"correct_hours\":\"24.25\",\"correct_rate\":\"29.45\",\"correct_amount\":\"714.16\"},{\"kind\":\"Saturday (125%)\",\"paid_hours\":\"10.5\",\"paid_rate\":\"36.81\",\"paid_amount\":\"386.51\",\"correct_hours\":\"10.5\",\"correct_rate\":\"36.81\",\"correct_amount\":\"386.51\"},{\"kind\":\"Sunday (150%)\",\"paid_hours\":\"6\",\"paid_rate\":\"44.18\",\"paid_amount\":\"265.08\",\"correct_hours\":\"6\",\"correct_rate\":\"44.18\",\"correct_amount\":\"265.08\"},{\"kind\":\"Public holiday (225%)\",\"paid_hours\":\"8.5\",\"paid_rate\":\"66.26\",\"paid_amount\":\"563.21\",\"correct_hours\":\"8.5\",\"correct_rate\":\"66.26\",\"correct_amount\":\"563.21\"},{\"kind\":\"Late night addition (Mon-Fri 10pm-midnight, 10%)\",\"paid_hours\":\"2\",\"paid_rate\":\"2.95\",\"paid_amount\":\"5.90\",\"correct_hours\":\"2\",\"correct_rate\":\"2.95\",\"correct_amount\":\"5.90\"},{\"kind\":\"Early morning addition (Mon-Fri midnight-6am, 15%)\",\"paid_hours\":\"1\",\"paid_rate\":\"4.42\",\"paid_amount\":\"4.42\",\"correct_hours\":\"1\",\"correct_rate\":\"4.42\",\"correct_amount\":\"4.42\"}],\"explanation\":\"I worked out your pay from the timesheet and compared it with your payslip. All shifts fall within 1 July 2026 to 30 June 2027, and none is a casual shift, so none of the cant_check situations applies. Unpaid 30-minute meal breaks were taken off. The rates are not on the documents. I checked the payslip's Level 4 base rate of $29.45 against the award's penalty percentages and did not independently confirm it against the published 2026-27 pay rates. Your hours were: Monday 29 March (Easter Monday public holiday) 8.5 hours at 225%; Thursday 1 April 4.25 hours, of which 2 hours between 10pm and midnight attract the late night addition, plus 15 minutes after midnight on Friday 2 April, which attracts the early morning addition for one hour or part of an hour; Saturday 3 April 7.5 hours and Saturday 10 April 3 hours, total 10.5 hours at 125%; Sunday 4 April 6 hours at 150%; Monday 5 April 3.5 hours, Tuesday 6 April 7.25 hours and Friday 9 April 9 hours at the ordinary rate. Together with the 15 minutes after midnight on Friday 2 April, that is 24.25 ordinary hours. The Saturday 10 April shift runs to 11pm, but the late night addition applies only Monday to Friday, so it is not owed there. These match your payslip's hours exactly. Under the Restaurant Industry Award 2020, Saturday is 125% and Sunday 150% (clause 29 penalty rates for full-time and part-time employees). Public holidays are 225%. The late night (10pm to midnight) and early morning (midnight to 6am) additions apply Monday to Friday at 10% and 15% of the base rate (clause 29). Each line on the payslip equals hours times rate, rounded to the cent, and the lines add to $1939.28. That is the same as the minimum due, so you were not underpaid.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "36a8fac44c4fd041af5dfc76f9deeefd",
+          "id": "msgbatch_01BRE6g7VweGKYbyS1es6AFR"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKpznoiRgXTGCxP4a9fy",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a60e-737b-725f-a927-e0a93081be37",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:20:48.295958Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.024097",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5552,
+          "output_tokens": 3709,
+          "thinking_tokens": 2467
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 5552,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 2467,
+        "output_tokens": 3709
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 5552,
+    "output_tokens": 3709,
+    "requests": 1
+  },
+  "variant": "A"
+}

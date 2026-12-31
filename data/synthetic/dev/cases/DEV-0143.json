@@ -1,0 +1,220 @@
+{
+  "answer": {
+    "expected_gross": "671.26",
+    "expected_payslip": {
+      "classification": "part_time Level 3",
+      "employee_code": "EMP-0143",
+      "employer_code": "ER-10",
+      "gross": "671.26",
+      "lines": [
+        {
+          "amount": "356.62",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 765,
+          "rate": "27.97"
+        },
+        {
+          "amount": "314.64",
+          "count": null,
+          "kind": "saturday",
+          "minutes": 540,
+          "rate": "34.96"
+        }
+      ],
+      "pay_date": "2026-09-09",
+      "period_end": "2026-09-06",
+      "period_start": "2026-08-31"
+    },
+    "expected_verdict": "underpaid",
+    "paid_gross": "645.04",
+    "planted_errors": [
+      {
+        "dollar_effect": "26.22",
+        "error_type": "hours_underpaid",
+        "payslip_lines": [
+          "saturday"
+        ],
+        "shift_ids": [
+          "DEV-0143-S03"
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "244.74",
+        "pay_lines": [
+          {
+            "amount": "244.7375",
+            "day_kind": "weekday",
+            "hours": "8.75",
+            "minutes": 525,
+            "rate": "27.97",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.97",
+              "level": "Level 3",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0143-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "111.88",
+        "pay_lines": [
+          {
+            "amount": "111.88",
+            "day_kind": "weekday",
+            "hours": "4",
+            "minutes": 240,
+            "rate": "27.97",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.97",
+              "level": "Level 3",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0143-S02",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "314.64",
+        "pay_lines": [
+          {
+            "amount": "314.64",
+            "day_kind": "saturday",
+            "hours": "9",
+            "minutes": 540,
+            "rate": "34.96",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "saturday",
+              "employment_group": "ft_pt",
+              "hourly": "34.96",
+              "level": "Level 3",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Saturday",
+              "penalty_fixed_id": "5084",
+              "percent": "125",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0143-S03",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "26.22"
+  },
+  "case_id": "DEV-0143",
+  "employee": {
+    "code": "EMP-0143",
+    "employment_type": "part_time",
+    "level": "Level 3"
+  },
+  "employer": {
+    "code": "ER-10",
+    "name": "Synthetic Restaurant 10"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:part_time",
+      "error:hours_underpaid",
+      "frequency:weekly",
+      "level:Level 3",
+      "verdict:underpaid"
+    ]
+  },
+  "pay_period": {
+    "end": "2026-09-06",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2026-09-09",
+    "start": "2026-08-31"
+  },
+  "payslip": {
+    "classification": "part_time Level 3",
+    "employee_code": "EMP-0143",
+    "employer_code": "ER-10",
+    "gross": "645.04",
+    "lines": [
+      {
+        "amount": "356.62",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 765,
+        "rate": "27.97"
+      },
+      {
+        "amount": "288.42",
+        "count": null,
+        "kind": "saturday",
+        "minutes": 495,
+        "rate": "34.96"
+      }
+    ],
+    "pay_date": "2026-09-09",
+    "period_end": "2026-09-06",
+    "period_start": "2026-08-31"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2026-08-31",
+        "finish": "18:30:00",
+        "meal_break_end": "14:00:00",
+        "meal_break_start": "13:30:00",
+        "shift_id": "DEV-0143-S01",
+        "start": "09:15:00"
+      },
+      {
+        "date": "2026-09-04",
+        "finish": "14:15:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0143-S02",
+        "start": "10:15:00"
+      },
+      {
+        "date": "2026-09-05",
+        "finish": "15:45:00",
+        "meal_break_end": "10:45:00",
+        "meal_break_start": "10:15:00",
+        "shift_id": "DEV-0143-S03",
+        "start": "06:15:00"
+      }
+    ]
+  }
+}

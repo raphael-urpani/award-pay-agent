@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9524,
+      "output_tokens": 1024,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0151",
+  "followed_up": false,
+  "latency_s": 15.17,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b4-9d4d-77de-8ec1-4a8ce500dfdd",
+      "duration": "PT15.164099S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQS/QoKEAgkGAI4AUIIdGhpbmtpbmcSDA3KTnY0jxj+QVx8jhoMSAUAgihJCqBEDBCVIjBc305mpTVqQM705ssXGVdLAWnqpdrGs4KI5xjl4epn7UA7Juyf9XFJGl/8uM7EGtMqmgrWQOAAai6dY72Q5A3haKQBfCqTNJmKJHENNMnaEiZ8xjBmE6JlnhA3sSTeRqd2ixpKwzx0l2Vq18SSS4x2tJVuj4FtLNJhn+RJ9qwVW6dVv3ZAZIW8gkbrH/3IN79k1meywOP3cZwdhzYm8blAgJpRPk/n+c4cYMhDiZEKt4sUP9yWAzJ+kf+mZ58IyrnMu2dvMMw/Xbsfwrd7k2HyIfIa3VG0Efdp2uTCpjilE5awD3oU5lX5vf6IkDEGsdRQazTJPtTLXyxJUooEtk7urPnzF+n6ISSQ55BwxQXzTHyh8a/tlrVmer1OgPkaECwYZ8+RXbC+QwAKfMY/egRBEdviZ6DtBfX6w1j6EByWzETjiNoM8Kj821keCW0QArLo8a6R/sow/ZRwXiMoBTE6zWxkQC/qrq2iff83Wb54Ld+xGNTAxY5XdskfOl6HgaAFQwcWtR8ypqOaXV7WyKQrfum5u25AzoSq03R2ok3V5zIsMr99/pm3MoWoJ9UOiP/K9AgovqUx2ebPjXARvITJB9c0BSzgYgoYfnc7PRV+Ymyvf6llCNhxwyZT28fm5UuVh4EYFZL25hXaW/8CTyMF6QUOUIib6TvWefeD8pRN75Xo4YSohNgchk34ragDC3rm8EsROb78+SPksETPXhdadunDJzNXaofiybAcRtEa0fuwZAvEs3Ue7cyMl5DKsO/9pRQKCLXSq+cgA8Y9UK5HFnHpV+lfMYv8ZWRzvtq6J3xW7RsE1iWGmHNkuh7vm5YfwAJvWBhnGP9NCVpXHRhO9lCX2ngaWwJ5mmYSpT/z0dwr9OyBrAZctmng32pvvTZJqlquOOddshpExwO6t4qivFCvT/TcfgRrzgnObYugfIxsA5lkVYUON5IvU3QoidsWe88S+ORaCLLtLwhsjFri07F/qj0vKdG63oemPB86R1J5BbZQHQY87yFdPTLTiYsPTevE1XgW4Y7reH8yftb8JQP8v03bgAlekipq+y2mEyIndSO565jq25/ugZ6772AoMhku0a4NuWyrSw9s5LPhMhn5E/rUu6VMZ8igGySmitbDRxmXrinG9acdW3Mwmy1OyblqW7ffAx8K7gin5kE+zYD+V18pMLw0txrJ6JHoBWucrR6xScCwsJwdgpEURLn52r6Tk61oT4a74WaN7hW6CSimEdsk6V+EjTvOcO4fdPeI4qGV17LoV4NFBzqcxHsWPvVstegTk2j6JCyeZXwTOTkizCaAg5mARkr4EefE/wH9kFoNKPpVBYykAHkaAZqCCgauWJpbRa9Myn3eZNCGcX/bufvHI6SBs/CVGBUhjSTXZr36K5Gp2Xn/dzL1kY6WMNWXX3GX6+Is4W0MD/QLdN6ETbz25iSq1rCCeCP4hQd7NAidGTMf4JoIZRAN6PiI3ZXEiCVsr3VNiCd+ZKlwjaS3ZeDbXLSSI+/SDmZV7JryUCAa8WmUsw7M6k05H16lwJvorxwcD9FNMEjUYQuq5zu4gLr+YjJUQoUCHwc3g7is5qHDGQvIe7JzaZTad6KG1/88x/xl3YSbXio76xnGsY0BEwhkI8qqIDAzXLYToG85Sr/kk10CYa8T5mjig1XCynatBVF6eZJaIlCIeeHKdfsQTHvDThCVprG4a37/x9IqsZ+wzrLrw5EVB1b158Ty8zO0IcoKKewJpaV4PkEB/tFJTymEBFqbIzzYQglEMdwt+Bv2QOUimpCHwQDyz96OT+egrutBiISFu97cGAE="
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"240.51\",\"paid_gross\":\"240.51\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours (Monday to Friday)\",\"paid_hours\":\"9.00\",\"paid_rate\":\"25.74\",\"paid_amount\":\"231.66\",\"correct_hours\":\"9.00\",\"correct_rate\":\"25.74\",\"correct_amount\":\"231.66\"},{\"kind\":\"Late night addition (Mon-Fri 10pm to midnight, per hour or part of an hour)\",\"paid_hours\":\"3\",\"paid_rate\":\"2.95\",\"paid_amount\":\"8.85\",\"correct_hours\":\"3\",\"correct_rate\":\"2.95\",\"correct_amount\":\"8.85\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"Your payslip meets the award minimum, to the cent. You are a part-time Introductory level employee (clause 10) on a minimum hourly rate of $25.74 (clause 18, FWO pay guide from 1 July 2026). Your roster shows two weekday shifts with no unpaid break. On Monday 30 November you worked 6:00pm to 10:15pm, which is 4.25 hours. On Friday 4 December you worked 7:00pm to 11:45pm, which is 4.75 hours. That is 9 hours at $25.74, or $231.66. Under the late-night penalty in clause 29 (Table 10), work Monday to Friday between 10pm and midnight attracts an extra $2.95 for each hour or part of an hour worked. On Monday you worked 15 minutes after 10pm, which counts as 1 part-hour. On Friday you worked 1 hour 45 minutes after 10pm, which counts as 2. That makes 3 units at $2.95, or $8.85. The minimum due is $240.51, and your payslip shows gross pay of $240.51. No public holidays fell in this pay period, and there was no overtime.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhUDiVAx1wJr585jY63",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:40:07.120138Z",
+      "run_id": "01a2a5b4-9d4d-77de-8ec1-4a8b8283a592",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:40:14.127762Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0805552",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9524,
+          "output_tokens": 1024,
+          "thinking_tokens": 379
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119420,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 379,
+        "output_tokens": 1024
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9524,
+    "output_tokens": 1024,
+    "requests": 1
+  },
+  "variant": "B"
+}

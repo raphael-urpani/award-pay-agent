@@ -1,0 +1,201 @@
+{
+  "answer": {
+    "expected_gross": "464.57",
+    "expected_payslip": {
+      "classification": "part_time Level 2",
+      "employee_code": "EMP-0011",
+      "employer_code": "ER-12",
+      "gross": "464.57",
+      "lines": [
+        {
+          "amount": "162.48",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 360,
+          "rate": "27.08"
+        },
+        {
+          "amount": "296.19",
+          "count": null,
+          "kind": "saturday",
+          "minutes": 525,
+          "rate": "33.85"
+        },
+        {
+          "amount": "5.90",
+          "count": 2,
+          "kind": "late_night",
+          "minutes": null,
+          "rate": "2.95"
+        }
+      ],
+      "pay_date": "2027-06-23",
+      "period_end": "2027-06-20",
+      "period_start": "2027-06-14"
+    },
+    "expected_verdict": "underpaid",
+    "paid_gross": "405.33",
+    "planted_errors": [
+      {
+        "dollar_effect": "59.24",
+        "error_type": "weekend_at_ordinary",
+        "payslip_lines": [
+          "ordinary",
+          "saturday"
+        ],
+        "shift_ids": [
+          "DEV-0011-S02"
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "additions": [
+          {
+            "amount": "5.90",
+            "amount_each": "2.95",
+            "count": 2,
+            "date": "2027-06-17",
+            "kind": "late_night",
+            "minutes": 120
+          }
+        ],
+        "expected_pay": "168.38",
+        "pay_lines": [
+          {
+            "amount": "162.48",
+            "day_kind": "weekday",
+            "hours": "6",
+            "minutes": 360,
+            "rate": "27.08",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.08",
+              "level": "Level 2",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0011-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "296.19",
+        "pay_lines": [
+          {
+            "amount": "296.1875",
+            "day_kind": "saturday",
+            "hours": "8.75",
+            "minutes": 525,
+            "rate": "33.85",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "saturday",
+              "employment_group": "ft_pt",
+              "hourly": "33.85",
+              "level": "Level 2",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Saturday",
+              "penalty_fixed_id": "5084",
+              "percent": "125",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0011-S02",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "59.24"
+  },
+  "case_id": "DEV-0011",
+  "employee": {
+    "code": "EMP-0011",
+    "employment_type": "part_time",
+    "level": "Level 2"
+  },
+  "employer": {
+    "code": "ER-12",
+    "name": "Synthetic Restaurant 12"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:part_time",
+      "error:weekend_at_ordinary",
+      "frequency:weekly",
+      "has_additions",
+      "level:Level 2",
+      "verdict:underpaid"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-06-20",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-06-23",
+    "start": "2027-06-14"
+  },
+  "payslip": {
+    "classification": "part_time Level 2",
+    "employee_code": "EMP-0011",
+    "employer_code": "ER-12",
+    "gross": "405.33",
+    "lines": [
+      {
+        "amount": "399.43",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 885,
+        "rate": "27.08"
+      },
+      {
+        "amount": "5.90",
+        "count": 2,
+        "kind": "late_night",
+        "minutes": null,
+        "rate": "2.95"
+      }
+    ],
+    "pay_date": "2027-06-23",
+    "period_end": "2027-06-20",
+    "period_start": "2027-06-14"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-06-17",
+        "finish": "00:00:00",
+        "meal_break_end": "19:00:00",
+        "meal_break_start": "18:30:00",
+        "shift_id": "DEV-0011-S01",
+        "start": "17:30:00"
+      },
+      {
+        "date": "2027-06-19",
+        "finish": "20:00:00",
+        "meal_break_end": "15:15:00",
+        "meal_break_start": "14:45:00",
+        "shift_id": "DEV-0011-S02",
+        "start": "10:45:00"
+      }
+    ]
+  }
+}

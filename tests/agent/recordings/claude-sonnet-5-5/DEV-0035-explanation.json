@@ -1,0 +1,161 @@
+{
+  "attempts": 2,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4738,
+      "output_tokens": 577,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4784,
+      "output_tokens": 653,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0035",
+  "failures": [
+    "missing: $1,062.89",
+    "missing: $819.17"
+  ],
+  "fallback_used": false,
+  "input_hash": "4b3e5ec93dcc",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a092-092d-7239-bf22-500d97b78177",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 7 to 20 June 2027 (part-time, Level 2) and you were underpaid by $385.89. I worked out $1916.30 was due, and $1530.41 was paid.\n\n9 hours worked on the public holiday, 14 June 2027, were paid as ordinary hours at $27.08 an hour instead of $60.93. Public holiday work is paid at 225% of the minimum hourly rate (cl. 24.2, Schedule B.1.1). You were due 9 hours at $60.93, which is $548.37, and nothing was paid on that line.\n\nSunday hours were also short. On 13 June 2027 you were paid for 5.25 hours at $40.62, which is $213.26, but 7.25 hours were due at $40.62, which is $294.50. Sunday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.1).\n\nYou were due $548.37 for those hours but were paid $243.72 for them as ordinary hours, and you were also due $81.24 more for Sunday hours, so you are $385.89 short ($548.37 \u2212 $243.72 + $81.24 = $385.89).\n\nThe ordinary hours line shows 39.25 hours paid and 30.25 due at $27.08. That difference is the public holiday hours that were paid as ordinary hours, so it isn't a separate shortfall. Saturday hours and the late-night additions matched what was due.\n\nI assumed the workplace is in metropolitan Melbourne, only the meal break shown on the roster is unpaid, and you are an adult employee under the Restaurant Industry Award 2020. I didn't check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "6858ac649d0e7a718a49e137b8a13145",
+          "id": "msgbatch_011pNp6aGDY4kTqk1XUedtqT"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHozduJuALsnMmcTuYRE",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a092-092d-7239-bf22-500ce5f3580e",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:45:35.037714Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.007623",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4738,
+          "output_tokens": 577
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4738,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 577
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a093-4274-7584-bbf8-f7d03336ed5c",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 7 to 20 June 2027 (Level 2, part-time, Restaurant Industry Award 2020). You were underpaid by $385.89. Your expected gross was $1916.30 and your paid gross was $1530.41.\n\nHere is where the pay went wrong:\n\n- **Ordinary hours:** You were paid for 39.25 hours at $27.08, which is $1062.89. Only 30.25 hours were due at that rate, which is $819.17. Ordinary hours are paid at the minimum hourly rate for your classification (cl. 18.1, Schedule B.1.1). The other hours were due on other lines.\n- **Public holiday hours:** Nothing was paid on this line. You were due 9 hours at $60.93, which is $548.37, because public holiday work is paid at 225% of the minimum hourly rate (cl. 24.2, Schedule B.1.1).\n- **Sunday hours:** You were paid for 5.25 hours at $40.62, which is $213.26. You were due 7.25 hours at $40.62, which is $294.50, because Sunday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.1). That is $81.24 more.\n\n9 hours worked on the public holiday, 14 June 2027, were paid as ordinary hours at $27.08 an hour instead of $60.93.\n\nYou were due $548.37 for those hours but were paid $243.72 for them as ordinary hours, and you were also due $81.24 more for Sunday hours, so you are $385.89 short ($548.37 \u2212 $243.72 + $81.24 = $385.89).\n\nYour Saturday hours and late-night additions were paid correctly.\n\nI assumed the workplace is in metropolitan Melbourne, that only the meal break shown on the roster is unpaid, and that you are an adult employee. I did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "ea751f81d9bfe43d9a90534de7ccff1f",
+          "id": "msgbatch_01Bm4xdabxhLeHPGFVn9bBwP"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpAUDRhQfAQzs4wFdsu",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a093-4274-7584-bbf8-f7cf4dc431a6",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:48:32.780008Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.008049",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4784,
+          "output_tokens": 653
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4784,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 653
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9522,
+    "output_tokens": 1230,
+    "requests": 2
+  },
+  "user": "main"
+}

@@ -1,0 +1,152 @@
+{
+  "attempts": 2,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2401,
+      "output_tokens": 466,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2454,
+      "output_tokens": 413,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0007",
+  "failures": [
+    "not in the result: 14",
+    "not in the result: 15",
+    "not in the result: 16"
+  ],
+  "fallback_used": false,
+  "input_hash": "a7ae90fda4d5",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "135ee57f38ea",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a028-8e67-775b-b183-919e36ea2c3e",
+      "duration": "PT3.75989S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "You were underpaid by $241.12 for the pay period 14 to 20 December 2026. You were paid $1021.53 gross, but $1262.65 was due as a casual at Level 4.\n\nTwo lines were short:\n\n- **Ordinary hours:** You were paid for 25 hours at $29.45, which is $736.25. You were due 25 hours at $36.81, which is $920.25, a difference of $184.00. Casual ordinary hours should be paid at the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3). These hours were worked on 14, 15, 16 and 17 December.\n\n- **Saturday hours:** You were paid for 7.75 hours at $36.81, which is $285.28. You were due 7.75 hours at $44.18, which is $342.40, a difference of $57.12. Saturday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.3). This was your shift on 19 December.\n\nYou didn't supply any extra values, so everything comes from your roster and pay details. The check assumes:\n\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nIf any of these is wrong, the result could change.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHfBfgyNsLCCwwTJN1Lw",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-22T23:49:02.185615Z",
+      "run_id": "01a2a028-8e67-775b-b183-919d5296c88c",
+      "state": "complete",
+      "timestamp": "2026-12-22T23:49:05.945449Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.009462",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2401,
+          "output_tokens": 466
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2401,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 466
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a028-9d1d-72a0-9b33-00d1cbc979bc",
+      "duration": "PT3.276927S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "You were underpaid $241.12 for the week 2026-12-14 to 2026-12-20. Your expected gross pay was $1262.65, but you were paid $1021.53. This is for a casual employee at Level 4.\n\nOrdinary hours: you were paid for 25 hours at $29.4500 an hour, which is $736.25. You were due 25 hours at $36.81 an hour, which is $920.25, a shortfall of $184.00. Casual ordinary hours are paid at the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3).\n\nSaturday hours: you were paid for 7.75 hours at $36.8100 an hour, which is $285.28. You were due 7.75 hours at $44.18 an hour, which is $342.40, a shortfall of $57.12. Saturday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.3).\n\nThe check assumed that the workplace is in metropolitan Melbourne, that only the meal break shown on your roster is unpaid, and that you are an adult employee under the Restaurant Industry Award 2020. It does not check rostering rules or overtime. You did not supply any extra values.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHfBwxGUJWex7vMZLYaL",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-22T23:49:05.951515Z",
+      "run_id": "01a2a028-9d1d-72a0-9b33-00d09664bcc4",
+      "state": "complete",
+      "timestamp": "2026-12-22T23:49:09.228388Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.009038",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2454,
+          "output_tokens": 413
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2454,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 413
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "e9779ba55da8",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4855,
+    "output_tokens": 879,
+    "requests": 2
+  },
+  "user": "main"
+}

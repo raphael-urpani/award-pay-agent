@@ -1,0 +1,78 @@
+{
+  "case_id": "DEV-0084",
+  "document": "payslip",
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e59-aa2d-7146-b4f7-8d3a34670d55",
+      "duration": "PT5.51154S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-haiku-5-5",
+      "model_name": "claude-haiku-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"employer_code\":{\"status\":\"read\",\"text\":\"ER-02\"},\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0084\"},\"classification\":{\"status\":\"read\",\"text\":\"Level 3 (Full-time)\"},\"period_start\":{\"status\":\"read\",\"text\":\"21/06/2027\"},\"period_end\":{\"status\":\"read\",\"text\":\"27/06/2027\"},\"pay_date\":{\"status\":\"read\",\"text\":\"30/06/2027\"},\"frequency\":{\"status\":\"not_shown\"},\"lines\":[{\"label\":{\"status\":\"read\",\"text\":\"Base rate\"},\"kind\":\"ordinary\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"23:00\"},\"rate\":{\"status\":\"read\",\"text\":\"27.9700\"},\"amount\":{\"status\":\"read\",\"text\":\"643.31\"}},{\"label\":{\"status\":\"read\",\"text\":\"Weekend penalty \u2013 Sat\"},\"kind\":\"saturday\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"8:00\"},\"rate\":{\"status\":\"read\",\"text\":\"34.9600\"},\"amount\":{\"status\":\"read\",\"text\":\"279.68\"}},{\"label\":{\"status\":\"read\",\"text\":\"Weekend penalty \u2013 Sun\"},\"kind\":\"sunday\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"7:00\"},\"rate\":{\"status\":\"read\",\"text\":\"41.9600\"},\"amount\":{\"status\":\"read\",\"text\":\"293.72\"}}],\"gross\":{\"status\":\"read\",\"text\":\"1216.71\"}}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB7Tx5evKReWZM1eAGdm",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T12:49:30.673980Z",
+      "run_id": "01a28e59-aa2d-7146-b4f7-8d3916e3a071",
+      "state": "complete",
+      "timestamp": "2026-12-19T12:49:32.268581Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0011738",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6473,
+          "output_tokens": 1053,
+          "thinking_tokens": 561
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 6473,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 561,
+        "output_tokens": 1053
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 6473,
+    "output_tokens": 1053,
+    "requests": 1
+  }
+}

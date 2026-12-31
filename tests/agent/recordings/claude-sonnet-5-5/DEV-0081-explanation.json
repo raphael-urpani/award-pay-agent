@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3643,
+      "output_tokens": 532,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0081",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "9e1224f717c2",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a095-f97c-71e2-bd96-d8cd1c2c8279",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 28 December 2026 to 10 January 2027 and found you were underpaid by $176.99. You were due $1319.20 gross and were paid $1142.21.\n\nThe problem is the public holiday. 5.5 hours worked on the public holiday, 1 January 2027, were paid as ordinary hours at $25.74 an hour instead of $57.92. Public holiday work is paid at 225% of the minimum hourly rate (cl. 24.2, Schedule B.1.1). That line was due $318.56 for 5.5 hours at $57.92, and nothing was paid on it.\n\nThe ordinary hours line shows 27.5 hours paid at $25.74, which came to $707.85. Only 22 hours were due on it at $25.74, which is $566.28, because the other 5.5 hours were due on the public holiday line (cl. 18.1, Schedule B.1.1). To break the underpayment down: You were due $318.56 for those hours but were paid $141.57 for them as ordinary hours, so you are $176.99 short ($318.56 \u2212 $141.57 = $176.99).\n\nYour Sunday hours were paid correctly: 11.25 hours at $38.61, which is $434.36 (cl. 24.2, Schedule B.1.1).\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "d3494a1dab83df6bcbb195383b766ebb",
+          "id": "msgbatch_016hiS6JGP3iubntcfVsyZFm"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpLCF2D4aegxsocb1Gr",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a095-f97c-71e2-bd96-d8ccd3b752d6",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:49:51.699834Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006303",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3643,
+          "output_tokens": 532
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3643,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 532
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3643,
+    "output_tokens": 532,
+    "requests": 1
+  },
+  "user": "main"
+}

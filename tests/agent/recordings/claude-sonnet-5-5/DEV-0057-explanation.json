@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4258,
+      "output_tokens": 393,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0057",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "7ec38412d30f",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a095-f95b-77ba-af95-3c1610e325d2",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 15 to 28 February 2027 as a full-time Level 1 employee, and the amount you were paid matches what was due. I worked out the expected gross as $2118.74, and your paid gross was $2118.74.\n\nHere is how it breaks down:\n\n- Ordinary hours: 61.25 hours at $26.44, which is $1619.45 (cl. 18.1, Schedule B.1.1).\n- Saturday hours: 14.75 hours at $33.05, which is $487.49. Saturday work is paid at 125% of the minimum hourly rate (cl. 24.2, Schedule B.1.1).\n- Late-night addition: 4 times at $2.95, which is $11.80. This is the extra amount for Monday to Friday work between 10 pm and midnight (cl. 24.2).\n\nIn each case, the amount paid and the amount due were the same.\n\nI made a few assumptions:\n\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I did not check rostering rules or overtime.\n\nNothing more is needed for this pay period.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "d2abb6f42ff17e8091101018bdd14524",
+          "id": "msgbatch_016hiS6JGP3iubntcfVsyZFm"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpLBshAKkzbsnihzEy2",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a095-f95b-77ba-af95-3c1526011be0",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:49:51.682695Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006223",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4258,
+          "output_tokens": 393
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4258,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 393
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4258,
+    "output_tokens": 393,
+    "requests": 1
+  },
+  "user": "main"
+}

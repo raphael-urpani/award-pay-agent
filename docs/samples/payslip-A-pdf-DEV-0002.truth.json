@@ -1,0 +1,144 @@
+{
+  "classification": {
+    "reason": null,
+    "status": "printed",
+    "text": "Part-time Introductory"
+  },
+  "document": "payslip",
+  "employee_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "EMP-0002"
+  },
+  "employer_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "ER-10"
+  },
+  "format": "pdf",
+  "frequency": {
+    "reason": null,
+    "status": "printed",
+    "text": "Fortnightly"
+  },
+  "gaps": [],
+  "gross": {
+    "reason": null,
+    "status": "printed",
+    "text": "$1,181.67"
+  },
+  "layout": "A",
+  "lines": [
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "$707.85"
+      },
+      "component": "full",
+      "kind": "ordinary",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Ordinary hours"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "27.50"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "$25.74"
+      }
+    },
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "$233.31"
+      },
+      "component": "full",
+      "kind": "saturday",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Saturday"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "7.25"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "$32.18"
+      }
+    },
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "$231.66"
+      },
+      "component": "full",
+      "kind": "sunday",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Sunday"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "6.00"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "$38.61"
+      }
+    },
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "$8.85"
+      },
+      "component": "full",
+      "kind": "late_night",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Late night addition"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "3"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "$2.95"
+      }
+    }
+  ],
+  "pay_date": {
+    "reason": null,
+    "status": "printed",
+    "text": "2026-08-26"
+  },
+  "period_end": {
+    "reason": null,
+    "status": "printed",
+    "text": "2026-08-23"
+  },
+  "period_start": {
+    "reason": null,
+    "status": "printed",
+    "text": "2026-08-10"
+  }
+}

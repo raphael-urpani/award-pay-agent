@@ -1,0 +1,69 @@
+{
+  "case_id": "DEV-0148",
+  "document": "roster",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e78-5a00-71fe-8e8b-eb2e0f80c122",
+      "duration": "PT5.181397S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "{\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0148\"},\"classification\":{\"status\":\"read\",\"text\":\"Casual \u2013 L5\"},\"period_start\":{\"status\":\"read\",\"text\":\"06/07/2026\"},\"period_end\":{\"status\":\"read\",\"text\":\"19/07/2026\"},\"shifts\":[{\"date\":{\"status\":\"read\",\"text\":\"10/07/2026\"},\"start\":{\"status\":\"read\",\"text\":\"1015\"},\"finish\":{\"status\":\"read\",\"text\":\"1900\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"1345\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"1415\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"15/07/2026\"},\"start\":{\"status\":\"read\",\"text\":\"1645\"},\"finish\":{\"status\":\"read\",\"text\":\"0000\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"2100\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"2130\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"16/07/2026\"},\"start\":{\"status\":\"read\",\"text\":\"1245\"},\"finish\":{\"status\":\"read\",\"text\":\"2230\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"1715\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"1745\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"17/07/2026\"},\"start\":{\"status\":\"read\",\"text\":\"1200\"},\"finish\":{\"status\":\"read\",\"text\":\"1600\"},\"meal_break_start\":{\"status\":\"not_shown\"},\"meal_break_end\":{\"status\":\"not_shown\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"18/07/2026\"},\"start\":{\"status\":\"read\",\"text\":\"1715\"},\"finish\":{\"status\":\"read\",\"text\":\"2300\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"1830\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"1900\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"19/07/2026\"},\"start\":{\"status\":\"read\",\"text\":\"1045\"},\"finish\":{\"status\":\"read\",\"text\":\"1415\"},\"meal_break_start\":{\"status\":\"not_shown\"},\"meal_break_end\":{\"status\":\"not_shown\"},\"hours_shown\":{\"status\":\"not_shown\"}}]}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiBA2B3dg2YjkS75J8kri",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T13:23:01.767801Z",
+      "run_id": "01a28e78-5a00-71fe-8e8b-eb2d1d2c4f62",
+      "state": "complete",
+      "timestamp": "2026-12-19T13:23:02.932903Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.01441",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3150,
+          "output_tokens": 811
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3150,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 811
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3150,
+    "output_tokens": 811,
+    "requests": 1
+  }
+}

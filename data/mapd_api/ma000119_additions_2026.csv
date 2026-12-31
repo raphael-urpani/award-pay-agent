@@ -1,0 +1,3 @@
+award_code,clause,kind,amount,percent,days,window_start,window_end,payment_frequency,mapd_allowance,wage_allowance_fixed_id,version_number,operative_from,operative_to
+MA000119,24.2,early_morning,4.42,15,mon-fri,00:00,06:00,per hour or part thereof,Penalty—Monday to Friday—midnight to 6.00 am,11948,6,2026-07-01,
+MA000119,24.2,late_night,2.95,10,mon-fri,22:00,24:00,per hour or part thereof,Penalty—Monday to Friday—10.00 pm to midnight,11947,6,2026-07-01,

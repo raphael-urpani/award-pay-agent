@@ -1,0 +1,299 @@
+{
+  "breakdown": {
+    "format": {
+      "pdf": {
+        "all_fields_exact": 1.0,
+        "all_money_exact": 1.0,
+        "cases": 1,
+        "false_flags": 0,
+        "field_accuracy": 1.0,
+        "flagged": 0,
+        "true_flags": 0
+      },
+      "photo": {
+        "all_fields_exact": 1.0,
+        "all_money_exact": 1.0,
+        "cases": 1,
+        "false_flags": 0,
+        "field_accuracy": 1.0,
+        "flagged": 0,
+        "true_flags": 0
+      }
+    },
+    "payslip_layout": {
+      "A": {
+        "all_fields_exact": 1.0,
+        "all_money_exact": 1.0,
+        "cases": 1,
+        "false_flags": 0,
+        "field_accuracy": 1.0,
+        "flagged": 0,
+        "true_flags": 0
+      },
+      "C": {
+        "all_fields_exact": 1.0,
+        "all_money_exact": 1.0,
+        "cases": 1,
+        "false_flags": 0,
+        "field_accuracy": 1.0,
+        "flagged": 0,
+        "true_flags": 0
+      }
+    },
+    "roster_layout": {
+      "B": {
+        "all_fields_exact": 1.0,
+        "all_money_exact": 1.0,
+        "cases": 2,
+        "false_flags": 0,
+        "field_accuracy": 1.0,
+        "flagged": 0,
+        "true_flags": 0
+      }
+    }
+  },
+  "cases": {
+    "all_fields_exact": 1.0,
+    "all_money_exact": 1.0,
+    "cases": 2,
+    "false_flags": 0,
+    "flagged": 0,
+    "true_flags": 0
+  },
+  "cost": {
+    "per_case_usd": "0.074158",
+    "prices": {
+      "read_on": "2026-12-19",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    "pydantic_ai_total_usd": "0.148316",
+    "total_usd": "0.148316"
+  },
+  "fields": {
+    "layer1": {
+      "all": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 158,
+        "fields": 158,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "code": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 18,
+        "fields": 18,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "date": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 25,
+        "fields": 25,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "enum": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 10,
+        "fields": 10,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "money": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 18,
+        "fields": 18,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "quantity": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 23,
+        "fields": 23,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "structure": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 4,
+        "fields": 4,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "time": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 60,
+        "fields": 60,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      }
+    },
+    "layer2": {
+      "all": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 120,
+        "fields": 120,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "code": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 6,
+        "fields": 6,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "date": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 21,
+        "fields": 21,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "enum": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 6,
+        "fields": 6,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "money": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 16,
+        "fields": 16,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "quantity": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 7,
+        "fields": 7,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "structure": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 4,
+        "fields": 4,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      },
+      "time": {
+        "abstention_rate": 0.0,
+        "accuracy": 1.0,
+        "correct": 60,
+        "fields": 60,
+        "invention_rate": 0.0,
+        "inventions": 0,
+        "precision_when_answered": 1.0,
+        "right_abstentions": 0,
+        "wrong": 0,
+        "wrong_abstentions": 0
+      }
+    }
+  },
+  "latency": {
+    "cases_timed": 2,
+    "p50_s": 10.570326292014215,
+    "p95_s": 11.6641940419795
+  },
+  "run": {
+    "cache_used": true,
+    "cases": 2,
+    "max_cost_usd": "1.00",
+    "model": "claude-opus-5-5",
+    "offset": 22,
+    "prompt_version": "2202e1b315ac",
+    "run_id": "20261219T121256774467Z-claude-opus-5-5",
+    "schema_version": "8f8107679aa3",
+    "set": "dev",
+    "stopped": null
+  },
+  "tokens": {
+    "input": 19614,
+    "output": 3493
+  },
+  "verdict": {
+    "effects": {
+      "match": 2
+    },
+    "missed_underpayments": 0,
+    "needs_confirmation_rate": 0.0,
+    "v_true_mismatches": 0
+  }
+}

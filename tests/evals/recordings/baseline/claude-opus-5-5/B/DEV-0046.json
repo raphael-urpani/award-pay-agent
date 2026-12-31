@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5868,
+      "output_tokens": 1985,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0046",
+  "followed_up": false,
+  "latency_s": 22.766,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5af-0b61-72cc-bf79-1491f492e920",
+      "duration": "PT22.762649S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"1185.79\",\"paid_gross\":\"1154.61\",\"underpayment\":\"31.18\",\"lines\":[{\"kind\":\"Ordinary hours Mon-Fri (Level 1)\",\"paid_hours\":\"22.00\",\"paid_rate\":\"25.74\",\"paid_amount\":\"566.28\",\"correct_hours\":\"22.00\",\"correct_rate\":\"26.44\",\"correct_amount\":\"581.68\"},{\"kind\":\"Saturday\",\"paid_hours\":\"11.50\",\"paid_rate\":\"32.18\",\"paid_amount\":\"370.07\",\"correct_hours\":\"11.50\",\"correct_rate\":\"33.05\",\"correct_amount\":\"380.08\"},{\"kind\":\"Sunday\",\"paid_hours\":\"5.50\",\"paid_rate\":\"38.61\",\"paid_amount\":\"212.36\",\"correct_hours\":\"5.50\",\"correct_rate\":\"39.66\",\"correct_amount\":\"218.13\"},{\"kind\":\"Late night addition Mon-Fri 10pm-midnight (per hour or part)\",\"paid_hours\":\"2\",\"paid_rate\":\"2.95\",\"paid_amount\":\"5.90\",\"correct_hours\":\"2\",\"correct_rate\":\"2.95\",\"correct_amount\":\"5.90\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were underpaid by $31.18 for the pay period 12 to 25 October 2026. Your payslip and timesheet both show you as a Level 1 part-time employee. Under the Restaurant Industry Award 2020, the minimum hourly rate for Level 1 is $26.44 (clause 18, minimum rates). Your employer paid you $25.74 an hour, which is the lower Introductory level rate. Your weekend penalty rates were also worked out from that lower rate. Your hours are correct. They are: 22 weekday hours (Wed 14 Oct 9.25h, Fri 16 Oct 4.75h, Fri 23 Oct 8h), 11.5 Saturday hours (17 Oct 5h, 24 Oct 6.5h) and 5.5 Sunday hours (25 Oct), with meal breaks left out. Under clause 29 (penalty rates), the Level 1 rates you should have received are: Saturday $33.05 an hour (125%) and Sunday $39.66 an hour (150%). You were paid $32.18 and $38.61. Your Friday 16 October shift ran from 10pm to 11:45pm. That is 1 hour and part of a second hour, so you are owed 2 late-night additions of $2.95 each ($5.90). Your employer paid this correctly. The minimum due is $581.68 + $380.08 + $218.13 + $5.90 = $1,185.79. You were paid $1,154.61, so the shortfall is $31.18.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKh1MbFVS2gKZxvNiAGy",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:34:02.083081Z",
+      "run_id": "01a2a5af-0b61-72cc-bf79-1490b715f9be",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:34:09.510801Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0851512",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 5868,
+          "output_tokens": 1985,
+          "thinking_tokens": 1064
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 115764,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1064,
+        "output_tokens": 1985
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 5868,
+    "output_tokens": 1985,
+    "requests": 1
+  },
+  "variant": "B"
+}

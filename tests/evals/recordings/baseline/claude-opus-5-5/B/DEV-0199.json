@@ -1,0 +1,165 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3596,
+      "output_tokens": 2000,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5652,
+      "output_tokens": 1315,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0199",
+  "followed_up": true,
+  "latency_s": 45.319,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5fd-a9ea-7332-b1ac-5fa63aa02935",
+      "duration": "PT22.393682S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"need_information\",\"expected_gross\":null,\"paid_gross\":\"1193.52\",\"underpayment\":null,\"lines\":[{\"kind\":\"Ordinary hours (Thu 1 Apr 18:00\u201324:00 less 30-min break, Fri 2 Apr 00:00\u201301:30, Fri 2 Apr 09:45\u201318:00 less 30-min break)\",\"paid_hours\":\"14.75\",\"paid_rate\":\"40.16\",\"paid_amount\":\"592.36\",\"correct_hours\":\"14.75\",\"correct_rate\":\"40.16\",\"correct_amount\":\"592.36\"},{\"kind\":\"Saturday (Sat 3 Apr 11:30\u201315:45)\",\"paid_hours\":\"4.25\",\"paid_rate\":\"48.20\",\"paid_amount\":\"204.85\",\"correct_hours\":\"4.25\",\"correct_rate\":\"48.20\",\"correct_amount\":\"204.85\"},{\"kind\":\"Late night addition Mon\u2013Fri 10pm\u2013midnight (Thu 1 Apr 22:00\u201324:00)\",\"paid_hours\":\"2\",\"paid_rate\":\"2.95\",\"paid_amount\":\"5.90\",\"correct_hours\":\"2\",\"correct_rate\":\"2.95\",\"correct_amount\":\"5.90\"},{\"kind\":\"Early morning addition Mon\u2013Fri midnight\u20136am (Fri 2 Apr 00:00\u201301:30, 1.5 hrs = 2 hours or part)\",\"paid_hours\":\"2\",\"paid_rate\":\"4.42\",\"paid_amount\":\"8.84\",\"correct_hours\":\"2\",\"correct_rate\":\"4.42\",\"correct_amount\":\"8.84\"},{\"kind\":\"Public holiday (Easter Monday 29 Mar, start 10:45, finish time missing)\",\"paid_hours\":\"4.75\",\"paid_rate\":\"80.33\",\"paid_amount\":\"381.57\",\"correct_hours\":null,\"correct_rate\":\"80.33\",\"correct_amount\":null}],\"cant_check_reasons\":[],\"missing_information\":[{\"field\":\"Finish (OUT) time for the shift on Monday 29/03/2027 (Easter Monday public holiday)\",\"reason\":\"The timesheet shows a start time of 10:45 but no finish time, so the hours worked on the public holiday cannot be worked out. This is needed to calculate the public holiday pay, to check the public holiday minimum payment, and to check whether any of that shift fell between 10pm and 6am.\"}],\"explanation\":\"I can't finish this check because your timesheet is missing the finish time for your Easter Monday shift on 29 March 2027. It only shows you started at 10:45.\\n\\nEverything else on the payslip matches the minimums for a casual Level 6 cook grade 5 under the Restaurant Industry Award 2020.\\n\\n- Ordinary hours: Your weekday hours come to 14.75. That is Thursday 6pm to 1:30am less a 30-minute break, plus Friday 9:45am to 6pm less a 30-minute break. At the casual ordinary rate of $40.16 (clauses 11 and 18), that is $592.36. This is correct.\\n- Saturday: 4.25 hours at $48.20 is $204.85 (clause 29). This is correct.\\n- Late night addition: You worked 2 hours between 10pm and midnight on Thursday. At $2.95 per hour or part of an hour, that is $5.90 (clause 29). This is correct.\\n- Early morning addition: You worked 1.5 hours between midnight and 6am on Friday. This counts as 2 'hours or part of an hour' at $4.42, which is $8.84 (clause 29). This is correct.\\n\\nFor Easter Monday, you were paid 4.75 hours at the casual public holiday rate of $80.33, which is $381.57 (clause 29). That would mean you finished at 15:30. Without the actual finish time I can't confirm this. If you worked longer, you were underpaid.\\n\\nPlease provide the finish time for 29 March so the check can be completed.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKoZ5ViUAtFHUtMFsTuW",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T02:59:54.485142Z",
+      "run_id": "01a2a5fd-a9ea-7332-b1ac-5fa5018028a1",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:00:01.276239Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0763632",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 3596,
+          "output_tokens": 2000,
+          "thinking_tokens": 688
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 113492,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 688,
+        "output_tokens": 2000
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5fd-a9ea-7332-b1ac-5fa63aa02935",
+      "duration": "PT22.879993S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQS3wgKEAgkGAI4AUIIdGhpbmtpbmcSDEMSugZRv11sIiLqXBoMDxflrViZBUkivJRGIjCdPk34WvUQ7ve3aEcLzU6J+bta86vDe82DmaKHem7+zSWTpFp7XUjiwAEaAmI4mjsq/AeHqcAExj0prQCiiLb/zfObc2Srzt5vTzUCplt08fSZGNFLiJtv9UH4SXVE5N8bEalsmVyWv8DWB0imFTNd6FOOQPtCX96ug3AWT0jXFIPg8Id/TwFRB9TIkIiBocgBsdHCiQ1b30Iqels0kOPd4RKcB2I1SSrXgvK8oOQWnZMoUwo50+K0O2X1utKJCgBf+FeCrJBnPnLBPL9LN6Nm43+4JobtvVq7r/CHdWe1xCH7omSuhbnj8RRQTsiV+zaQHe3seaIAhb1F5J5AvnfGCudo+kFgnSQlWTJV70lz5swS8VLbqTSBD2hk2sWYP58NzIGwf2tyXHHWT+eljJyGrrvBQES75Slp1R1oPRhQ7lnXz8k6vGJosI9NHpWDAOprHhGGqyIyKYCs1V7mRlbg0+xevXnJI7jJuL/4aWi6hk1Qoz4umB0xqkIpLkQsEHiMRXJ0NY20h+HOBUCooPKtKS96qLDbSHFKy3i7VNU0flRspJzgGA5yMkTdvPn9Wsi31sW/MWEhH8XBlXmjSmcBvNbSSSKHbTA1ZoYKKuiF+B4GeiqTD5BYzrgMOPR0HPY6TJ4wLXmff1gAs+rNyjzadZTM+d7iCOd9djumbSse0Mbd5ui1aqMhckxVguaUBPIL128apMMSI7rtH/I3+BpFAkkyP/2Dn86AljqJR/vEr0xAAgc3A3uotXPwUKrcaLx3EY7Ot79De2iwge4IE0eRmVZrDG0JZAAmr1r4BsA2oIFNL4ESWxDyxQPfGG5V9qyO+clF/1bUgeIXlA0LlojVrUYgBP51zpzt9chOqopLzHZsGpQgRJ7mI8EjX1hoDSGpE0yJ5FLjD9j+/2+05k0CdhLqxtlVMtzIkv/uH8OFQb5gMl1hOJSowm47gDd0OSw8vrzPIJAIYrMJ+c0gvLiNU4Jz6RF22D5aXYrVsqLxCYDCVPWmkbhPcOK0mswoRPHpbBRNErcsq04ogKsFmXBZlGb/tS3vJvojQYItTMri+iZph0e69WRZ/VFo61vMd4FOuSMDm+Ip3K4h6jLDN9g7CfSEUkZ/uBspC0EjcBgXnezyUCnVZgu+aFmYe4yLRYsAOouyJNwL9y5Zb42HiSEVFmfgG9BTkekPc2k7JvTWwwbJgKUeAXHZuzOAAMKBvbwFXMCx1oImMFu3MfvyKu1xiB8khGxaf3zw5IPCEncsOhmBi4PIq4Q/Wgq6ygPASLOg/Rb7dOf0umZFgaoddVcEnsjb9/0+iTW/JLBw3B8sEAbL0aquCd5uKi2c//PE2302mcneRSvqIu/iq6ILgoCoPVki1rg3U1D0Bw96D/1GxiINKjt+n3oVEKQOa2HBOhRrk+q6EjryxoP4tZtws04YAQ=="
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"1193.52\",\"paid_gross\":\"1193.52\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours (Thu 1 Apr 18:00\u201324:00 less 30-min break, Fri 2 Apr 00:00\u201301:30, Fri 2 Apr 09:45\u201318:00 less 30-min break)\",\"paid_hours\":\"14.75\",\"paid_rate\":\"40.16\",\"paid_amount\":\"592.36\",\"correct_hours\":\"14.75\",\"correct_rate\":\"40.16\",\"correct_amount\":\"592.36\"},{\"kind\":\"Saturday (Sat 3 Apr 11:30\u201315:45)\",\"paid_hours\":\"4.25\",\"paid_rate\":\"48.20\",\"paid_amount\":\"204.85\",\"correct_hours\":\"4.25\",\"correct_rate\":\"48.20\",\"correct_amount\":\"204.85\"},{\"kind\":\"Public holiday (Easter Monday 29 Mar 10:45\u201315:30)\",\"paid_hours\":\"4.75\",\"paid_rate\":\"80.33\",\"paid_amount\":\"381.57\",\"correct_hours\":\"4.75\",\"correct_rate\":\"80.33\",\"correct_amount\":\"381.57\"},{\"kind\":\"Late night addition Mon\u2013Fri 10pm\u2013midnight (Thu 1 Apr 22:00\u201324:00)\",\"paid_hours\":\"2\",\"paid_rate\":\"2.95\",\"paid_amount\":\"5.90\",\"correct_hours\":\"2\",\"correct_rate\":\"2.95\",\"correct_amount\":\"5.90\"},{\"kind\":\"Early morning addition Mon\u2013Fri midnight\u20136am (Fri 2 Apr 00:00\u201301:30, 1.5 hrs = 2 hours or part)\",\"paid_hours\":\"2\",\"paid_rate\":\"4.42\",\"paid_amount\":\"8.84\",\"correct_hours\":\"2\",\"correct_rate\":\"4.42\",\"correct_amount\":\"8.84\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were paid correctly this pay period. Your payslip gross of $1,193.52 is exactly the minimum due under the Restaurant Industry Award 2020 for a casual Level 6 cook grade 5.\\n\\nHow it works out:\\n\\n- **Easter Monday (29 March), 10:45am to 3:30pm:** 4.75 hours at the casual public holiday rate of $80.33 is $381.57 (clause 29). This is above the 2-hour casual minimum engagement in clause 11.\\n- **Ordinary hours:** Thursday 6pm to 1:30am less a 30-minute break, plus Friday 9:45am to 6pm less a 30-minute break, is 14.75 hours. At the casual rate of $40.16 (clauses 11 and 18), that is $592.36.\\n- **Saturday, 11:30am to 3:45pm:** 4.25 hours at $48.20 is $204.85 (clause 29).\\n- **Late night addition:** 10pm to midnight on Thursday is 2 hours at $2.95, which is $5.90 (clause 29).\\n- **Early morning addition:** midnight to 1:30am on Friday is 1.5 hours. This is paid per hour or part of an hour, so it counts as 2 at $4.42, which is $8.84 (clause 29).\\n\\nTotal minimum due: $1,193.52, which is exactly what you were paid.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKobLApiLi3TUdE1UTSj",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T03:00:16.885383Z",
+      "run_id": "01a2a5fe-0172-7557-a452-17d9787bbf63",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:00:30.661027Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0708872",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 5652,
+          "output_tokens": 1315,
+          "thinking_tokens": 187
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 115548,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 187,
+        "output_tokens": 1315
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 219792,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9248,
+    "output_tokens": 3315,
+    "requests": 2
+  },
+  "variant": "B"
+}

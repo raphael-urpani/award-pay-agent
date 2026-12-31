@@ -1,0 +1,100 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 7812,
+      "output_tokens": 903,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0015",
+  "followed_up": false,
+  "latency_s": 157.535,
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "8626b3433112",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a618-a6aa-74cb-bf46-0ae56d916a21",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"cant_check\",\"cant_check_reasons\":[\"Part of the shift on Tuesday 26 January 2027 (a Monday-to-Friday public holiday, Australia Day) falls between 10 pm and 6 am: the shift runs 4:00 pm to 12:00 am, so 10 pm to midnight is worked on the public holiday.\"],\"explanation\":\"I can't give you a verdict on this payslip. On Tuesday 26 January 2027 (Australia Day, a Monday-to-Friday public holiday) you worked 4:00 pm to midnight, with an unpaid 30-minute meal break. That includes the hours from 10 pm to midnight, and those hours fall in a situation this check doesn't cover. The public holiday rate under clause 34 of the Restaurant Industry Award 2020 and the late-night addition for 10 pm to midnight under clause 25 can't be combined here without a separate check. The other shifts look consistent with the payslip. They add up to 20.25 ordinary hours (6.5 + 3.5 + 6.25 + 4.0), the same as the 20.25 hours paid, and the public holiday shift is 7.5 hours, the same as the 7.5 hours paid. I haven't decided whether the rates are right, because I can't total the public holiday pay. Please have this pay period checked manually, for example by the Fair Work Ombudsman or a payroll specialist, paying attention to the late-night hours on the public holiday.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "41e0a8f8652f2e9413aeff47b63d6965",
+          "id": "msgbatch_01XANHfWTQynKW7xyj6tXKpK"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKqqRPiux9bf5SjKmAod",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a618-a6aa-74cb-bf46-0ae48e1699e9",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:32:00.636586Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.012327",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 7812,
+          "output_tokens": 903,
+          "thinking_tokens": 415
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 7812,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 415,
+        "output_tokens": 903
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 7812,
+    "output_tokens": 903,
+    "requests": 1
+  },
+  "variant": "A"
+}

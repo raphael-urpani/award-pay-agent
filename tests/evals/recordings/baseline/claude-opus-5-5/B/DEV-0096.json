@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9545,
+      "output_tokens": 2837,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0096",
+  "followed_up": false,
+  "latency_s": 29.189,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b7-99c7-71c8-ba64-c6152403dc0b",
+      "duration": "PT29.184037S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"2498.71\",\"paid_gross\":\"2193.00\",\"underpayment\":\"305.71\",\"lines\":[{\"kind\":\"Ordinary hours (Mon\u2013Fri, excluding public holiday)\",\"paid_hours\":\"58.75\",\"paid_rate\":\"25.74\",\"paid_amount\":\"1512.23\",\"correct_hours\":\"49.25\",\"correct_rate\":\"25.74\",\"correct_amount\":\"1267.70\"},{\"kind\":\"Public holiday (Tue 3 Nov 2026, Melbourne Cup)\",\"paid_hours\":null,\"paid_rate\":null,\"paid_amount\":null,\"correct_hours\":\"9.5\",\"correct_rate\":\"57.92\",\"correct_amount\":\"550.24\"},{\"kind\":\"Sunday\",\"paid_hours\":\"17.25\",\"paid_rate\":\"38.61\",\"paid_amount\":\"666.02\",\"correct_hours\":\"17.25\",\"correct_rate\":\"38.61\",\"correct_amount\":\"666.02\"},{\"kind\":\"Late night addition (Mon\u2013Fri 10 pm to midnight)\",\"paid_hours\":\"5\",\"paid_rate\":\"2.95\",\"paid_amount\":\"14.75\",\"correct_hours\":\"5\",\"correct_rate\":\"2.95\",\"correct_amount\":\"14.75\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were underpaid by $305.71 for the fortnight of 2 to 15 November 2026. You are a full-time adult employee at the Introductory level. For this period the pay guide gives these rates under the minimum wage clause (clause 18) and the penalty rates clause (clause 29) of the Restaurant Industry Award 2020: $25.74 an hour for ordinary weekday hours, $38.61 an hour on Sunday, and $57.92 an hour (225%) on a public holiday. There is also an extra $2.95 for each hour or part of an hour worked between 10 pm and midnight, Monday to Friday. Your timesheet shows the following, after taking out the 30-minute meal breaks. (1) On Tuesday 3 November, Melbourne Cup Day, you worked 9.5 hours. That is a public holiday, so you should get 9.5 \u00d7 $57.92 = $550.24. Instead, your payslip includes those hours in 'Ordinary hours' at $25.74. (2) Your other weekday shifts add up to 49.25 ordinary hours on 4, 5, 9, 10, 12 and 13 November, which is $1,267.70. (3) Your Sunday hours were 9.5 on 8 November and 7.75 on 15 November, 17.25 hours in total, which is $666.02. These were paid correctly. (4) You get 5 late-night additions: 1 for the 10:00 to 10:30 pm work on 5 November, and 2 each for 12 and 13 November, when you worked until midnight. That is $14.75, which was paid correctly. The minimum due is $2,498.71, but your gross pay was $2,193.00. The whole shortfall comes from your public holiday hours being paid at the ordinary rate instead of the public holiday rate. You could raise this with your employer or contact the Fair Work Ombudsman.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhicoC9iJTD1r4QKD1P",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:43:22.825617Z",
+      "run_id": "01a2a5b7-99c7-71c8-ba64-c6149ec34c28",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:43:29.298440Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.1168992",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9545,
+          "output_tokens": 2837,
+          "thinking_tokens": 1780
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119441,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1780,
+        "output_tokens": 2837
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9545,
+    "output_tokens": 2837,
+    "requests": 1
+  },
+  "variant": "B"
+}

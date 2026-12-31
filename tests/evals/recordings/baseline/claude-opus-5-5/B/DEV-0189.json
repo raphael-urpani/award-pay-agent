@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9560,
+      "output_tokens": 2116,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0189",
+  "followed_up": false,
+  "latency_s": 23.654,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b5-36f1-71d2-8ea9-572576b887ac",
+      "duration": "PT23.648409S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"2227.96\",\"paid_gross\":\"2227.96\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours Mon-Fri (29/12, 31/12, 5/1, 6/1, 7/1, 8/1)\",\"paid_hours\":\"35.75\",\"paid_rate\":\"32.13\",\"paid_amount\":\"1148.65\",\"correct_hours\":\"35.75\",\"correct_rate\":\"32.13\",\"correct_amount\":\"1148.65\"},{\"kind\":\"Saturday (2/1, 9/1)\",\"paid_hours\":\"8.50\",\"paid_rate\":\"40.16\",\"paid_amount\":\"341.36\",\"correct_hours\":\"8.50\",\"correct_rate\":\"40.16\",\"correct_amount\":\"341.36\"},{\"kind\":\"Sunday (3/1)\",\"paid_hours\":\"7.00\",\"paid_rate\":\"48.20\",\"paid_amount\":\"337.40\",\"correct_hours\":\"7.00\",\"correct_rate\":\"48.20\",\"correct_amount\":\"337.40\"},{\"kind\":\"Public holiday - New Year's Day (1/1)\",\"paid_hours\":\"5.50\",\"paid_rate\":\"72.29\",\"paid_amount\":\"397.60\",\"correct_hours\":\"5.50\",\"correct_rate\":\"72.29\",\"correct_amount\":\"397.60\"},{\"kind\":\"Late night addition Mon-Fri 10pm-midnight (8/1, 22:00-22:45)\",\"paid_hours\":\"1\",\"paid_rate\":\"2.95\",\"paid_amount\":\"2.95\",\"correct_hours\":\"1\",\"correct_rate\":\"2.95\",\"correct_amount\":\"2.95\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were paid correctly for this pay period (28/12/2026 to 10/01/2027). You are an adult part-time Level 6 cook grade 5 (tradesperson) under the Restaurant Industry Award 2020, so your minimum ordinary hourly rate is $32.13 (clause 18, minimum rates, per the July 2026 pay guide). After taking out the unpaid meal breaks shown on your timesheet, you worked 35.75 weekday hours ($1,148.65), 8.5 Saturday hours at $40.16 ($341.36), 7 Sunday hours at $48.20 ($337.40) and 5.5 hours on New Year's Day (a public holiday) at $72.29 ($397.60) \u2013 these are the weekend and public holiday penalty rates in clause 29. Your shift on Friday 8 January ran until 10:45 pm, so you were owed the late-night addition of $2.95 for the part hour worked after 10 pm (clause 29, Monday-Friday late night work); your New Year's Day shift finished at exactly 10 pm, so no late-night time arose there. Your 6 January shift started at 6:15 am, after the midnight-6 am window, so no early-morning addition was due. The minimum due is $2,227.96, which exactly matches the total gross on your payslip, so you have not been underpaid.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhX7p7futeSXXz24e6o",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:40:46.452442Z",
+      "run_id": "01a2a5b5-36f1-71d2-8ea9-572468da835b",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:40:53.596469Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.1025392",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9560,
+          "output_tokens": 2116,
+          "thinking_tokens": 1112
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119456,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1112,
+        "output_tokens": 2116
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9560,
+    "output_tokens": 2116,
+    "requests": 1
+  },
+  "variant": "B"
+}

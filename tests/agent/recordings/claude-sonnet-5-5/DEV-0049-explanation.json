@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2104,
+      "output_tokens": 408,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0049",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "4f1c449e5053",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5d8-c14d-777d-bc6e-df08b6e1384f",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 6 to 12 July 2026, and it was at least the award minimum. I worked out $446.82 as the expected gross, and your paid gross was $446.82.\n\nThe pay covers 16.5 ordinary hours at $27.08 an hour, which is the minimum hourly rate for Level 2 (cl. 18.1 and Schedule B.1.1). It came from three shifts:\n\n- 7 July 2026: 10:30 am to 8:30 pm, with an unpaid meal break from 3:00 pm to 3:30 pm. That is 9.5 hours worked, due $257.26.\n- 8 July 2026: 8:45 am to 12:30 pm, 3.75 hours, due $101.55.\n- 9 July 2026: 11:00 am to 2:15 pm, 3.25 hours, due $88.01.\n\nAll three shifts fell on weekdays, so the weekday rate applied.\n\nI made a few assumptions:\n\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I did not check rostering rules or overtime.\n\nNothing more is needed for this pay period.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "c3d7b8bb1e672486f76e82199b5093f7",
+          "id": "msgbatch_01BkGP7B9LBXvUfZgdeLU79y"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKkVnWpqbfJwsrWoGdM8",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a5d8-c14d-777d-bc6e-df0749b49de0",
+      "state": "complete",
+      "timestamp": "2026-12-24T02:20:55.133193Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.004144",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2104,
+          "output_tokens": 408
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2104,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 408
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2104,
+    "output_tokens": 408,
+    "requests": 1
+  },
+  "user": "main"
+}

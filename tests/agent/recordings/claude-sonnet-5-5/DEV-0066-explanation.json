@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3069,
+      "output_tokens": 674,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0066",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "d62adaea1703",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a095-f960-71cc-82ed-b3e3c3b9495b",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 29 March to 4 April 2027 as a casual employee at Level 4. You were underpaid by $235.64. I worked out $988.43 was due and your pay was $752.79.\n\n4 hours worked on the public holiday, 29 March 2027, were paid as ordinary hours at $36.81 an hour instead of $73.63.\n\nHere is how the lines compare:\n\n- **Ordinary hours (30 March and 2 April 2027):** you were paid for 17.75 hours at $36.81, which is $653.38. Only 13.75 hours at $36.81, or $506.14, were due as ordinary hours. The rate is the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3). The extra hours paid here were due on the public holiday line.\n- **Saturday hours (3 April 2027):** you were paid for 2.25 hours at $44.18, which is $99.41. You were due 4.25 hours at $44.18, which is $187.77. Saturday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.3).\n- **Public holiday hours (29 March 2027):** nothing was paid on this line. You were due 4 hours at $73.63, which is $294.52. Public holiday work is paid at 250% of the minimum hourly rate (cl. 24.2, Schedule B.1.3).\n\nYou were due $294.52 for those hours but were paid $147.24 for them as ordinary hours, and you were also due $88.36 more for Saturday hours, so you are $235.64 short ($294.52 \u2212 $147.24 + $88.36 = $235.64).\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "47ffa64d4994277b0922d47cbeaf5f32",
+          "id": "msgbatch_016hiS6JGP3iubntcfVsyZFm"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpLBuBTSvPDn5v9m82U",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a095-f960-71cc-82ed-b3e2ab363502",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:49:51.687724Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006439",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3069,
+          "output_tokens": 674
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3069,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 674
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3069,
+    "output_tokens": 674,
+    "requests": 1
+  },
+  "user": "main"
+}

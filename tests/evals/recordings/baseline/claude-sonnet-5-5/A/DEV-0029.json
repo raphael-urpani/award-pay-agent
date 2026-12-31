@@ -1,0 +1,100 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 7730,
+      "output_tokens": 2417,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0029",
+  "followed_up": false,
+  "latency_s": 162.878,
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "8626b3433112",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a614-d2c2-75a1-a00a-41a072f5d795",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"982.44\",\"paid_gross\":\"881.06\",\"underpayment\":\"101.38\",\"lines\":[{\"kind\":\"Ordinary hours Mon-Fri and Sat (Level 3 part-time)\",\"paid_hours\":\"24.25\",\"paid_rate\":\"27.9700\",\"paid_amount\":\"678.27\",\"correct_hours\":\"24.25\",\"correct_rate\":\"27.9700\",\"correct_amount\":\"678.27\"},{\"kind\":\"Sunday ordinary hours (150%)\",\"paid_hours\":\"7.25\",\"paid_rate\":\"27.9700\",\"paid_amount\":\"202.78\",\"correct_hours\":\"7.25\",\"correct_rate\":\"41.9550\",\"correct_amount\":\"304.17\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"The roster shows 31.5 paid hours after unpaid 30-minute meal breaks: Thu 20 May 8.00, Sun 23 May 7.25, Mon 24 May 3.75, Tue 25 May 7.50 and Wed 26 May 5.00. All shifts are in the 2026-27 award year, none is a public holiday, and none is a casual shift. The only work outside Monday to Friday is the Sunday 23 May shift (16:15 to 00:00, less the break). No Monday-to-Friday work falls after 10 pm. Your payslip pays all 31.5 hours at the flat base rate of $27.97 (31.5 x 27.97 = $881.06). Under the Restaurant Industry Award 2020, the Sunday penalty rate clause says full-time and part-time employees must be paid 150% of the ordinary hourly rate for ordinary hours on a Sunday. The Sunday hours should therefore have been paid at $41.955 an hour (150% of $27.97). I took $27.97 as the Level 3 base rate because it is the rate shown on your payslip. I have not been able to confirm it against the published 2026-27 award rate table. The calculation is 24.25 hours x $27.97 = $678.27, plus 7.25 hours x $41.955 = $304.17, which gives a minimum of $982.44. You were paid $881.06, so you are underpaid by $101.38. The Sunday shortfall is large enough that this holds unless the true base rate is much lower than $27.97.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "60533c0edad870d54b12f84ea0e5874c",
+          "id": "msgbatch_01WrXRrBEXMdkrZxyoGeWQty"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKqZ6CccTrsSteCkwPKd",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a614-d2c2-75a1-a00a-419f6c9fb2bc",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:27:55.122647Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.019815",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 7730,
+          "output_tokens": 2417,
+          "thinking_tokens": 1644
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 7730,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1644,
+        "output_tokens": 2417
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 7730,
+    "output_tokens": 2417,
+    "requests": 1
+  },
+  "variant": "A"
+}

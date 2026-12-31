@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1266,
+      "output_tokens": 256,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0133",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "241d6cdd750a",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09f-aa7e-7521-899f-89ec34a51b1c",
+      "duration": "PT2.661971S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't finish checking this pay yet. Your payslip doesn't show the amount on the \"Saturday hours\" line, so I can't compare what you were paid with what was due for the pay period from 21 December 2026 to 3 January 2027.\n\nThe payslip shows a paid gross of $1704.85. I haven't worked out an expected gross, because the check isn't complete.\n\nIf you can tell me the amount on the \"Saturday hours\" line, I can finish the check.\n\nI made these assumptions:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nI checked this as a part-time employee at Level 4.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHq7589Eqvg6SFEhca8X",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:59:08.160149Z",
+      "run_id": "01a2a09f-aa7e-7521-899f-89eb1b529672",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:59:10.822088Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005092",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1266,
+          "output_tokens": 256
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1266,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 256
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1266,
+    "output_tokens": 256,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

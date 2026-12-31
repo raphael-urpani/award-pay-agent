@@ -1,0 +1,223 @@
+{
+  "answer": {
+    "expected_gross": "785.97",
+    "expected_payslip": {
+      "classification": "casual Level 4",
+      "employee_code": "EMP-0149",
+      "employer_code": "ER-09",
+      "gross": "785.97",
+      "lines": [
+        {
+          "amount": "156.44",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 255,
+          "rate": "36.81"
+        },
+        {
+          "amount": "206.16",
+          "count": null,
+          "kind": "sunday",
+          "minutes": 240,
+          "rate": "51.54"
+        },
+        {
+          "amount": "423.37",
+          "count": null,
+          "kind": "public_holiday",
+          "minutes": 345,
+          "rate": "73.63"
+        }
+      ],
+      "pay_date": "2026-09-30",
+      "period_end": "2026-09-27",
+      "period_start": "2026-09-21"
+    },
+    "expected_verdict": "correct",
+    "paid_gross": "785.97",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "156.44",
+        "pay_lines": [
+          {
+            "amount": "156.4425",
+            "day_kind": "weekday",
+            "hours": "4.25",
+            "minutes": 255,
+            "rate": "36.81",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "weekday",
+              "employment_group": "casual",
+              "hourly": "36.81",
+              "level": "Level 4",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5094",
+              "percent": "125",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0149-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "423.37",
+        "pay_lines": [
+          {
+            "amount": "423.3725",
+            "day_kind": "public_holiday",
+            "hours": "5.75",
+            "minutes": 345,
+            "rate": "73.63",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "public_holiday",
+              "employment_group": "casual",
+              "hourly": "73.63",
+              "level": "Level 4",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Public holiday",
+              "penalty_fixed_id": "5098",
+              "percent": "250",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0149-S02",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "206.16",
+        "pay_lines": [
+          {
+            "amount": "206.16",
+            "day_kind": "sunday",
+            "hours": "4",
+            "minutes": 240,
+            "rate": "51.54",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "sunday",
+              "employment_group": "casual",
+              "hourly": "51.54",
+              "level": "Level 4",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Sunday - Level 3 to 6",
+              "penalty_fixed_id": "5097",
+              "percent": "175",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0149-S03",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "0.00"
+  },
+  "case_id": "DEV-0149",
+  "employee": {
+    "code": "EMP-0149",
+    "employment_type": "casual",
+    "level": "Level 4"
+  },
+  "employer": {
+    "code": "ER-09",
+    "name": "Synthetic Restaurant 09"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:casual",
+      "frequency:weekly",
+      "has_public_holiday",
+      "level:Level 4",
+      "verdict:correct"
+    ]
+  },
+  "pay_period": {
+    "end": "2026-09-27",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2026-09-30",
+    "start": "2026-09-21"
+  },
+  "payslip": {
+    "classification": "casual Level 4",
+    "employee_code": "EMP-0149",
+    "employer_code": "ER-09",
+    "gross": "785.97",
+    "lines": [
+      {
+        "amount": "156.44",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 255,
+        "rate": "36.81"
+      },
+      {
+        "amount": "206.16",
+        "count": null,
+        "kind": "sunday",
+        "minutes": 240,
+        "rate": "51.54"
+      },
+      {
+        "amount": "423.37",
+        "count": null,
+        "kind": "public_holiday",
+        "minutes": 345,
+        "rate": "73.63"
+      }
+    ],
+    "pay_date": "2026-09-30",
+    "period_end": "2026-09-27",
+    "period_start": "2026-09-21"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2026-09-22",
+        "finish": "14:15:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0149-S01",
+        "start": "10:00:00"
+      },
+      {
+        "date": "2026-09-25",
+        "finish": "13:15:00",
+        "meal_break_end": "09:15:00",
+        "meal_break_start": "08:45:00",
+        "shift_id": "DEV-0149-S02",
+        "start": "07:00:00"
+      },
+      {
+        "date": "2026-09-27",
+        "finish": "23:30:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0149-S03",
+        "start": "19:30:00"
+      }
+    ]
+  }
+}

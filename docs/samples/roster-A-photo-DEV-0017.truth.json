@@ -1,0 +1,220 @@
+{
+  "classification": {
+    "reason": null,
+    "status": "printed",
+    "text": "Part-time Level 4"
+  },
+  "document": "roster",
+  "employee_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "EMP-0017"
+  },
+  "format": "photo",
+  "gaps": [],
+  "layout": "A",
+  "period_end": {
+    "reason": null,
+    "status": "printed",
+    "text": "2026-08-16"
+  },
+  "period_start": {
+    "reason": null,
+    "status": "printed",
+    "text": "2026-08-03"
+  },
+  "shifts": [
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "2026-08-04"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "14:15"
+      },
+      "hours_shown": {
+        "reason": null,
+        "status": "printed",
+        "text": "4.50"
+      },
+      "meal_break_end": {
+        "reason": "absent",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_start": {
+        "reason": "absent",
+        "status": "missing",
+        "text": null
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "09:45"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "2026-08-06"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "16:15"
+      },
+      "hours_shown": {
+        "reason": null,
+        "status": "printed",
+        "text": "5.75"
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "13:30"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "13:00"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "10:00"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "2026-08-07"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "03:00"
+      },
+      "hours_shown": {
+        "reason": null,
+        "status": "printed",
+        "text": "9.25"
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "22:00"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "21:30"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "17:15"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "2026-08-10"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "21:45"
+      },
+      "hours_shown": {
+        "reason": null,
+        "status": "printed",
+        "text": "4.75"
+      },
+      "meal_break_end": {
+        "reason": "absent",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_start": {
+        "reason": "absent",
+        "status": "missing",
+        "text": null
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "17:00"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "2026-08-12"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "20:15"
+      },
+      "hours_shown": {
+        "reason": null,
+        "status": "printed",
+        "text": "9.50"
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "15:15"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "14:45"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "10:15"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "2026-08-13"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "16:00"
+      },
+      "hours_shown": {
+        "reason": null,
+        "status": "printed",
+        "text": "5.50"
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "13:00"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "12:30"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "10:00"
+      }
+    }
+  ]
+}

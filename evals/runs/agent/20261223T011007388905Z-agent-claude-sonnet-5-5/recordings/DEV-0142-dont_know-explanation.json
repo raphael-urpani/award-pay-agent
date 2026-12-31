@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1176,
+      "output_tokens": 335,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0142",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "7bf70835d0b4",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "16c085fc1945",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a073-4c54-70da-972f-d5c03002820e",
+      "duration": "PT3.738401S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I couldn't finish checking this pay yet. Your pay period ran from 25 January 2027 to 7 February 2027, and your payslip shows a paid gross of $2677.31. You're a full-time Level 5 employee.\n\nThe problem is that your payslip doesn't show the rate on the \"Late-night addition\" line. Without that rate, I can't work out what that line was meant to pay, so I haven't compared anything with what you were paid. I also haven't worked out an expected gross.\n\nTo check it, I need the rate for that line. You can find it on a fuller version of your payslip, in your payroll or pay portal, or by asking your employer which rate they used for the late-night addition. Once I have it, I can run the check again.\n\nFor this check I assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I didn't check rostering rules or overtime.\n\nYou didn't give me any other values to use.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHmQjunCxEH155BYJBFV",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:10:40.469858Z",
+      "run_id": "01a2a073-4c54-70da-972f-d5bfc7c28232",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:10:44.208111Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005702",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1176,
+          "output_tokens": 335
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1176,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 335
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1176,
+    "output_tokens": 335,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

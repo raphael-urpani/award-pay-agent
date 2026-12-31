@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1276,
+      "output_tokens": 271,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0117",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "80a5cdc14539",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a0bd-d748-7486-9526-103fe00813c6",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I need to confirm one detail before I can finish checking your pay for 12 to 18 July 2027.\n\nI couldn't read the rate on the \"Sunday hours\" line on your payslip. Without it, I can't work out whether that line was paid correctly, so I haven't compared what was due with what was paid. Your payslip shows a paid gross of $575.96.\n\nTo finish the check: if you can tell me the rate on the \"Sunday hours\" line, I can finish the check. Or send a clearer copy.\n\nI've assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nI've treated you as a part-time employee at the Introductory level.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "ba18dd82212115b08f9d61026f6d7989",
+          "id": "msgbatch_01FkX8s5eCG7UUARktgkoguA"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHseiwprsAoLAjjLkha4",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a0bd-d748-7486-9526-103e114ea348",
+      "state": "complete",
+      "timestamp": "2026-12-23T02:33:24.055849Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.002631",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1276,
+          "output_tokens": 271
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1276,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 271
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1276,
+    "output_tokens": 271,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

@@ -1,0 +1,153 @@
+{
+  "attempts": 2,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2398,
+      "output_tokens": 387,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2451,
+      "output_tokens": 362,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0040",
+  "failures": [
+    "not in the result: 7",
+    "not in the result: 8",
+    "not in the result: 10",
+    "not in the result: 7"
+  ],
+  "fallback_used": true,
+  "input_hash": "3921e1d617ea",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "135ee57f38ea",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a028-54ab-750c-8d0d-1f5a2642518b",
+      "duration": "PT3.559926S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "Your pay for 7 to 13 December 2026 matches what the award requires. The expected gross pay is $1277.59, and the gross pay you received was also $1277.59.\n\nHere is how the two lines compare, for a casual employee at Level 5:\n\n- **Ordinary hours:** You were paid for 22.5 hours at $39.13, which is $880.43. That rate is the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1 and Schedule B.1.3). It covers your shifts on 7, 8, 10 and 11 December.\n- **Sunday hours:** You were paid for 7.25 hours at $54.78, which is $397.16. Sunday work is paid at 175% of the minimum hourly rate (cl. 24.2 and Schedule B.1.3). This covers your shift on 13 December.\n\nI assumed the following:\n\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on your roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- Rostering rules and overtime were not checked.\n\nYou did not need to supply any extra details for this check.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHfAbxDJzq4KF2JiAGLv",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-22T23:48:47.406181Z",
+      "run_id": "01a2a028-54ab-750c-8d0d-1f59ccd63f06",
+      "state": "complete",
+      "timestamp": "2026-12-22T23:48:50.966074Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.008666",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2398,
+          "output_tokens": 387
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2398,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 387
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a028-629d-7102-ac71-e279a299990a",
+      "duration": "PT3.255419S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "Your pay for 7 to 13 December 2026 was correct. The expected gross was $1277.59 and the gross you were paid was $1277.59, so you were paid at least the award minimum.\n\nAs a casual at Level 5, you were paid for two kinds of hours:\n\n- Ordinary hours: 22.5 hours at $39.13, which comes to $880.43. This is the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3).\n- Sunday hours: 7.25 hours at $54.78, which comes to $397.16. Sunday work is paid at 175% of the minimum hourly rate (cl. 24.2, Schedule B.1.3).\n\nBoth lines matched what was due, with no difference.\n\nThe check assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- Rostering rules and overtime were not checked.\n\nYou didn't need to supply any extra values for this check.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHfArqAe2PdRWtpP7JJf",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-22T23:48:50.975493Z",
+      "run_id": "01a2a028-629d-7102-ac71-e278e55a7187",
+      "state": "complete",
+      "timestamp": "2026-12-22T23:48:54.230850Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.008522",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2451,
+          "output_tokens": 362
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2451,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 362
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "e9779ba55da8",
+  "source": "template",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4849,
+    "output_tokens": 749,
+    "requests": 2
+  },
+  "user": "main"
+}

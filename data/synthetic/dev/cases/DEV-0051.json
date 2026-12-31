@@ -1,0 +1,171 @@
+{
+  "answer": {
+    "expected_gross": null,
+    "expected_payslip": null,
+    "expected_verdict": "cant_check",
+    "paid_gross": "875.81",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0051-S01",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0051-S02",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0051-S03",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0051-S04",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0051-S05",
+        "status": "cant_check"
+      }
+    ],
+    "underpayment": null
+  },
+  "case_id": "DEV-0051",
+  "employee": {
+    "code": "EMP-0051",
+    "employment_type": "part_time",
+    "level": "Level 3"
+  },
+  "employer": {
+    "code": "ER-09",
+    "name": "Synthetic Restaurant 09"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "cant_check:no_rates_for_date",
+      "employment_type:part_time",
+      "frequency:weekly",
+      "level:Level 3",
+      "verdict:cant_check"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-08-15",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-08-18",
+    "start": "2027-08-09"
+  },
+  "payslip": {
+    "classification": "part_time Level 3",
+    "employee_code": "EMP-0051",
+    "employer_code": "ER-09",
+    "gross": "875.81",
+    "lines": [
+      {
+        "amount": "363.61",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 780,
+        "rate": "27.97"
+      },
+      {
+        "amount": "323.38",
+        "count": null,
+        "kind": "saturday",
+        "minutes": 555,
+        "rate": "34.96"
+      },
+      {
+        "amount": "188.82",
+        "count": null,
+        "kind": "sunday",
+        "minutes": 270,
+        "rate": "41.96"
+      }
+    ],
+    "pay_date": "2027-08-18",
+    "period_end": "2027-08-15",
+    "period_start": "2027-08-09"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-08-10",
+        "finish": "13:45:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0051-S01",
+        "start": "10:45:00"
+      },
+      {
+        "date": "2027-08-11",
+        "finish": "13:30:00",
+        "meal_break_end": "10:15:00",
+        "meal_break_start": "09:45:00",
+        "shift_id": "DEV-0051-S02",
+        "start": "06:30:00"
+      },
+      {
+        "date": "2027-08-12",
+        "finish": "10:45:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0051-S03",
+        "start": "07:15:00"
+      },
+      {
+        "date": "2027-08-14",
+        "finish": "21:00:00",
+        "meal_break_end": "16:00:00",
+        "meal_break_start": "15:30:00",
+        "shift_id": "DEV-0051-S04",
+        "start": "11:15:00"
+      },
+      {
+        "date": "2027-08-15",
+        "finish": "13:00:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0051-S05",
+        "start": "08:30:00"
+      }
+    ]
+  }
+}

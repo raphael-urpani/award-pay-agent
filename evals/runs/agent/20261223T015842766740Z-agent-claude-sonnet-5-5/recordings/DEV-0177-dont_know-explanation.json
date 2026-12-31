@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1274,
+      "output_tokens": 290,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0177",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "6cbcb13feb61",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09f-e0e7-7303-9f5a-089c01cca9ba",
+      "duration": "PT2.897886S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't finish checking this pay yet. Your pay period runs from 12 October 2026 to 25 October 2026, and your paid gross was $2617.79. I haven't worked out what was due, so I can't say whether it's right.\n\nThe reason is that I couldn't read the finish time of your shift on Thursday 22 October 2026 on your roster. Without it I can't work out the hours for that shift or what they should have paid.\n\nIf you can tell me the finish time of your shift on Thursday 22 October 2026, I can finish the check. Or send a clearer photo.\n\nSo far I've assumed:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nI've treated you as a full-time employee at Level 4.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHq86fwLCPucTozJukHR",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:59:22.088724Z",
+      "run_id": "01a2a09f-e0e7-7303-9f5a-089b1cfbc245",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:59:24.986575Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005448",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1274,
+          "output_tokens": 290
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1274,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 290
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1274,
+    "output_tokens": 290,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

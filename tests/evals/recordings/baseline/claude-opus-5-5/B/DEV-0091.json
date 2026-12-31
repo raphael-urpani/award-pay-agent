@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9524,
+      "output_tokens": 1210,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0091",
+  "followed_up": false,
+  "latency_s": 18.007,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a0ce-d8b2-77aa-9e75-64466d3674cd",
+      "duration": "PT17.961214S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"241.35\",\"paid_gross\":\"241.35\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours - casual Introductory level, Monday 26 Oct 2026 (11:30 am-7:30 pm less 30 min meal break)\",\"paid_hours\":\"7.50\",\"paid_rate\":\"32.18\",\"paid_amount\":\"241.35\",\"correct_hours\":\"7.50\",\"correct_rate\":\"32.18\",\"correct_amount\":\"241.35\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"Your pay for the week of 26 October to 1 November 2026 meets the award minimum. Your roster shows one shift, on Monday 26 October, from 11:30 am to 7:30 pm. It had an unpaid 30-minute meal break from 4:00 pm to 4:30 pm, so you worked 7.5 hours. The whole shift was on a weekday before 10 pm, so no late-night or early-morning extra applies. There were no public holidays in this pay period. Under the Restaurant Industry Award 2020, the minimum hourly rate for an adult casual at Introductory level is $32.18 from 1 July 2026 (clause 18, Minimum rates). That rate already includes the 25% casual loading, as shown in the Fair Work Ombudsman pay guide. The shift was also longer than the 2-hour minimum engagement for casuals. 7.5 hours \u00d7 $32.18 = $241.35. Your payslip shows 7.5 hours at $32.18, for gross pay of $241.35. That is exactly the minimum, so you were paid correctly for this week.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHu3JbNDX69Ng5aNNKE4",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T02:50:40.189589Z",
+      "run_id": "01a2a0ce-d8b2-77aa-9e75-64455494c04b",
+      "state": "complete",
+      "timestamp": "2026-12-23T02:50:46.864424Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0842752",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9524,
+          "output_tokens": 1210,
+          "thinking_tokens": 656
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119420,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 656,
+        "output_tokens": 1210
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9524,
+    "output_tokens": 1210,
+    "requests": 1
+  },
+  "variant": "B"
+}

@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3352,
+      "output_tokens": 423,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0163",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "f2b548dc2260",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a0bb-f5d9-74fb-95d7-c2058d9ace27",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 10 to 16 August 2026 against the Restaurant Industry Award 2020, as a part-time adult at Level 3. You were underpaid by $5.90. I worked out $594.05 as due, but you were paid $588.15.\n\nThe shortfall is on the late-night addition (cl. 24.2). You were paid for 2 late-night additions at $2.95, which is $5.90. I found 4 were due, also at $2.95, which is $11.80. Monday to Friday work between 10 pm and midnight earns an extra amount for each hour or part of an hour. This applied to your shifts on 10 August 2026 and 12 August 2026. The whole $5.90 shortfall is on the late-night addition.\n\nThe other lines matched what was due:\n- Ordinary hours: 14.5 hours at $27.97, which is $405.57.\n- Sunday hours: 4 hours at $41.96, which is $167.84.\n- Early-morning addition: 2 at $4.42, which is $8.84.\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "c602093dc4520f5a369c845602372d5f",
+          "id": "msgbatch_01DU9i6db8fJSfzr8KgbxBWW"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHsXCv7AMTkA6n1eF2U7",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a0bb-f5d9-74fb-95d7-c204b59ec16f",
+      "state": "complete",
+      "timestamp": "2026-12-23T02:31:21.784607Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005467",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3352,
+          "output_tokens": 423
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3352,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 423
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3352,
+    "output_tokens": 423,
+    "requests": 1
+  },
+  "user": "main"
+}

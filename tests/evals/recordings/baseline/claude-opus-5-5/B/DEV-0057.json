@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9524,
+      "output_tokens": 1881,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0057",
+  "followed_up": false,
+  "latency_s": 30.648,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a0cd-807c-76e8-b11f-2d1dbfb68dc2",
+      "duration": "PT30.644025S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"2118.74\",\"paid_gross\":\"2118.74\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours Mon-Fri (Level 1, full-time)\",\"paid_hours\":\"61.25\",\"paid_rate\":\"26.44\",\"paid_amount\":\"1619.45\",\"correct_hours\":\"61.25\",\"correct_rate\":\"26.44\",\"correct_amount\":\"1619.45\"},{\"kind\":\"Saturday hours (125%)\",\"paid_hours\":\"14.75\",\"paid_rate\":\"33.05\",\"paid_amount\":\"487.49\",\"correct_hours\":\"14.75\",\"correct_rate\":\"33.05\",\"correct_amount\":\"487.49\"},{\"kind\":\"Mon-Fri late night addition 10pm-midnight (per hour or part)\",\"paid_hours\":\"4\",\"paid_rate\":\"2.95\",\"paid_amount\":\"11.80\",\"correct_hours\":\"4\",\"correct_rate\":\"2.95\",\"correct_amount\":\"11.80\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"Your pay looks correct for this pay period. All your shifts (15 to 28 February 2027) fall within the period covered by the 1 July 2026 pay guide. There were no public holidays. You are a full-time Level 1 employee. The Level 1 minimum hourly rate is $26.44 (clause 18, minimum rates).\\n\\nWeekday hours: your rostered weekday shifts, less the unpaid 30-minute meal breaks shown on the roster, add up to 61.25 hours.\\n- Mon 15: 7.25 hours\\n- Tue 16: 7.5 hours\\n- Wed 17: 7.5 hours\\n- Fri 19: 8 hours\\n- Mon 22: 7.5 hours\\n- Tue 23: 8 hours\\n- Wed 24: 7 hours\\n- Fri 26: 8.5 hours\\nAt $26.44 an hour, that is $1,619.45.\\n\\nSaturday hours: your two Saturdays (7.75 hours on 20 Feb and 7 hours on 27 Feb) total 14.75 hours. These must be paid at the Saturday penalty rate of $33.05, which is 125% (clause 29, penalty rates). That comes to $487.49.\\n\\nLate night addition: on Tuesday 16 and Wednesday 17 you worked from 10 pm to midnight. Each of those 2-hour periods attracts the Monday-to-Friday late-night extra of $2.95 per hour or part of an hour (clause 29, additional payments for late night work). That is 4 hours \u00d7 $2.95 = $11.80. Your Saturday 27 Feb shift ended at 11:45 pm, but this extra only applies Monday to Friday. Your Monday 15 Feb shift started at 6:00 am, so no early-morning extra was due.\\n\\nThe minimum you were owed is $2,118.74. Your payslip shows exactly $2,118.74, with each line matching to the cent, so you were not underpaid.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHtwMByVq8jvmorvvxzt",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T02:49:12.062618Z",
+      "run_id": "01a2a0cd-807c-76e8-b11f-2d1c52c298ba",
+      "state": "complete",
+      "timestamp": "2026-12-23T02:49:26.515816Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0976952",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9524,
+          "output_tokens": 1881,
+          "thinking_tokens": 863
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119420,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 863,
+        "output_tokens": 1881
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9524,
+    "output_tokens": 1881,
+    "requests": 1
+  },
+  "variant": "B"
+}

@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3709,
+      "output_tokens": 553,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0190",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "4dc71be94e2e",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09a-0c02-75a1-b187-11bc2eec00bb",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 5 to 18 October 2026 against the Restaurant Industry Award 2020, as a casual adult employee at the Introductory level. You were underpaid by $199.60. Your expected gross was $1195.18 and your paid gross was $995.58.\n\nOrdinary hours: you were paid for 27.75 hours at $25.74, which is $714.29. The amount due was 27.75 hours at $32.18, which is $893.00. Casual ordinary hours are paid at the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3). These hours were worked on 6, 7, 9 and 15 October 2026.\n\nSaturday hours: you were paid for 3.25 hours at $32.18, which is $104.59. The amount due was 3.25 hours at $38.61, which is $125.48. Saturday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.3). These hours were worked on 10 October 2026.\n\nThe $199.60 is $178.71 short on ordinary hours plus $20.89 short on Saturday hours.\n\nYour Sunday hours on 18 October 2026 (4.5 hours at $38.61) and your late-night addition on 15 October 2026 ($2.95) were paid correctly.\n\nI assumed the workplace is in metropolitan Melbourne and that only the meal break shown on the roster is unpaid. I did not check rostering rules or overtime. I also assumed you are an adult employee under the Restaurant Industry Award 2020.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "91e2be7913546d2de78932b13109391d",
+          "id": "msgbatch_01DWJ5zyDuSxaZVgkFWVkNBS"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpfj2iRv3fBZ2tjmhq7",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a09a-0c02-75a1-b187-11bb0b03ece2",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:55:28.416119Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006474",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3709,
+          "output_tokens": 553
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3709,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 553
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3709,
+    "output_tokens": 553,
+    "requests": 1
+  },
+  "user": "main"
+}

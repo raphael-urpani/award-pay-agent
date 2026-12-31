@@ -1,0 +1,100 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 11386,
+      "output_tokens": 1508,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0091",
+  "followed_up": false,
+  "latency_s": 153.661,
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "8626b3433112",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a60e-7377-741c-aac2-0970a65f0ec0",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"241.35\",\"paid_gross\":\"241.35\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"ordinary_hours\",\"paid_hours\":\"7.50\",\"paid_rate\":\"32.18\",\"paid_amount\":\"241.35\",\"correct_hours\":\"7.50\",\"correct_rate\":\"32.18\",\"correct_amount\":\"241.35\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"Your only shift in this pay period was Monday 26 October 2026, 11:30 am to 7:30 pm. That is 8 hours, less the 30-minute unpaid meal break from 4:00 pm to 4:30 pm, so 7.5 hours paid. The shift is on a Monday, finishes before 10 pm and is not on a public holiday, so it is paid at the ordinary rate with no penalty (clause 25 and 26 of the Restaurant Industry Award 2020). As a casual Introductory-level employee you get the ordinary hourly rate plus the 25% casual loading (clause 11). I have used $32.18 an hour, which is the rate on your payslip. I could not look up the award's published rates from 1 July 2026, so I have not checked this rate against them independently. 7.5 hours x $32.18 = $241.35, which matches your gross pay of $241.35. On that basis you were paid at least the minimum for this period. The shift is also over the 2-hour casual minimum engagement (clause 10.4(b)).\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "a8c29ffb73bd559147398f076d166bb2",
+          "id": "msgbatch_01BRE6g7VweGKYbyS1es6AFR"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKpznsBqsaK6BLrFAuXY",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a60e-7377-741c-aac2-096f642ea495",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:20:48.293574Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.018926",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 11386,
+          "output_tokens": 1508,
+          "thinking_tokens": 1012
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 11386,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1012,
+        "output_tokens": 1508
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 11386,
+    "output_tokens": 1508,
+    "requests": 1
+  },
+  "variant": "A"
+}

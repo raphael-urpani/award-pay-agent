@@ -1,0 +1,157 @@
+{
+  "answer": {
+    "expected_gross": "318.19",
+    "expected_payslip": {
+      "classification": "part_time Level 2",
+      "employee_code": "EMP-0003",
+      "employer_code": "ER-05",
+      "gross": "318.19",
+      "lines": [
+        {
+          "amount": "318.19",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 705,
+          "rate": "27.08"
+        }
+      ],
+      "pay_date": "2026-12-09",
+      "period_end": "2026-12-06",
+      "period_start": "2026-11-30"
+    },
+    "expected_verdict": "correct",
+    "paid_gross": "318.19",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "148.94",
+        "pay_lines": [
+          {
+            "amount": "148.94",
+            "day_kind": "weekday",
+            "hours": "5.5",
+            "minutes": 330,
+            "rate": "27.08",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.08",
+              "level": "Level 2",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0003-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "169.25",
+        "pay_lines": [
+          {
+            "amount": "169.25",
+            "day_kind": "weekday",
+            "hours": "6.25",
+            "minutes": 375,
+            "rate": "27.08",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.08",
+              "level": "Level 2",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0003-S02",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "0.00"
+  },
+  "case_id": "DEV-0003",
+  "employee": {
+    "code": "EMP-0003",
+    "employment_type": "part_time",
+    "level": "Level 2"
+  },
+  "employer": {
+    "code": "ER-05",
+    "name": "Synthetic Restaurant 05"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:part_time",
+      "frequency:weekly",
+      "level:Level 2",
+      "verdict:correct"
+    ]
+  },
+  "pay_period": {
+    "end": "2026-12-06",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2026-12-09",
+    "start": "2026-11-30"
+  },
+  "payslip": {
+    "classification": "part_time Level 2",
+    "employee_code": "EMP-0003",
+    "employer_code": "ER-05",
+    "gross": "318.19",
+    "lines": [
+      {
+        "amount": "318.19",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 705,
+        "rate": "27.08"
+      }
+    ],
+    "pay_date": "2026-12-09",
+    "period_end": "2026-12-06",
+    "period_start": "2026-11-30"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2026-12-02",
+        "finish": "13:45:00",
+        "meal_break_end": "12:00:00",
+        "meal_break_start": "11:30:00",
+        "shift_id": "DEV-0003-S01",
+        "start": "07:45:00"
+      },
+      {
+        "date": "2026-12-04",
+        "finish": "12:45:00",
+        "meal_break_end": "11:00:00",
+        "meal_break_start": "10:30:00",
+        "shift_id": "DEV-0003-S02",
+        "start": "06:00:00"
+      }
+    ]
+  }
+}

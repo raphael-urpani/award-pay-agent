@@ -1,0 +1,78 @@
+{
+  "case_id": "DEV-0075",
+  "document": "roster",
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e59-0eee-7765-9e23-c63af6b4bef4",
+      "duration": "PT2.590085S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-haiku-5-5",
+      "model_name": "claude-haiku-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSzQcKEAgkGAI4AUIIdGhpbmtpbmcSDNPcTrF0mK05EngMlRoMJw1234rULQtA2I7GIjAIaw05I7v6Iw9eLE1EC7HECoTpP9iq2I1ljCuypMFzCqIzbidludyiB4IVOarta+Yq6gamM4Sgl44oqPwRRC5UTwts/FQeqXSJ4cvsBsx52wYwDsGdF6xpbUUqn82s7Lq5rSFPWOvHjQvvCovhuBH8NJG3wYlTnnI20o4UU5WmWFWavZLQ5oaGF0+8YLA4ANpNoR8k6l9UkppRt2ugwHAcaO67ANVVdU85NdECKPpO5sNw9p8VLAci/cEamskfMSPl0ZI0lN5+RAOcvczapmMT3d7OPC929NrY6D5LJ/rzxn5yZBe2YimLgO/RVxXRBXLzAZKykOfj5Psrwjb26GaQF6K7uhSsCaTIuioSGQCgvV40wCkVMl3aT3ht6suUYsjzN2ZqSFDP4cA02TEH6aWGmHoqd3PFTOOH5bhsxZ1xuBWAKqe8jeAVpkabUDlAho3Ybej5Vy48399JHsur5DG+e0oigGevGILKgy+fVDBjsVNYDMzNtUS5AiVijJh1FFe41CAp2oudSaPX8skWRPmViSBCx0lQq/rSncijaviIQuYN6UC8gKilAJkAGWHfuMejuKHfTWHl4XRF1VNnxiBQUfCVP4PRHWgJdmLqf75YkjqDp4qU4eKnBM6cAwNmVJa/J4jDUUz8XdaF/vqOC569PE3y9wQfkxe+3m3oWaA4W7KORg4ol/8xRq/XELFj3i5UKpGFzhgckS6mvc7V5pifzoYmhzS6QShV89Zn7N3ybHn5nmfUr3SbG97SD1Nu1e/anbBeIagFa7C/e3LMY5mXSxrEHq26VF4tBQzC7s2oRKWYFWZLIXrfeSgIRdvHlFQgp+twJucy3V3ZoEZF0ObRXdrPTwePVSuw2Ok8Yp67OajAhz74JlEzV90dpBAGRofJ8gYa5iw41ZUDKJc1nWSoI9L5cc8emhiX4V1VbZNkcYsGUY44RYDWWiS3uM/xSQOEZammv5DUZ2Bj16vmSC8LuuSkZIwNZNwE8z1gztaOjWQCjBtB6XipqH/CoJvEioyoIzAgO5+Whc549BPcDMNttYt9GgDiBFmrf+Q8W2At0Kk01HfW3t2s5vXi9HsffzBvZzZrNlZGNt4LgFjh5kczt3WOjcirUeLXlJabqsfC0OZaDOaC+/nRaYClz//MrEfa0oNl8XL6rk7YzxNGOj75L00aObls9fjQsA98UOttNOupKI4R9K2fwKQMRypaXf7IzSG3K96m2Ivtyk8tGAE="
+        },
+        {
+          "citations": null,
+          "content": "{\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0075\"},\"classification\":{\"status\":\"read\",\"text\":\"Level 2 (Casual)\"},\"period_start\":{\"status\":\"read\",\"text\":\"11 Jan 2027\"},\"period_end\":{\"status\":\"read\",\"text\":\"17 Jan 2027\"},\"shifts\":[{\"date\":{\"status\":\"read\",\"text\":\"Sat 16 Jan\"},\"start\":{\"status\":\"read\",\"text\":\"6:30 am\"},\"finish\":{\"status\":\"read\",\"text\":\"2:00 pm\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"9:45 am\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"10:15 am\"},\"hours_shown\":{\"status\":\"not_shown\"}}]}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB7R12RQctnesoXwCPFa",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T12:48:50.932758Z",
+      "run_id": "01a28e59-0eee-7765-9e23-c639e4a3d25b",
+      "state": "complete",
+      "timestamp": "2026-12-19T12:48:52.300831Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0005114",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3139,
+          "output_tokens": 395,
+          "thinking_tokens": 148
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3139,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 148,
+        "output_tokens": 395
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3139,
+    "output_tokens": 395,
+    "requests": 1
+  }
+}

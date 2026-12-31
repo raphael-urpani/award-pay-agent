@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3491,
+      "output_tokens": 604,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0054",
+  "followed_up": false,
+  "latency_s": 12.226,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b1-f0a8-73eb-b521-c8fc93148071",
+      "duration": "PT12.220112S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDJ886lHey/H5oVywBhoMYlPSC2ljmEn2fhbEIjCD0Hzo5yBMqFlRIS4TW4OoNEWRtQQn2oVRnR/dgsLYING+kF37Yby/y9jYXDcU8ScqzAXMs8b6WRhEHO0mPKY4UHwKtmyonTJuOPRT7rvy5w80jY+Z2EZI+8LY7r3S9eoko0meLBDeCyEEPphhWKkucqlv2WU7g0flhOuVrd8XSPlbdYoktCRkMJ+pGq4noXjd+aSaGx4DiTK268xNmWFzes2bksBp6I7wFvU0M6fP2qG1eQeJ1eRiagH6v0+ZmEjQD2la5z3f5NiEBCSgZEcq+3qCpGigCeAKuNTtfAQ5YQxwTrRsea9aJzbQg73+jUDQtoJE/5MoQCxyoiAmafB8ZWJ6H6ZAgJQgDK1DBw5NSH/2nU1FtPxgMUCMVO84lDYSaG5S8ie8zKkcxnZ7EalhaV0md32p7sVZ2zoA8pClfpbidQS4UE+1qeZwRXnl1LtFROd+ArsfAjbriOBF/Kp3Uu6RMmP1NdfeqfbjiXh8iIbtFDdIsqnvzBCBqUvRnWfludror23hl9x+BSZ4EqKAtFHWqan7/0RNVKUlNtMEsYCgn8LkeF8lg5TfzJ0CFK7HtTtIcUdfF+2Ckpd8a2TTzyFv9sz8F8o8Qqe/MqXYm+jED785bAqAXLl3ysCcefi5/aUQhSU3MXoICiAm7Uq09jarcYdIdqB/lu82DDmw4fGQvJEJB4E8vaYf6CPYSF/CF84nwe2+44Ux3pE90Nodj0ht2buTOyDy1ABIMAingjEPPL3mEiFUA15u4WV8IZyGLu2qdigRo33EJLnRSWuRD8dDhema7/pWqbEG+fyUMvMPs70M7BrwREFCeVwN038j9IonyAWt4FqJXkfauIcx+sC0GEmJ9Qh+v7V5NFDNkl2keWEW2b5ofwcEC0HYN8V2HiA627LKGzED8fUN1f9X/LM4YLa0uIRcMoOGnLSdDWQADG6Sh/BfnjAS9VQO/dz5Io+rBiMsBXnwQxhaIWvs0NgSICkMdoTwzpi9JEhrJIC/NslhWs/nGTZJ8mQ8SRgB"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"cant_check\",\"expected_gross\":null,\"paid_gross\":\"753.25\",\"underpayment\":null,\"lines\":[],\"cant_check_reasons\":[\"All shifts on the roster (19, 23 and 27 August 2027) fall after 30 June 2027. The pay guide provided only covers 1 July 2026 to 30 June 2027, so the minimum rates for these shifts can't be confirmed.\"],\"missing_information\":[],\"explanation\":\"We can't check this payslip. Your shifts on 19, 23 and 27 August 2027 are after 30 June 2027. The Fair Work Ombudsman pay guide we were given for the Restaurant Industry Award 2020 [MA000119] only sets minimum rates from the first full pay period starting on or after 1 July 2026. Minimum wages are reviewed every year, and new rates usually start from the first full pay period on or after 1 July. That means a different set of rates will almost certainly apply to August 2027. Under the 2026\u201327 guide, a casual Level 5 employee's ordinary weekday rate is $39.13 per hour (clause 18 minimum wages plus the casual loading under clause 11). Your payslip shows 19.25 hours at that rate, totalling $753.25, which matches the 19.25 hours on your roster. However, that rate may no longer be the minimum by August 2027. Also, the classification just says 'Level 5' without naming the stream (for example, food and beverage supervisor or cook grade 4). To check this pay period properly, use the pay guide that applies from 1 July 2027, or the Fair Work Ombudsman's Pay and Conditions Tool.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhFLVfJtzfCHa882hgw",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:37:11.850599Z",
+      "run_id": "01a2a5b1-f0a8-73eb-b521-c8fb20c99117",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:37:19.188882Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0480232",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 3491,
+          "output_tokens": 604,
+          "thinking_tokens": 59
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 113387,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 59,
+        "output_tokens": 604
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3491,
+    "output_tokens": 604,
+    "requests": 1
+  },
+  "variant": "B"
+}

@@ -1,0 +1,100 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5325,
+      "output_tokens": 1713,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0016",
+  "followed_up": false,
+  "latency_s": 153.177,
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "8626b3433112",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a612-7c64-751b-bdc8-8165233e71c3",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"384.59\",\"paid_gross\":\"363.61\",\"underpayment\":\"20.98\",\"lines\":[{\"kind\":\"base\",\"paid_hours\":\"13.00\",\"paid_rate\":\"27.97\",\"paid_amount\":\"363.61\",\"correct_hours\":\"13.75\",\"correct_rate\":\"27.97\",\"correct_amount\":\"384.59\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"Your roster shows 13.75 hours worked. On Monday 11 Jan 2027 you worked 11:00 to 21:00, which is 10 hours, minus the 30-minute unpaid meal break, so 9.5 hours. On Thursday 14 Jan 2027 you worked 17:45 to 22:00, which is 4.25 hours. Both are weekdays, and you finished by 10 pm. So no night, weekend or public holiday loading applies under clause 25 of the Restaurant Industry Award 2020. Your hours are all paid at the ordinary Level 3 hourly rate (clause 14 and the pay rates schedule). Your payslip pays only 13:00 hours at $27.97, which is $363.61. That is 0.75 hours short of what you worked. At the $27.97 rate used on your payslip, the minimum due is 9.5 x 27.97 = $265.72 plus 4.25 x 27.97 = $118.87, a total of $384.59. You were underpaid by $20.98 (384.59 minus 363.61). The award rate was not stated on the documents. The payslip rate of $27.97 was used for the calculation. Even if the true Level 3 rate were somewhat lower, paying 13 hours instead of 13.75 would still leave you underpaid under clause 14 and the requirement to pay for all time worked.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "bc5344a28ae3b5f3c931fb4ebe89f270",
+          "id": "msgbatch_011mHciHPcJqCNjEswB6TXZb"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKqLKn5GmoyApwPt7wfD",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a612-7c64-751b-bdc8-8164b6ec40ed",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:25:12.239060Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.013890",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5325,
+          "output_tokens": 1713,
+          "thinking_tokens": 1116
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 5325,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1116,
+        "output_tokens": 1713
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 5325,
+    "output_tokens": 1713,
+    "requests": 1
+  },
+  "variant": "A"
+}

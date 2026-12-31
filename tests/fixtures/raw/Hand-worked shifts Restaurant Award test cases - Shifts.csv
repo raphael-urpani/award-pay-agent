@@ -1,0 +1,23 @@
+﻿ID,Date,Day,Start,Finish,Paid hours,Employment type,Level,What it tests,Expected result,Hours at rate 1,Rate 1 ($/hr),Hours at rate 2,Rate 2 ($/hr),Hours at rate 3,Rate 3 ($/hr),Flat additions ($): late night / early morning,Expected pay ($),Hours check (should be 0),Where in the pay guide,Checked with Fair Work calculator
+S01,4 Aug 2026,Tuesday,09:00,14:00,5.00,Full-time,Level 2,"Weekday ordinary hours, full-time",Calculate pay,5.00,$27.08,,,,,,$135.40,0.00,,TRUE
+S02,4 Aug 2026,Tuesday,09:00,14:00,5.00,Casual,Level 2,"Same shift as S01, casual: 25% casual loading",Calculate pay,5.00,$33.85,,,,,,$169.25,0.00,,TRUE
+S03,5 Aug 2026,Wednesday,11:00,16:00,5.00,Part-time,Introductory,"Lowest classification, part-time",Calculate pay,5.00,$25.74,,,,,,$128.70,0.00,,TRUE
+S04,6 Aug 2026,Thursday,12:00,18:00,6.00,Casual,Level 6,"Highest classification, casual",Calculate pay,6.00,$40.16,,,,,,$240.96,0.00,,TRUE
+S05,8 Aug 2026,Saturday,10:00,16:00,6.00,Full-time,Level 3,"Saturday, full-time",Calculate pay,6.00,$34.96,,,,,,$209.76,0.00,,TRUE
+S06,8 Aug 2026,Saturday,10:00,16:00,6.00,Casual,Level 3,"Saturday, casual",Calculate pay,6.00,$41.96,,,,,,$251.76,0.00,,TRUE
+S07,9 Aug 2026,Sunday,10:00,15:00,5.00,Part-time,Level 2,"Sunday, part-time",Calculate pay,5.00,$40.62,,,,,,$203.10,0.00,,TRUE
+S08,4 Oct 2026,Sunday,10:00,15:00,5.00,Casual,Level 2,"Sunday, casual",Calculate pay,5.00,$40.62,,,,,,$203.10,0.00,,TRUE
+S09,7 Aug 2026,Friday,18:00,23:00,5.00,Full-time,Level 2,Weekday evening running into late-night hours (after 10pm),Calculate pay,5.00,$27.08,,,,,$2.95,$138.35,0.00,"Full time, Table 1 of 3",TRUE
+S10,5 Aug 2026,Wednesday,20:00,23:30,3.50,Casual,Level 1,"Part of the shift in late-night hours, casual",Calculate pay,3.50,$33.05,,,,,$5.90,$121.58,0.00,"Casual, Table 1 of 3",TRUE
+S11,6 Aug 2026,Thursday,22:00,02:00,4.00,Casual,Level 2,Crosses midnight from Thursday into Friday: hours after midnight,Calculate pay,4.00,$33.85,,,,,$14.74,$150.14,0.00,"Casual, Table 1 of 3",TRUE
+S12,8 Aug 2026,Saturday,20:00,01:00,5.00,Casual,Level 2,Crosses midnight from Saturday into Sunday: rate changes at midnight,Calculate pay,4.00,$40.62,1.00,$40.62,,,,$203.10,0.00,"Casual, Table 1 and 2 of 3",TRUE
+S13,9 Aug 2026,Sunday,21:00,01:00,4.00,Part-time,Level 4,Crosses midnight from Sunday into Monday,Calculate pay,3.00,$44.18,1.00,$29.45,,,$4.42,$166.41,0.00,"FT/PT Table 2 of 3: Sunday; FT/PT Table 1 of 3: hourly rate and early morning (midnight to 6am)",TRUE
+S14,3 Nov 2026,Tuesday,10:00,16:00,6.00,Full-time,Level 2,"Public holiday (Melbourne Cup), full-time",Calculate pay,6.00,$60.93,,,,,,$365.58,0.00,FT/PT Table 2 of 3: Public holiday,TRUE
+S15,3 Nov 2026,Tuesday,10:00,16:00,6.00,Casual,Level 2,"Public holiday (Melbourne Cup), casual",Calculate pay,6.00,$67.70,,,,,,$406.20,0.00,Casual Table 2 of 3: Public holiday,TRUE
+S16,25 Sept 2026,Friday,12:00,17:00,5.00,Casual,Level 3,Public holiday: Friday before the AFL Grand Final,Calculate pay,5.00,$69.93,,,,,,$349.65,0.00,Casual Table 2 of 3: Public holiday,TRUE
+S17,25 Dec 2026,Friday,10:00,15:00,5.00,Part-time,Level 2,Christmas Day,Calculate pay,5.00,$60.93,,,,,,$304.65,0.00,FT/PT Table 2 of 3: Public holiday,TRUE
+S18,26 Dec 2026,Saturday,10:00,15:00,5.00,Casual,Level 2,Boxing Day falls on a Saturday: public holiday rate or Saturday rate?,Calculate pay,5.00,$67.70,,,,,,$338.50,0.00,Casual Table 2 of 3: Public holiday,TRUE
+S19,28 Dec 2026,Monday,10:00,15:00,5.00,Casual,Level 2,"Check the .ics file: is this a substitute holiday for Boxing Day? If so, which rate?",Calculate pay,5.00,$67.70,,,,,,$338.50,0.00,Casual Table 2 of 3: Public holiday,TRUE
+S20,28 June 2026,Sunday,10:00,15:00,5.00,Casual,Level 2,"Before 1 July 2026: no rates loaded, so the engine must say it can't check",Can't check,,,,,,,,,,,TRUE
+S21,9 Aug 2026,Sunday,10:00,15:00,5.00,Casual,Level 3,Casual Sunday at Level 3 to 6: the only 175% Sunday rate,Calculate pay,5.00,$48.95,,,,,,$244.75,0.00,Casual Table 2 of 3: Sunday,TRUE
+S22,5 Aug 2026,Wednesday,22:30,23:30,1.00,Casual,Level 2,"1-hour casual shift, under the 2-hour minimum engagement (cl. 11.3): the engine must say it can't check, because the top-up amount is not settled (decision 25)",Can't check,,,,,,,,,,"Award cl. 11.3: casual minimum engagement 2 hours; top-up amount not settled. Was $36.80 (1 hour only) until 2026-12-18",FALSE

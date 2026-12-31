@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2130,
+      "output_tokens": 414,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0015",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "7d5b0c6351df",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "e9f0496a7793",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a03e-b21a-7343-bbd6-df2a4cf40ddf",
+      "duration": "PT3.227904S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't check this pay period (18 to 31 January 2027). Your paid gross was $1134.28.\n\nThe problem is your shift on Tuesday 26 January 2027, which ran from 4:00 pm to midnight. Part of it fell between 10 pm and 6 am on a public holiday. It isn't settled whether the late-night or early-morning additions are paid on top of the public holiday rate (cl. 24.2 and cl. 24.3). Because that shift can't be priced, I can't give an expected total for the whole period. The Fair Work Ombudsman can help with that question. Once it's settled, the pay can be checked.\n\nThe other four shifts looked fine as weekday work at $32.18 an hour:\n- 20 January 2027: 6.5 hours, $209.17\n- 25 January 2027: 3.5 hours, $112.63\n- 28 January 2027: 6.25 hours, $201.13\n- 29 January 2027: 4 hours, $128.72\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break on your roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020, casual at the Introductory level.\n- I didn't check rostering rules or overtime.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHh2d3Tac9gukZWgikm9",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T00:13:13.116650Z",
+      "run_id": "01a2a03e-b21a-7343-bbd6-df29f7554f9b",
+      "state": "complete",
+      "timestamp": "2026-12-23T00:13:16.344509Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.00840",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2130,
+          "output_tokens": 414
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2130,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 414
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2130,
+    "output_tokens": 414,
+    "requests": 1
+  },
+  "user": "main"
+}

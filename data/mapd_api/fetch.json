@@ -1,0 +1,73 @@
+{
+  "award": "MA000119",
+  "effective": "2026-07-01",
+  "fetched": "2026-12-25",
+  "api": "https://api.fwc.gov.au/api/v1",
+  "definition": "Fair Work Commission Modern Awards Pay Database API 1.0 (OpenAPI 3.0.1)",
+  "licence": "CC BY 4.0 (MAPD API Terms of Use, clause 2, 13 February 2023)",
+  "rows": {
+    "penalties": 56,
+    "additions": 2
+  },
+  "files": {
+    "ma000119_penalty_rates_2026.csv": "913efa6956d1103ab62da6cd23ac716a3b6ab253a1ac5a2effbbd1f24b389d91",
+    "ma000119_additions_2026.csv": "1882253f9e9f63c575a4de97c639ce599c6c56afe888ad3b6a93dc2a0be4646a"
+  },
+  "requests": [
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5083&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "34d242ffd0f81e2778f4aa52c59c4321e634e493faf7437e970f8a0c0c098ea4"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5084&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "9a0f1dfaacf0ee606fe1a6b41e6c1f105f5cb1bc7fb58218a02014673063fb1a"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5085&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "ffcfc45f54f68da9fa757d820cfb7254cc107d3c254c07307d3ae10c3288a234"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5086&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "a335ea6b6becb9d937b5b23385ea8ffd788fde69276e055a1a38b8d0a6ae81a7"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5094&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "af18bc39e6eed1ab521d4792c92b3f2edec4b215b27261376acc880504f6572f"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5095&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "9ab370acf7d805d3f818b5bf19839a9f67f642aad78a8623d4847fb4aef0f085"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5096&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "a47a427f74a4b4c8918805d58cfc12282981306cf804794dd8d23c86abb72827"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5097&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "ffaa7d3635fc7a60dc186b88412911b55b046700da355350f94d594f3addb4e6"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/penalties?penalty_fixed_id=5098&employee_rate_type_code=AD&page=1&limit=100",
+      "status": 200,
+      "sha256": "00b853c2bbdb35fa0b3fcafc365675ae79a5a7c42689b10555a659a680a5b25b"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/wage-allowances/11948",
+      "status": 200,
+      "sha256": "1fd1bd1bbfadc9709be8fd5d73be1f16bdf52d61f50e239a78fb3ca4d24e9b8f"
+    },
+    {
+      "url": "https://api.fwc.gov.au/api/v1/awards/MA000119/wage-allowances/11947",
+      "status": 200,
+      "sha256": "36803a223c11ac87012e039b90e00cbf8cae89173daa84074a8548de58688539"
+    }
+  ]
+}

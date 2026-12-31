@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4729,
+      "output_tokens": 581,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0043",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "33ab76e17c73",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a092-0937-7765-bb3c-6a5acc37e1c9",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 21 December 2026 to 3 January 2027 (full-time, Level 6) and found you were underpaid by $381.52. I worked out what was due at $3751.01 in gross pay, and you were paid $3369.49.\n\nTwo lines differ. Public holiday hours: you were paid for 17.25 hours at $72.29, which is $1247.00, but 26.75 hours were due at $72.29, which is $1933.76. Public holiday work is paid at 225% of the minimum hourly rate (cl. 24.2, Schedule B.1.1). Ordinary hours: you were paid for 39.75 hours at $32.13, which is $1277.17, but 30.25 hours were due at $32.13, which is $971.93. Ordinary hours are paid at the minimum hourly rate for your classification (cl. 18.1, Schedule B.1.1). Those extra ordinary hours are public holiday hours that were due on the other line.\n\n9.5 hours of the 26.75 hours worked on public holidays (26 December 2026, 28 December 2026 and 1 January 2027) were paid as ordinary hours at $32.13 an hour instead of $72.29.\n\nYou were due $686.76 for those hours but were paid $305.24 for them as ordinary hours, so you are $381.52 short ($686.76 \u2212 $305.24 = $381.52).\n\nYour Saturday, Sunday and late-night amounts matched what was due.\n\nI assumed that the workplace is in metropolitan Melbourne, that only the meal break shown on the roster is unpaid, and that you are an adult employee under the Restaurant Industry Award 2020. I didn't check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "adfc6adbe9244d8faa5cc0c64104113c",
+          "id": "msgbatch_011pNp6aGDY4kTqk1XUedtqT"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHozdr5gH75RYCiwURUw",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a092-0937-7765-bb3c-6a599cbe86f7",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:45:35.040228Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.007634",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4729,
+          "output_tokens": 581
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4729,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 581
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4729,
+    "output_tokens": 581,
+    "requests": 1
+  },
+  "user": "main"
+}

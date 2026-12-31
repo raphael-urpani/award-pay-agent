@@ -1,0 +1,152 @@
+{
+  "attempts": 2,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1856,
+      "output_tokens": 455,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1891,
+      "output_tokens": 479,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0015",
+  "failures": [
+    "not in the result: 18",
+    "not in the result: 18",
+    "not in the result: 00"
+  ],
+  "fallback_used": true,
+  "input_hash": "90f60136642b",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "135ee57f38ea",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a028-a9fc-7577-a7ee-f32a1972e08f",
+      "duration": "PT3.64712S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't check this pay period (18 to 31 January 2027). You were paid $1134.28 gross, but I can't work out what you should have been paid.\n\nThe problem is your shift on Tuesday 26 January 2027, which ran from 16:00 to 00:00 with an unpaid break from 19:15 to 19:45. Part of it fell between 10 pm and 6 am on a public holiday. It isn't settled whether the late-night or early-morning additions are paid on top of the public holiday rate (cl. 24.2 and cl. 24.3, which say penalty rates are not cumulative). Because of that, I can't give a total for that shift or for the period. The Fair Work Ombudsman can help with this question. Once it is settled, the pay can be checked.\n\nThe other four shifts could be calculated. Each was at the weekday casual rate of $32.18 an hour:\n- 20 January: 6.5 hours, $209.17\n- 25 January: 3.5 hours, $112.63\n- 28 January: 6.25 hours, $201.13\n- 29 January: 4 hours, $128.72\n\nI assumed that:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nYou didn't supply any extra values.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHfCBxP55HV8qgeKnygk",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-22T23:49:09.246055Z",
+      "run_id": "01a2a028-a9fc-7577-a7ee-f3290e2fccf4",
+      "state": "complete",
+      "timestamp": "2026-12-22T23:49:12.893121Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.008262",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1856,
+          "output_tokens": 455
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1856,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 455
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a028-b840-7033-921b-0ea74cc98c64",
+      "duration": "PT4.174566S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "We can't check this pay period (18 to 31 January 2027). You were paid $1134.28 gross as a casual employee at the Introductory level, but I can't work out what you should have received.\n\nThe problem is your shift on Tuesday 26 January 2027, which ran from 16:00:00 to 00:00:00, with a break from 19:15:00 to 19:45:00. Part of that shift fell between 10 pm and 6 am on a public holiday. It isn't settled whether the late-night or early-morning additions are paid on top of the public holiday rate (cl. 24.2 and cl. 24.3). Because of this, I can't give an expected total for the whole period. The Fair Work Ombudsman can help with that question.\n\nI could price the other four shifts at $32.18 an hour:\n- 20 January: 6.5 hours, $209.17\n- 25 January: 3.5 hours, $112.63\n- 28 January: 6.25 hours, $201.13\n- 29 January: 4 hours, $128.72\n\nOnce the Fair Work Ombudsman or your employer confirms how the holiday additions apply, the 26 January shift (7.5 hours worked) can be priced and the period checked.\n\nYou didn't supply any extra values. I assumed that:\n- the workplace is in metropolitan Melbourne\n- only the meal break shown on the roster is unpaid\n- rostering rules and overtime are not checked\n- you are an adult employee under the Restaurant Industry Award 2020",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHfCTTJ7fPDuLxmzDjMY",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-22T23:49:12.899443Z",
+      "run_id": "01a2a028-b840-7033-921b-0ea68e11058a",
+      "state": "complete",
+      "timestamp": "2026-12-22T23:49:17.073970Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.008572",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1891,
+          "output_tokens": 479
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1891,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 479
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "e9779ba55da8",
+  "source": "template",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3747,
+    "output_tokens": 934,
+    "requests": 2
+  },
+  "user": "main"
+}

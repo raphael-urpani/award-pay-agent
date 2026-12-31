@@ -1,0 +1,189 @@
+{
+  "answer": {
+    "expected_gross": null,
+    "expected_payslip": null,
+    "expected_verdict": "cant_check",
+    "paid_gross": "1226.01",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0182-S01",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0182-S02",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0182-S03",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0182-S04",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0182-S05",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0182-S06",
+        "status": "cant_check"
+      }
+    ],
+    "underpayment": null
+  },
+  "case_id": "DEV-0182",
+  "employee": {
+    "code": "EMP-0182",
+    "employment_type": "casual",
+    "level": "Introductory"
+  },
+  "employer": {
+    "code": "ER-12",
+    "name": "Synthetic Restaurant 12"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "cant_check:no_rates_for_date",
+      "employment_type:casual",
+      "frequency:fortnightly",
+      "level:Introductory",
+      "verdict:cant_check"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-08-15",
+    "first_full_pay_period_start": null,
+    "frequency": "fortnightly",
+    "pay_date": "2027-08-18",
+    "start": "2027-08-02"
+  },
+  "payslip": {
+    "classification": "casual Introductory",
+    "employee_code": "EMP-0182",
+    "employer_code": "ER-12",
+    "gross": "1226.01",
+    "lines": [
+      {
+        "amount": "917.13",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 1710,
+        "rate": "32.18"
+      },
+      {
+        "amount": "125.48",
+        "count": null,
+        "kind": "saturday",
+        "minutes": 195,
+        "rate": "38.61"
+      },
+      {
+        "amount": "183.40",
+        "count": null,
+        "kind": "sunday",
+        "minutes": 285,
+        "rate": "38.61"
+      }
+    ],
+    "pay_date": "2027-08-18",
+    "period_end": "2027-08-15",
+    "period_start": "2027-08-02"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-08-05",
+        "finish": "10:30:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0182-S01",
+        "start": "06:45:00"
+      },
+      {
+        "date": "2027-08-06",
+        "finish": "16:45:00",
+        "meal_break_end": "12:30:00",
+        "meal_break_start": "12:00:00",
+        "shift_id": "DEV-0182-S02",
+        "start": "08:30:00"
+      },
+      {
+        "date": "2027-08-09",
+        "finish": "20:00:00",
+        "meal_break_end": "15:00:00",
+        "meal_break_start": "14:30:00",
+        "shift_id": "DEV-0182-S03",
+        "start": "10:00:00"
+      },
+      {
+        "date": "2027-08-13",
+        "finish": "20:15:00",
+        "meal_break_end": "16:30:00",
+        "meal_break_start": "16:00:00",
+        "shift_id": "DEV-0182-S04",
+        "start": "12:15:00"
+      },
+      {
+        "date": "2027-08-14",
+        "finish": "19:15:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0182-S05",
+        "start": "16:00:00"
+      },
+      {
+        "date": "2027-08-15",
+        "finish": "11:30:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0182-S06",
+        "start": "06:45:00"
+      }
+    ]
+  }
+}

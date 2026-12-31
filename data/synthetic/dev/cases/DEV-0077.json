@@ -1,0 +1,320 @@
+{
+  "answer": {
+    "expected_gross": "1145.62",
+    "expected_payslip": {
+      "classification": "full_time Level 4",
+      "employee_code": "EMP-0077",
+      "employer_code": "ER-01",
+      "gross": "1145.62",
+      "lines": [
+        {
+          "amount": "1060.20",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 2160,
+          "rate": "29.45"
+        },
+        {
+          "amount": "73.62",
+          "count": null,
+          "kind": "saturday",
+          "minutes": 120,
+          "rate": "36.81"
+        },
+        {
+          "amount": "11.80",
+          "count": 4,
+          "kind": "late_night",
+          "minutes": null,
+          "rate": "2.95"
+        }
+      ],
+      "pay_date": "2027-06-02",
+      "period_end": "2027-05-30",
+      "period_start": "2027-05-24"
+    },
+    "expected_verdict": "underpaid",
+    "paid_gross": "1142.67",
+    "planted_errors": [
+      {
+        "dollar_effect": "2.95",
+        "error_type": "addition_missing",
+        "payslip_lines": [
+          "late_night"
+        ],
+        "shift_ids": [
+          "DEV-0077-S01"
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "additions": [
+          {
+            "amount": "2.95",
+            "amount_each": "2.95",
+            "count": 1,
+            "date": "2027-05-24",
+            "kind": "late_night",
+            "minutes": 30
+          }
+        ],
+        "expected_pay": "282.73",
+        "pay_lines": [
+          {
+            "amount": "279.775",
+            "day_kind": "weekday",
+            "hours": "9.5",
+            "minutes": 570,
+            "rate": "29.45",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "29.45",
+              "level": "Level 4",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0077-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "279.78",
+        "pay_lines": [
+          {
+            "amount": "279.775",
+            "day_kind": "weekday",
+            "hours": "9.5",
+            "minutes": 570,
+            "rate": "29.45",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "29.45",
+              "level": "Level 4",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0077-S02",
+        "status": "calculate"
+      },
+      {
+        "additions": [
+          {
+            "amount": "2.95",
+            "amount_each": "2.95",
+            "count": 1,
+            "date": "2027-05-27",
+            "kind": "late_night",
+            "minutes": 15
+          }
+        ],
+        "expected_pay": "282.73",
+        "pay_lines": [
+          {
+            "amount": "279.775",
+            "day_kind": "weekday",
+            "hours": "9.5",
+            "minutes": 570,
+            "rate": "29.45",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "29.45",
+              "level": "Level 4",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0077-S03",
+        "status": "calculate"
+      },
+      {
+        "additions": [
+          {
+            "amount": "5.90",
+            "amount_each": "2.95",
+            "count": 2,
+            "date": "2027-05-28",
+            "kind": "late_night",
+            "minutes": 120
+          }
+        ],
+        "expected_pay": "300.40",
+        "pay_lines": [
+          {
+            "amount": "220.875",
+            "day_kind": "weekday",
+            "hours": "7.5",
+            "minutes": 450,
+            "rate": "29.45",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "29.45",
+              "level": "Level 4",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          },
+          {
+            "amount": "73.62",
+            "day_kind": "saturday",
+            "hours": "2",
+            "minutes": 120,
+            "rate": "36.81",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "saturday",
+              "employment_group": "ft_pt",
+              "hourly": "36.81",
+              "level": "Level 4",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Saturday",
+              "penalty_fixed_id": "5084",
+              "percent": "125",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0077-S04",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "2.95"
+  },
+  "case_id": "DEV-0077",
+  "employee": {
+    "code": "EMP-0077",
+    "employment_type": "full_time",
+    "level": "Level 4"
+  },
+  "employer": {
+    "code": "ER-01",
+    "name": "Synthetic Restaurant 01"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:full_time",
+      "error:addition_missing",
+      "frequency:weekly",
+      "has_additions",
+      "has_midnight_crossing",
+      "level:Level 4",
+      "verdict:underpaid"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-05-30",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-06-02",
+    "start": "2027-05-24"
+  },
+  "payslip": {
+    "classification": "full_time Level 4",
+    "employee_code": "EMP-0077",
+    "employer_code": "ER-01",
+    "gross": "1142.67",
+    "lines": [
+      {
+        "amount": "1060.20",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 2160,
+        "rate": "29.45"
+      },
+      {
+        "amount": "73.62",
+        "count": null,
+        "kind": "saturday",
+        "minutes": 120,
+        "rate": "36.81"
+      },
+      {
+        "amount": "8.85",
+        "count": 3,
+        "kind": "late_night",
+        "minutes": null,
+        "rate": "2.95"
+      }
+    ],
+    "pay_date": "2027-06-02",
+    "period_end": "2027-05-30",
+    "period_start": "2027-05-24"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-05-24",
+        "finish": "22:30:00",
+        "meal_break_end": "17:30:00",
+        "meal_break_start": "17:00:00",
+        "shift_id": "DEV-0077-S01",
+        "start": "12:30:00"
+      },
+      {
+        "date": "2027-05-26",
+        "finish": "19:00:00",
+        "meal_break_end": "14:00:00",
+        "meal_break_start": "13:30:00",
+        "shift_id": "DEV-0077-S02",
+        "start": "09:00:00"
+      },
+      {
+        "date": "2027-05-27",
+        "finish": "22:15:00",
+        "meal_break_end": "17:15:00",
+        "meal_break_start": "16:45:00",
+        "shift_id": "DEV-0077-S03",
+        "start": "12:15:00"
+      },
+      {
+        "date": "2027-05-28",
+        "finish": "02:00:00",
+        "meal_break_end": "21:00:00",
+        "meal_break_start": "20:30:00",
+        "shift_id": "DEV-0077-S04",
+        "start": "16:00:00"
+      }
+    ]
+  }
+}

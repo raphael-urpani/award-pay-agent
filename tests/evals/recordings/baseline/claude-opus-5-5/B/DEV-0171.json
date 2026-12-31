@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9524,
+      "output_tokens": 1917,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0171",
+  "followed_up": false,
+  "latency_s": 25.199,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5bb-0957-76c6-be74-978cdde87012",
+      "duration": "PT25.193332S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"1193.11\",\"paid_gross\":\"1161.57\",\"underpayment\":\"31.54\",\"lines\":[{\"kind\":\"Ordinary hours Mon-Fri (Tue 9.5h + Thu 9.5h)\",\"paid_hours\":\"19.00\",\"paid_rate\":\"25.74\",\"paid_amount\":\"489.06\",\"correct_hours\":\"19.00\",\"correct_rate\":\"26.44\",\"correct_amount\":\"502.36\"},{\"kind\":\"Saturday (Sat 29 May)\",\"paid_hours\":\"9.50\",\"paid_rate\":\"32.18\",\"paid_amount\":\"305.71\",\"correct_hours\":\"9.50\",\"correct_rate\":\"33.05\",\"correct_amount\":\"313.98\"},{\"kind\":\"Sunday (Sun 30 May)\",\"paid_hours\":\"9.50\",\"paid_rate\":\"38.61\",\"paid_amount\":\"366.80\",\"correct_hours\":\"9.50\",\"correct_rate\":\"39.66\",\"correct_amount\":\"376.77\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were underpaid by $31.54 for the week of 24 to 30 May 2027.\\n\\nYour payslip and roster both list you as Level 1, full-time. Under the Restaurant Industry Award 2020 (clause 18, minimum rates), a full-time Level 1 adult employee (food and beverage attendant grade 1 or kitchen attendant grade 1) gets at least $26.44 an hour. Your payslip paid you $25.74 an hour, which is the lower Introductory level rate. Your Saturday and Sunday rates were worked out from that lower base, so they were short too.\\n\\nHours from your roster, with each 30-minute meal break unpaid:\\n- Tuesday 10:45am to 8:45pm: 9.5 hours.\\n- Thursday 11:30am to 9:30pm: 9.5 hours. You finished before 10pm, so no late-night addition applies.\\n- Saturday 9:00am to 7:00pm: 9.5 hours.\\n- Sunday 10:45am to 8:45pm: 9.5 hours.\\n\\nWhat you should have been paid (weekend rates under clause 29, penalty rates):\\n- Weekdays: 19 hours x $26.44 = $502.36\\n- Saturday: 9.5 hours x $33.05 = $313.98\\n- Sunday: 9.5 hours x $39.66 = $376.77\\n- Total minimum: $1,193.11\\n\\nThe 'Total gross' box on your payslip is blank. Your three earnings lines add up to $1,161.57, and every line is paid at less than the Level 1 minimum. That leaves you $31.54 short of the minimum.\\n\\nYou can ask your employer to correct your classification rate and back-pay the difference. If that doesn't resolve it, you can contact the Fair Work Ombudsman.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKi1TgEsDzwKw6E1pwLn",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:47:07.994593Z",
+      "run_id": "01a2a5bb-0957-76c6-be74-978bac3e7bff",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:47:17.561628Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0984152",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9524,
+          "output_tokens": 1917,
+          "thinking_tokens": 947
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119420,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 947,
+        "output_tokens": 1917
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9524,
+    "output_tokens": 1917,
+    "requests": 1
+  },
+  "variant": "B"
+}

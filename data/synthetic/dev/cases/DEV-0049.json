@@ -1,0 +1,195 @@
+{
+  "answer": {
+    "expected_gross": "446.82",
+    "expected_payslip": {
+      "classification": "part_time Level 2",
+      "employee_code": "EMP-0049",
+      "employer_code": "ER-01",
+      "gross": "446.82",
+      "lines": [
+        {
+          "amount": "446.82",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 990,
+          "rate": "27.08"
+        }
+      ],
+      "pay_date": "2026-07-15",
+      "period_end": "2026-07-12",
+      "period_start": "2026-07-06"
+    },
+    "expected_verdict": "correct",
+    "paid_gross": "446.82",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "257.26",
+        "pay_lines": [
+          {
+            "amount": "257.26",
+            "day_kind": "weekday",
+            "hours": "9.5",
+            "minutes": 570,
+            "rate": "27.08",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.08",
+              "level": "Level 2",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0049-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "101.55",
+        "pay_lines": [
+          {
+            "amount": "101.55",
+            "day_kind": "weekday",
+            "hours": "3.75",
+            "minutes": 225,
+            "rate": "27.08",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.08",
+              "level": "Level 2",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0049-S02",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "88.01",
+        "pay_lines": [
+          {
+            "amount": "88.01",
+            "day_kind": "weekday",
+            "hours": "3.25",
+            "minutes": 195,
+            "rate": "27.08",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.08",
+              "level": "Level 2",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0049-S03",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "0.00"
+  },
+  "case_id": "DEV-0049",
+  "employee": {
+    "code": "EMP-0049",
+    "employment_type": "part_time",
+    "level": "Level 2"
+  },
+  "employer": {
+    "code": "ER-01",
+    "name": "Synthetic Restaurant 01"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:part_time",
+      "frequency:weekly",
+      "level:Level 2",
+      "rate_change:period_from_1_july",
+      "verdict:correct"
+    ]
+  },
+  "pay_period": {
+    "end": "2026-07-12",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2026-07-15",
+    "start": "2026-07-06"
+  },
+  "payslip": {
+    "classification": "part_time Level 2",
+    "employee_code": "EMP-0049",
+    "employer_code": "ER-01",
+    "gross": "446.82",
+    "lines": [
+      {
+        "amount": "446.82",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 990,
+        "rate": "27.08"
+      }
+    ],
+    "pay_date": "2026-07-15",
+    "period_end": "2026-07-12",
+    "period_start": "2026-07-06"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2026-07-07",
+        "finish": "20:30:00",
+        "meal_break_end": "15:30:00",
+        "meal_break_start": "15:00:00",
+        "shift_id": "DEV-0049-S01",
+        "start": "10:30:00"
+      },
+      {
+        "date": "2026-07-08",
+        "finish": "12:30:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0049-S02",
+        "start": "08:45:00"
+      },
+      {
+        "date": "2026-07-09",
+        "finish": "14:15:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0049-S03",
+        "start": "11:00:00"
+      }
+    ]
+  }
+}

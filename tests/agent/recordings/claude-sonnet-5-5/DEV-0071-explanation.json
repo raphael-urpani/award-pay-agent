@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2906,
+      "output_tokens": 463,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0071",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "add6aedd5324",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a095-f972-7492-bd94-1364e6d38d29",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 31 August to 6 September 2026 as a full-time Level 3 employee, and you were underpaid by $35.58. I found $1,083.20 paid, where $1,118.78 was due.\n\n**Ordinary hours:** You were paid for 30 hours at $27.08, which is $812.40. I worked out 30 hours at $27.97, which is $839.10. Ordinary hours are paid at the minimum hourly rate for your classification (cl. 18.1, Schedule B.1.1). These were the shifts on 31 August, 1 September, 2 September and 4 September 2026.\n\n**Saturday hours:** You were paid for 8 hours at $33.85, which is $270.80. I worked out 8 hours at $34.96, which is $279.68. Saturday work is paid at 125% of the minimum hourly rate (cl. 24.2, Schedule B.1.1). This was the shift on 5 September 2026.\n\nThe $35.58 is $26.70 short on ordinary hours plus $8.88 short on Saturday hours.\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I didn't check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "e1b56d0578d54c55aac1ca75480a50e6",
+          "id": "msgbatch_016hiS6JGP3iubntcfVsyZFm"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpLBoyZhxAZKZoLqJt3",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a095-f972-7492-bd94-1363bcc1f4d4",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:49:51.694186Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005221",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2906,
+          "output_tokens": 463
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2906,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 463
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2906,
+    "output_tokens": 463,
+    "requests": 1
+  },
+  "user": "main"
+}

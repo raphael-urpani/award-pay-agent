@@ -1,0 +1,69 @@
+{
+  "case_id": "DEV-0135",
+  "document": "roster",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e77-4434-74cc-afe0-b9074b6df3cb",
+      "duration": "PT6.238382S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "{\"employee_code\":{\"status\":\"unreadable\",\"text\":null},\"classification\":{\"status\":\"read\",\"text\":\"Part-time Level 5\"},\"period_start\":{\"status\":\"read\",\"text\":\"2027-05-10\"},\"period_end\":{\"status\":\"read\",\"text\":\"2027-05-23\"},\"shifts\":[{\"date\":{\"status\":\"read\",\"text\":\"2027-05-11\"},\"start\":{\"status\":\"read\",\"text\":\"16:15\"},\"finish\":{\"status\":\"read\",\"text\":\"22:45\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"18:15\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"18:45\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"6.00\"}},{\"date\":{\"status\":\"read\",\"text\":\"2027-05-15\"},\"start\":{\"status\":\"read\",\"text\":\"10:45\"},\"finish\":{\"status\":\"read\",\"text\":\"16:30\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"14:45\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"15:15\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"5.25\"}},{\"date\":{\"status\":\"read\",\"text\":\"2027-05-18\"},\"start\":{\"status\":\"read\",\"text\":\"10:00\"},\"finish\":{\"status\":\"read\",\"text\":\"16:45\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"13:45\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"14:15\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"6.25\"}},{\"date\":{\"status\":\"read\",\"text\":\"2027-05-20\"},\"start\":{\"status\":\"read\",\"text\":\"06:15\"},\"finish\":{\"status\":\"read\",\"text\":\"14:00\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"09:30\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"10:00\"},\"hours_shown\":{\"status\":\"read\",\"text\":\"7.25\"}},{\"date\":{\"status\":\"read\",\"text\":\"2027-05-22\"},\"start\":{\"status\":\"read\",\"text\":\"07:30\"},\"finish\":{\"status\":\"read\",\"text\":\"10:30\"},\"meal_break_start\":{\"status\":\"not_shown\",\"text\":null},\"meal_break_end\":{\"status\":\"not_shown\",\"text\":null},\"hours_shown\":{\"status\":\"read\",\"text\":\"3.00\"}},{\"date\":{\"status\":\"read\",\"text\":\"2027-05-23\"},\"start\":{\"status\":\"read\",\"text\":\"10:45\"},\"finish\":{\"status\":\"read\",\"text\":\"15:00\"},\"meal_break_start\":{\"status\":\"not_shown\",\"text\":null},\"meal_break_end\":{\"status\":\"not_shown\",\"text\":null},\"hours_shown\":{\"status\":\"read\",\"text\":\"4.25\"}}]}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB9vxSigCnmxzebJiKrh",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T13:21:50.653415Z",
+      "run_id": "01a28e77-4434-74cc-afe0-b9067e8400fe",
+      "state": "complete",
+      "timestamp": "2026-12-19T13:21:52.723207Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.02087",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6110,
+          "output_tokens": 865
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 6110,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 865
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 6110,
+    "output_tokens": 865,
+    "requests": 1
+  }
+}

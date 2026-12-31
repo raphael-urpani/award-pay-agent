@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3631,
+      "output_tokens": 596,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0078",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "d1b5f38046ab",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a095-f96d-705c-a8b4-b3160aeb4a47",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 7 to 20 June 2027 as a part-time Level 3 employee. You were underpaid by $192.29. I worked out you were due $1,144.99 gross, and you were paid $952.70.\n\nThe difference comes from the public holiday. 5.5 hours worked on the public holiday, 14 June 2027, were paid as ordinary hours at $27.97 an hour instead of $62.93.\n\n- **Public holiday hours:** you were due 5.5 hours at $62.93, which is $346.12. Nothing was paid on this line. Public holiday work is paid at 225% of the minimum hourly rate (cl. 24.2, Schedule B.1.1).\n- **Ordinary hours:** you were paid for 21.25 hours at $27.97, which is $594.36. Only 15.75 hours at $27.97, which is $440.53, were due on this line. The extra hours were due on another line. Ordinary hours are paid at the minimum hourly rate for your classification (cl. 18.1, Schedule B.1.1).\n\nYou were due $346.12 more for public holiday hours, and were paid $153.83 more than the minimum for ordinary hours, so you are $192.29 short ($346.12 \u2212 $153.83 = $192.29).\n\nYour Saturday hours on 12 and 19 June 2027 were paid correctly: 10.25 hours at $34.96, which is $358.34 (cl. 24.2, Schedule B.1.1).\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "da713947be528cf600397e4d1391d740",
+          "id": "msgbatch_016hiS6JGP3iubntcfVsyZFm"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpLCDHbmioqrqKaY4eb",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a095-f96d-705c-a8b4-b3157c666ef8",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:49:51.693455Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006611",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3631,
+          "output_tokens": 596
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3631,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 596
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3631,
+    "output_tokens": 596,
+    "requests": 1
+  },
+  "user": "main"
+}

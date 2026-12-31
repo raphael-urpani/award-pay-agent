@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3150,
+      "output_tokens": 489,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0006",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "81addafe2aa8",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a092-0914-72c4-87fb-7279a51332f3",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 3 to 9 May 2027 against the Restaurant Industry Award 2020, and you were underpaid by $5.90. The expected gross was $623.17 and the paid gross was $617.27.\n\nThe only line that differs is the late-night addition. Monday to Friday work between 10 pm and midnight earns an extra amount for each hour or part of an hour (cl. 24.2). You were paid for 2 late-night additions at $2.95, which is $5.90. I worked out that 4 were due at $2.95, which is $11.80. This applies to your shifts on 5 and 6 May 2027. The whole $5.90 shortfall is on the late-night addition.\n\nThe other lines matched what was due:\n- Ordinary hours: 11.75 hours at $31.30, which is $367.78 (cl. 18.1 and Schedule B.1.1).\n- Sunday hours on 9 May 2027: 5 hours at $46.95, which is $234.75 (cl. 24.2 and Schedule B.1.1).\n- Early-morning addition: 2 at $4.42, which is $8.84 (cl. 24.2).\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "d57a79ac64326e10d07348cefe2aacb6",
+          "id": "msgbatch_011pNp6aGDY4kTqk1XUedtqT"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHozdrprBx3g5k2RvUbw",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a092-0914-72c4-87fb-7278f2fcf315",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:45:35.027412Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005595",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3150,
+          "output_tokens": 489
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3150,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 489
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3150,
+    "output_tokens": 489,
+    "requests": 1
+  },
+  "user": "main"
+}

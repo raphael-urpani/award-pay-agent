@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9524,
+      "output_tokens": 981,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0049",
+  "followed_up": false,
+  "latency_s": 18.658,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b1-a7c2-77ed-a5ba-bd9a57ff518e",
+      "duration": "PT18.652561S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSlgsKEAgkGAI4AUIIdGhpbmtpbmcSDLRlX2wHnSaoAaDGoRoMhwKiGSBLABRH6dVyIjAO5t6IHNpq2FhurZIFcZDnDdYkO5jQI5q2So4m7DQQOdJPuxoJ48d0/odWn9tLP0QqswolO4U2yfqIrrWw6RjQ2YHj43TPUYNge96+tnXzGF7jBulxRX4T2oi7llbhs4SggPvw20TwMIqbxQ/KU+SiaaAhS7qE81DwjruPwloJnvx8OlCMhQmOYHupm3cFkTPWgqiXf2hmavY/CLb6CA+SKDFO2sP21VcC8+HyrtMC6INaV4Fkn8WUjaxXUo6pyo0+cz7BTurYydG90BJtl1NpLXgY/qD6v+oY0rYvCYSTiU3UK1SuKFTP1QqOEZaGorh3i0OEI7ytkCNRNwnoyI83RfjSRrq7m+AHgnV8hs21cOlMVbbI1q2QEMJuXqiBnTCIuLwlp5+08uV8+8GYGhjRGfXyPK5Wt79XFXsHYJy8yOOJKRjQJTHdY8dPFDi1wrRHqg3fU4L2Eyt/Nc9pfQsKwK3Vo6dLpljQ4jMuyzDCNJOzH27NEPK27OeC1Aa8hhi0bgg0iPJVCqSKsCGz4bVYFEYgE8XWK24kubLbGNLlseHvGGZ3H6NpPGdpm5SH44JVEVr+t21vV8BFw+S6CL656EZcTc/R6M7qLg9yl6OOYU+qZhEC1LYVRR/EyfZlf3UhxMA5ijE31qCIgHvP8D8Grqnxzc13qssFfta2bpyqruLFX6XQutFDlwhOouYd6AKJ1WFbzhvtftPnBOD4p1b9sQBZDKeie0D1YAOngNh0Rjmw+AoOwuWHQ5Csv/SjE+MQ77tOUC99ijrgIEkqZH4I2+NEM5wnoUiu5dvcgUtM8BFuty50Xtms94spiGJk4wqs8Yp4XwTkqvKGZbtwux3o334DI5e+pGvYgjbU4f9uBxEZ595ZqeKTZBw7NWHSZ1t2P0S2TffX8Z2rqPfjsYTDxwtuaht9253KTmqwSRZMx80oB+Oy3raHGJdQcembulb4xZp2xsIKQuaH7t7cSTNYIEP4+zmrqsZuHwX7bNMM3ZSuWagnY8hkWe/cdl7WTpo43S7rsiKE8FWQa+YWfw0ubp5NlPznvXpK2G46l2IGXjno/lqYzMNDd2vXuZG/GljSUzBqWlrhw6Df38ciLg7dwRx+NoS36KwhmPWjo0SOfPDBKtgkEEbG6vxaIaDOfw4oi0d3Cdr69zq+o/ZF3RQF0J71eIHP3xAaXuQ9HoR5n+8sdW8/sHVYiIQSk/s9t0EiJeuFF4DsJxAXwlttI/zUlYqDLIdmEOkrqicK5F1lqCLNykf/ve4jFCuPRUQ/FD9Sln9DPLsOqpvQ9VzMncoTY7B7nM9j7/LfcXb+tKP40H88Sr8AbLZ858ppckSe+sq1PwqwnTD0CPGfu7DaU11GKC0YRM+MlURNiBDNU+wqXKsB2cAl4VgAwxto8a0VjG4N1x/ZVVMV21wHRLcbLBKnJNiDhPkTMt8NC7XlQbnhgRYW0FdW3Y8s7df9//ZM9Fi4OxX7NUw6PsbND4w3kHneoiMEDoNfxI0Gy7KSsmpsrTZMXkliDrBBc9aSFmKYpySQGkVl7KWyy30v1KU/jpUFQTjLgXGP1doVPztM/205LFxhZeIbiHV2VzAoJ/Rk6r8RUbNJ+k91zsiF2bqBBHI3ZO8/5KPDDObhJ6nTHF3lBp26wlTEenSWLVWBtUk3/jU8W9GTcSqwZ0DrTybfNiPeTuXKkEXkgCYLJzJxx8LAcu1+xVVsREophmdGzbxBPU8jKOVVFjTFHPOd0az+m+oHYsvVf76Ss5Z52QIFBmVqL/AVbypfbLqbyG56j6oYWipk3J6G8QyRnvxBe7gf5uJAN7z5EpekOieNImUwWr8p3q2/LeLl6RgB"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"446.82\",\"paid_gross\":\"446.82\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours (Mon\u2013Fri, Level 2 part-time)\",\"paid_hours\":\"16.50\",\"paid_rate\":\"27.08\",\"paid_amount\":\"446.82\",\"correct_hours\":\"16.50\",\"correct_rate\":\"27.08\",\"correct_amount\":\"446.82\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were paid correctly for this pay period. Your payslip lists you as a part-time Level 2 employee. Every Level 2 role in the Restaurant Industry Award 2020 has the same minimum rate, so we didn't need to know which Level 2 role you do. You are paid weekly. Your pay period ran from Monday 6 July to Sunday 12 July 2026. This is the first full pay period starting on or after 1 July 2026, so the new pay guide rates apply. Under clauses 18 and 20 of the award, the adult part-time Level 2 ordinary hourly rate is $27.08. Your roster shows three shifts. On Tuesday 7 July you worked 10:30 to 20:30, less your 30-minute meal break, which is 9.5 hours. On Wednesday 8 July you worked 08:45 to 12:30, which is 3.75 hours. On Thursday 9 July you worked 11:00 to 14:15, which is 3.25 hours. That is 16.5 hours in total. All of these hours were Monday to Friday, between 6 am and 10 pm, and none fell on a public holiday. That means no weekend or public holiday penalty rates apply (clause 29). The late-night and early-morning additions don't apply either. So the minimum due is 16.5 hours \u00d7 $27.08 = $446.82. Your payslip shows gross pay of $446.82, which equals the award minimum.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhE8DhW9eRkhdDzPEn1",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:36:53.189314Z",
+      "run_id": "01a2a5b1-a7c2-77ed-a5ba-bd9908b852e3",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:37:04.239487Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0796952",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9524,
+          "output_tokens": 981,
+          "thinking_tokens": 345
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119420,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 345,
+        "output_tokens": 981
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9524,
+    "output_tokens": 981,
+    "requests": 1
+  },
+  "variant": "B"
+}

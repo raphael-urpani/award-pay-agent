@@ -1,0 +1,45 @@
+award-pay-agent: third-party material and attribution
+
+The MIT licence in LICENSE covers this project's own code. The data and fonts
+below are under their own licences.
+
+1. Award rates (data/mapd_api/, and everything priced from them)
+
+Rates: Fair Work Commission, Modern Awards Pay Database (MAPD)
+(https://www.fwc.gov.au/work-conditions/awards/modern-awards-pay-database),
+obtained through the MAPD API, licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+
+Changes: only the Restaurant Industry Award 2020 [MA000119] rows the rules
+engine uses were kept, under the engine's column names; no value was changed.
+The synthetic payslips and rosters (data/synthetic/, docs/samples/), the
+recorded model responses (tests/*/recordings/, evals/runs/), the hand-worked
+fixtures (tests/fixtures/) and the tests were priced from those rates.
+
+The Restaurant Industry Award 2020 [MA000119] prevails over this data if they
+differ. The Fair Work Commission says the information provided via the MAPD
+API is not guaranteed to be accurate, reliable, current or complete, and must
+be read in conjunction with the relevant modern award. The Commission doesn't
+endorse this project.
+
+2. Victorian public holidays
+   (data/processed/victorian_public_holidays_2019_2028.ics)
+
+State of Victoria (https://www.vic.gov.au), licensed under CC BY 4.0. A
+byte-for-byte copy of Victorian-public-holiday-dates.ics; see data/SOURCES.md.
+
+3. Fonts (src/award_agent/app/static/fonts/)
+
+- Unbounded: Copyright 2022 The Unbounded Project Authors
+  (https://github.com/googlefonts/unbounded)
+- Inter: Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+- Caveat: Copyright 2014 The Caveat Project Authors
+  (https://github.com/googlefonts/caveat)
+
+All three are under the SIL Open Font License 1.1; each folder holds its
+OFL.txt.
+
+4. Synthetic data
+
+Every payslip, roster and case in this repository is made up. None is a real
+person's pay.

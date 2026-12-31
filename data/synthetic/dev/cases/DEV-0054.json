@@ -1,0 +1,121 @@
+{
+  "answer": {
+    "expected_gross": null,
+    "expected_payslip": null,
+    "expected_verdict": "cant_check",
+    "paid_gross": "753.25",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0054-S01",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0054-S02",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0054-S03",
+        "status": "cant_check"
+      }
+    ],
+    "underpayment": null
+  },
+  "case_id": "DEV-0054",
+  "employee": {
+    "code": "EMP-0054",
+    "employment_type": "casual",
+    "level": "Level 5"
+  },
+  "employer": {
+    "code": "ER-12",
+    "name": "Synthetic Restaurant 12"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "cant_check:no_rates_for_date",
+      "employment_type:casual",
+      "frequency:fortnightly",
+      "level:Level 5",
+      "verdict:cant_check"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-08-29",
+    "first_full_pay_period_start": null,
+    "frequency": "fortnightly",
+    "pay_date": "2027-09-01",
+    "start": "2027-08-16"
+  },
+  "payslip": {
+    "classification": "casual Level 5",
+    "employee_code": "EMP-0054",
+    "employer_code": "ER-12",
+    "gross": "753.25",
+    "lines": [
+      {
+        "amount": "753.25",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 1155,
+        "rate": "39.13"
+      }
+    ],
+    "pay_date": "2027-09-01",
+    "period_end": "2027-08-29",
+    "period_start": "2027-08-16"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-08-19",
+        "finish": "20:45:00",
+        "meal_break_end": "15:45:00",
+        "meal_break_start": "15:15:00",
+        "shift_id": "DEV-0054-S01",
+        "start": "12:30:00"
+      },
+      {
+        "date": "2027-08-23",
+        "finish": "17:30:00",
+        "meal_break_end": "14:00:00",
+        "meal_break_start": "13:30:00",
+        "shift_id": "DEV-0054-S02",
+        "start": "09:15:00"
+      },
+      {
+        "date": "2027-08-27",
+        "finish": "13:30:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0054-S03",
+        "start": "09:45:00"
+      }
+    ]
+  }
+}

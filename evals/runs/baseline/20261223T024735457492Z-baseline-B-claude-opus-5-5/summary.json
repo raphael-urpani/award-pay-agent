@@ -1,0 +1,56 @@
+{
+  "run_id": "20261223T024735457492Z-baseline-B-claude-opus-5-5",
+  "variant": "B",
+  "model": "claude-opus-5-5",
+  "cases": [
+    "DEV-0014",
+    "DEV-0032",
+    "DEV-0036",
+    "DEV-0040",
+    "DEV-0057"
+  ],
+  "stopped": null,
+  "spent_usd": "1.2730968",
+  "chunks": [
+    {
+      "cases": [
+        "DEV-0014"
+      ],
+      "batch": false,
+      "cost_usd": "0.961752",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0032"
+      ],
+      "batch": false,
+      "cost_usd": "0.0835032",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0036"
+      ],
+      "batch": false,
+      "cost_usd": "0.0685072",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0040"
+      ],
+      "batch": false,
+      "cost_usd": "0.0616392",
+      "cache_hit": null
+    },
+    {
+      "cases": [
+        "DEV-0057"
+      ],
+      "batch": false,
+      "cost_usd": "0.0976952",
+      "cache_hit": null
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Secrets
+.env
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# Raw downloaded data (re-download using data/SOURCES.md)
+data/raw/
+
+# macOS
+.DS_Store
+
+# Rendered synthetic documents (regenerate with scripts/render_documents.py)
+data/synthetic/dev/rendered/
+
+# Extraction response cache (docs/design/extraction.md section 7.3)
+.cache/
+
+# Latest end-to-end replay run (scripts/run_agent_eval.py)
+evals/runs/agent/ci-latest.json
+
+# Streamlit secrets are never used; never commit one.
+.streamlit/secrets.toml

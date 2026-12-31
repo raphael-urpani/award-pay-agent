@@ -1,0 +1,153 @@
+{
+  "answer": {
+    "expected_gross": null,
+    "expected_payslip": null,
+    "expected_verdict": "cant_check",
+    "paid_gross": "575.96",
+    "planted_errors": [],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0117-S01",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0117-S02",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0117-S03",
+        "status": "cant_check"
+      },
+      {
+        "additions": [],
+        "expected_pay": null,
+        "pay_lines": [],
+        "reasons": [
+          "no_rates_for_date"
+        ],
+        "shift_id": "DEV-0117-S04",
+        "status": "cant_check"
+      }
+    ],
+    "underpayment": null
+  },
+  "case_id": "DEV-0117",
+  "employee": {
+    "code": "EMP-0117",
+    "employment_type": "part_time",
+    "level": "Introductory"
+  },
+  "employer": {
+    "code": "ER-07",
+    "name": "Synthetic Restaurant 07"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "cant_check:no_rates_for_date",
+      "employment_type:part_time",
+      "frequency:weekly",
+      "level:Introductory",
+      "verdict:cant_check"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-07-18",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-07-21",
+    "start": "2027-07-12"
+  },
+  "payslip": {
+    "classification": "part_time Introductory",
+    "employee_code": "EMP-0117",
+    "employer_code": "ER-07",
+    "gross": "575.96",
+    "lines": [
+      {
+        "amount": "238.10",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 555,
+        "rate": "25.74"
+      },
+      {
+        "amount": "144.81",
+        "count": null,
+        "kind": "saturday",
+        "minutes": 270,
+        "rate": "32.18"
+      },
+      {
+        "amount": "193.05",
+        "count": null,
+        "kind": "sunday",
+        "minutes": 300,
+        "rate": "38.61"
+      }
+    ],
+    "pay_date": "2027-07-21",
+    "period_end": "2027-07-18",
+    "period_start": "2027-07-12"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-07-15",
+        "finish": "13:00:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0117-S01",
+        "start": "10:00:00"
+      },
+      {
+        "date": "2027-07-16",
+        "finish": "13:00:00",
+        "meal_break_end": "08:45:00",
+        "meal_break_start": "08:15:00",
+        "shift_id": "DEV-0117-S02",
+        "start": "06:15:00"
+      },
+      {
+        "date": "2027-07-17",
+        "finish": "16:30:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0117-S03",
+        "start": "12:00:00"
+      },
+      {
+        "date": "2027-07-18",
+        "finish": "16:30:00",
+        "meal_break_end": "15:00:00",
+        "meal_break_start": "14:30:00",
+        "shift_id": "DEV-0117-S04",
+        "start": "11:00:00"
+      }
+    ]
+  }
+}

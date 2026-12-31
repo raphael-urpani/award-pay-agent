@@ -1,0 +1,100 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 7811,
+      "output_tokens": 2415,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0011",
+  "followed_up": false,
+  "latency_s": 153.179,
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "8626b3433112",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a612-7c61-72b4-a9b8-f2ce9532785e",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"464.57\",\"paid_gross\":\"405.33\",\"underpayment\":\"59.24\",\"lines\":[{\"kind\":\"Thursday 17/06/2027 ordinary hours (5:30pm to midnight less 30 min meal break)\",\"paid_hours\":\"6\",\"paid_rate\":\"27.08\",\"paid_amount\":\"162.48\",\"correct_hours\":\"6\",\"correct_rate\":\"27.08\",\"correct_amount\":\"162.48\"},{\"kind\":\"Monday-Friday late night addition (10pm to midnight, Thursday)\",\"paid_hours\":\"2\",\"paid_rate\":\"2.95\",\"paid_amount\":\"5.90\",\"correct_hours\":\"2\",\"correct_rate\":\"2.95\",\"correct_amount\":\"5.90\"},{\"kind\":\"Saturday 19/06/2027 ordinary hours (10:45am to 8pm less 30 min meal break), part-time Saturday rate of 125%\",\"paid_hours\":\"8.75\",\"paid_rate\":\"27.08\",\"paid_amount\":\"236.95\",\"correct_hours\":\"8.75\",\"correct_rate\":\"33.85\",\"correct_amount\":\"296.19\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You worked 14.75 hours in the week 14 to 20 June 2027: 6 hours on Thursday 17 June (5:30pm to midnight, less a 30 minute meal break) and 8.75 hours on Saturday 19 June (10:45am to 8pm, less a 30 minute meal break). Your payslip shows 14:45 hours, so the hours are right. There is no shift on Monday 14 June, the King's Birthday public holiday. The problem is the rate for Saturday. Under the Restaurant Industry Award 2020, a part-time employee working on a Saturday is paid 125% of the base rate (clause 25 and the penalty rates table). Your payslip pays all 14.75 hours at the plain base rate of $27.08, with no Saturday loading. At 125%, the Saturday rate is $33.85 an hour, so 8.75 hours comes to $296.19 instead of $236.95. That is $59.24 short. Thursday's 6 hours at $27.08 ($162.48) and the late night addition for the 2 hours between 10pm and midnight (2 x $2.95 = $5.90) are paid as shown. The minimum due is therefore $464.57 against the $405.33 paid. I used the base rate and late night addition printed on your payslip. If the true award rates are higher, the shortfall would be larger. Either way, the Saturday loading was not paid, so the pay is below the award minimum.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "f7fb3dd8ce5425f772b153a452c2296a",
+          "id": "msgbatch_011mHciHPcJqCNjEswB6TXZb"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKqLKoZmXuYffcUnXzyT",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a612-7c61-72b4-a9b8-f2cdae3e1df9",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:25:12.237288Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.019886",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 7811,
+          "output_tokens": 2415,
+          "thinking_tokens": 1545
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 7811,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1545,
+        "output_tokens": 2415
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 7811,
+    "output_tokens": 2415,
+    "requests": 1
+  },
+  "variant": "A"
+}

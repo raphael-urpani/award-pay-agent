@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3559,
+      "output_tokens": 636,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0139",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "5e4f6188f7ff",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a097-2e23-72c4-b54d-132569fd3b16",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 3 to 9 May 2027 and found you were underpaid by $55.48. Your expected gross was $802.41 and your paid gross was $746.93.\n\nThe main problem is Sunday 9 May 2027. 3.75 hours worked on Sunday, 9 May 2027, were paid as ordinary hours at $26.44 an hour instead of $39.66. Sunday work is paid at 150% of the minimum hourly rate (cl. 24.2 and B.1.1). You were due $148.73 for those hours (3.75 hours at $39.66), but they were paid at the ordinary rate.\n\nThe ordinary hours line shows 23.25 hours paid at $26.44, which is $614.73. It should be 19.5 hours, or $515.58, because the Sunday hours were counted there (cl. 18.1 and B.1.1).\n\nYou were also due a late-night addition for the shift on 7 May 2027, which finished at 11:45 pm. That is 2 at $2.95, or $5.90, and none was paid. Monday to Friday work between 10 pm and midnight earns this extra amount for each hour or part of an hour (cl. 24.2).\n\nTo break it down: You were due $148.73 for those hours but were paid $99.15 for them as ordinary hours, and you were also due $5.90 more for late-night addition, so you are $55.48 short ($148.73 \u2212 $99.15 + $5.90 = $55.48).\n\nYour Saturday hours on 8 May 2027 were paid correctly at $33.05 an hour for 4 hours, which is $132.20.\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "d83f1725271d2741ae6a724413b26aad",
+          "id": "msgbatch_01LnW6YQPjnBUrgAqYFm4Zkg"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpR1PJeDB794Wy68Efy",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a097-2e23-72c4-b54d-132406d17f7d",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:51:10.975995Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006739",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3559,
+          "output_tokens": 636
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3559,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 636
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3559,
+    "output_tokens": 636,
+    "requests": 1
+  },
+  "user": "main"
+}

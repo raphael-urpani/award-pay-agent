@@ -1,0 +1,150 @@
+{
+  "classification": {
+    "reason": null,
+    "status": "printed",
+    "text": "Casual – L2"
+  },
+  "document": "payslip",
+  "employee_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "EMP-0094"
+  },
+  "employer_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "ER-01"
+  },
+  "format": "photo",
+  "frequency": {
+    "reason": null,
+    "status": "printed",
+    "text": "Weekly"
+  },
+  "gaps": [
+    {
+      "field": "pay_date",
+      "needed": false,
+      "shown": "obscured"
+    }
+  ],
+  "gross": {
+    "reason": null,
+    "status": "printed",
+    "text": "$310.93"
+  },
+  "layout": "C",
+  "lines": [
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "$236.95"
+      },
+      "component": "base",
+      "kind": "ordinary",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Ordinary hours (base rate)"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "8.75"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "$27.08"
+      }
+    },
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "$59.24"
+      },
+      "component": "loading",
+      "kind": "ordinary",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Casual loading 25%"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "8.75"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "$6.77"
+      }
+    },
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "$5.90"
+      },
+      "component": "full",
+      "kind": "late_night",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Late night allowance"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "× 2"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "$2.95"
+      }
+    },
+    {
+      "amount": {
+        "reason": null,
+        "status": "printed",
+        "text": "$8.84"
+      },
+      "component": "full",
+      "kind": "early_morning",
+      "label": {
+        "reason": null,
+        "status": "printed",
+        "text": "Early morning allowance"
+      },
+      "quantity": {
+        "reason": null,
+        "status": "printed",
+        "text": "× 2"
+      },
+      "rate": {
+        "reason": null,
+        "status": "printed",
+        "text": "$4.42"
+      }
+    }
+  ],
+  "pay_date": {
+    "reason": "gap",
+    "status": "obscured",
+    "text": "28 Oct 2026"
+  },
+  "period_end": {
+    "reason": null,
+    "status": "printed",
+    "text": "25 Oct 2026"
+  },
+  "period_start": {
+    "reason": null,
+    "status": "printed",
+    "text": "19 Oct 2026"
+  }
+}

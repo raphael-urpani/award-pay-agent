@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2984,
+      "output_tokens": 490,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0145",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "d2411b9fe7c7",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a097-2e24-7155-b373-2af8f7a2ea93",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 8 to 14 February 2027 against the Restaurant Industry Award 2020, and you were underpaid by $128.89. Your expected gross was $1247.99 and your paid gross was $1119.10.\n\n8.75 hours worked on Sunday, 14 February 2027, were paid as ordinary hours at $29.45 an hour instead of $44.18.\n\nHere is how it breaks down:\n\n- **Ordinary hours:** You were paid for 38 hours at $29.45, which is $1119.10. Only 29.25 hours were due at that rate, which is $861.41 (cl. 18.1 and Schedule B.1.1). The other hours were due on the Sunday line.\n- **Sunday hours:** 8.75 hours were due at $44.18, which is $386.58. Sunday work is paid at 150% of the minimum hourly rate (cl. 24.2 and Schedule B.1.1). No hours were paid at this rate.\n\nYou were due $386.58 for those hours but were paid $257.69 for them as ordinary hours, so you are $128.89 short ($386.58 \u2212 $257.69 = $128.89).\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "ad2c88c14940a816d60c4ecade0dceb2",
+          "id": "msgbatch_01LnW6YQPjnBUrgAqYFm4Zkg"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpR1Kau98oRwXbAFpJn",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a097-2e24-7155-b373-2af71ef9cf7c",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:51:10.976317Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005434",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2984,
+          "output_tokens": 490
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2984,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 490
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2984,
+    "output_tokens": 490,
+    "requests": 1
+  },
+  "user": "main"
+}

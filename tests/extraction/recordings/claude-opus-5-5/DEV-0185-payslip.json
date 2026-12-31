@@ -1,0 +1,69 @@
+{
+  "case_id": "DEV-0185",
+  "document": "payslip",
+  "model": "claude-opus-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e51-6cc2-748b-80e7-e01bc71621ca",
+      "duration": "PT4.400632S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "{\"employer_code\":{\"status\":\"read\",\"text\":\"ER-07\"},\"employee_code\":{\"status\":\"not_shown\"},\"classification\":{\"status\":\"read\",\"text\":\"Casual \u2013 L1\"},\"period_start\":{\"status\":\"read\",\"text\":\"18 Jan 2027\"},\"period_end\":{\"status\":\"read\",\"text\":\"24 Jan 2027\"},\"pay_date\":{\"status\":\"read\",\"text\":\"27 Jan 2027\"},\"frequency\":{\"status\":\"read\",\"text\":\"Weekly\"},\"lines\":[{\"label\":{\"status\":\"read\",\"text\":\"Ordinary hours (base rate)\"},\"kind\":\"ordinary\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"7.50\"},\"rate\":{\"status\":\"read\",\"text\":\"$26.44\"},\"amount\":{\"status\":\"read\",\"text\":\"$198.30\"}},{\"label\":{\"status\":\"read\",\"text\":\"Casual loading 25%\"},\"kind\":\"loading_component\",\"loading_for\":\"ordinary\",\"quantity\":{\"status\":\"read\",\"text\":\"7.50\"},\"rate\":{\"status\":\"read\",\"text\":\"$6.61\"},\"amount\":{\"status\":\"read\",\"text\":\"$49.58\"}}],\"gross\":{\"status\":\"read\",\"text\":\"$247.88\"}}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB6nA19KhyD6caTMan5g",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T12:40:30.663017Z",
+      "run_id": "01a28e51-6cc2-748b-80e7-e01aa8abb60b",
+      "state": "complete",
+      "timestamp": "2026-12-19T12:40:32.250043Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.026252",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4568,
+          "output_tokens": 399
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4568,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 399
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 4568,
+    "output_tokens": 399,
+    "requests": 1
+  }
+}

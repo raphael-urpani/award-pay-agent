@@ -1,0 +1,78 @@
+{
+  "case_id": "DEV-0094",
+  "document": "roster",
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e4e-89bb-74a0-a566-0fb238416145",
+      "duration": "PT2.581824S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-haiku-5-5",
+      "model_name": "claude-haiku-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSiggKEAgkGAI4AUIIdGhpbmtpbmcSDJiJDubC3X6ffrhkHhoM/ESLhznAEWbpP9ARIjAxWeQzjSiRzzBmYuwa3xZ9yYrfXC3cIYtxnEjxksvp4tvo4sh5BYpfmN8WXdyhQi8qpweyW0/9IjyHVBcOi8SosNqmrCYmnUb11guUR6aji2K9gqzXqyiiskWentTPilbo6GuWvM31BKHQOuyu8tI02zoCYa4yNTd85ZHLvmwkTG0k5zKx+NNcj7v8gW6DWddTGOxEdVAl9L2+LwzFtpCz6Zzs49RxZTD+6jHM3xwfz10zu5m3z4wm8c2IsRsjh8ELsIuBpHQFUsr7GGt21y5ZAIKORIrxU0AiA1WJzoy0gD8xrc+mJq/udGKFSQHk7mkIfQseWbLLXPyrj1EfGOTgGCohtUtGRwMz9GsHqMJjK0g8PwEKahJPNICl9o2g0oYKoqjUJyp9DJDRcWkdUl0HF6KWwHupVgS2InKqwl+v4rUEtfh2bQnWvn9WVwh+1pbv/3sVssWorlkl5u82gxHEP8ZxXJ3SeECVJ18ww31oV51ZQ2rRVImQY0vcCSGRU51lUYcynAi1PJuRhw9JzyHTnUYvtFeqOqrwp2Yd9voHQ+kbqZwxxDYUDQufyvUlp2CrUgoC/cWLDYF+AEJd+z8qNBwAzbKJJSBSmEZBlWTwRCozSDjnBKHEW3BhkBTwRXZCB3/fkcO5dbv92nCsvFTwGPlrQuQ14+smihJsFyIwoVKKElLYJ4E5Yqz7xy2ocURY1XVFEWQ+xOlCuAutGqUjWdbkSj4qJfPtYLhaGtGTxHgHGqt8hy9j5VgIeZJg4K9LKzeu2Q4xpRXaqnFGJuEOCDd8MNCc3fE1m/DtwEJ95bRtjE+rfgpSHULQqUWilVrbz+6WXUgIMnE5mSwcfH7OyQ9MyAKe0vJ6iqT444TRMBxI3xU6hngoEVcAInnuBoLjudr3HuuKVTJ4i3PSDu0AXrASQYpsYbcWPgCKgHj/ozubMzuX9LJ5SGJ5aA5OhBidqtBjvSCIRA5tR5EGJpgzEj4rKEEdwliG2SbL2ce9ZYhf+sT9Ah6lc3Mfl5XcSRX5gkR13Aprf6yT5F+pHFpOi++tfcfF+xTcGkTWla2cyERfweK03N2y8humVVMjXqeZ/7rjCguwdl5Gsl4IF5D+9p5zFlX+CG70kc9AN/ypOmToaebhUPjmnDUxecbUhVIf3CkT/2MVf+/abbDIVGSZ6u8QiWJQ8Vl02Qp+XfJ9uFczGzmCNnF/vb0mW/PsbgjG7j0E0Z83Dg+YVMSnt4jGeXU2iLMI9BOBz6jK+stCN6zKIKel7JWia1EurZoDlqQgLSE8Z285RVI9w7VUbuMoVvMxQvQ6xBug9xgB"
+        },
+        {
+          "citations": null,
+          "content": "{\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0094\"},\"classification\":{\"status\":\"read\",\"text\":\"Level 2 (Casual)\"},\"period_start\":{\"status\":\"read\",\"text\":\"19 Oct 2026\"},\"period_end\":{\"status\":\"read\",\"text\":\"25 Oct 2026\"},\"shifts\":[{\"date\":{\"status\":\"read\",\"text\":\"Mon 19 Oct\"},\"start\":{\"status\":\"read\",\"text\":\"4:30 pm\"},\"finish\":{\"status\":\"read\",\"text\":\"1:45 am\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"8:15 pm\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"8:45 pm\"},\"hours_shown\":{\"status\":\"not_shown\"}}]}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB6YCXoLzy7yGd7BbCsG",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T12:37:21.475994Z",
+      "run_id": "01a28e4e-89bb-74a0-a566-0fb139de5472",
+      "state": "complete",
+      "timestamp": "2026-12-19T12:37:22.536803Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.000824",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6110,
+          "output_tokens": 426,
+          "thinking_tokens": 177
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 6110,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 177,
+        "output_tokens": 426
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 6110,
+    "output_tokens": 426,
+    "requests": 1
+  }
+}

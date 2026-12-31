@@ -1,0 +1,69 @@
+{
+  "case_id": "DEV-0079",
+  "document": "payslip",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e72-aecb-739e-94c8-3aea32f605e9",
+      "duration": "PT3.759443S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "{\"employer_code\":{\"status\":\"read\",\"text\":\"ER-07\"},\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0079\"},\"classification\":{\"status\":\"read\",\"text\":\"Part-time Level 5\"},\"period_start\":{\"status\":\"read\",\"text\":\"2027-04-19\"},\"period_end\":{\"status\":\"read\",\"text\":\"2027-05-02\"},\"pay_date\":{\"status\":\"read\",\"text\":\"2027-05-05\"},\"frequency\":{\"status\":\"read\",\"text\":\"Fortnightly\"},\"lines\":[{\"label\":{\"status\":\"read\",\"text\":\"Ordinary hours\"},\"kind\":\"ordinary\",\"quantity\":{\"status\":\"read\",\"text\":\"27.25\"},\"rate\":{\"status\":\"read\",\"text\":\"$31.30\"},\"amount\":{\"status\":\"read\",\"text\":\"$852.93\"}},{\"label\":{\"status\":\"read\",\"text\":\"Saturday\"},\"kind\":\"saturday\",\"quantity\":{\"status\":\"read\",\"text\":\"2.50\"},\"rate\":{\"status\":\"read\",\"text\":\"$39.13\"},\"amount\":{\"status\":\"read\",\"text\":\"$97.83\"}},{\"label\":{\"status\":\"read\",\"text\":\"Late night addition\"},\"kind\":\"late_night\",\"quantity\":{\"status\":\"read\",\"text\":\"2\"},\"rate\":{\"status\":\"read\",\"text\":\"$2.95\"},\"amount\":{\"status\":\"read\",\"text\":\"$5.90\"}}],\"gross\":{\"status\":\"read\",\"text\":\"$956.66\"}}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB9YoyNEy85RrTFUqMcy",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T13:16:50.256664Z",
+      "run_id": "01a28e72-aecb-739e-94c8-3ae9523f920e",
+      "state": "complete",
+      "timestamp": "2026-12-19T13:16:51.723938Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.013766",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4568,
+          "output_tokens": 463
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4568,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 463
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 4568,
+    "output_tokens": 463,
+    "requests": 1
+  }
+}

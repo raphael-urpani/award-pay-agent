@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2757,
+      "output_tokens": 464,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0007",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "14817fc7e539",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "c9179a6b00cf",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a04a-02e6-772b-b5f4-ba3f23043ee8",
+      "duration": "PT3.443994S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 14 to 20 December 2026 as a casual Level 4 employee. You were underpaid by $241.12. I worked out you were due $1262.65 gross, but you were paid $1021.53.\n\nTwo lines were short:\n\n- **Ordinary hours:** You were paid for 25 hours at $29.45, which is $736.25. You were due 25 hours at $36.81, which is $920.25. Casual ordinary hours are paid at the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3). This covers your shifts on 14, 15, 16 and 17 December 2026 and leaves you $184.00 short.\n\n- **Saturday hours:** You were paid for 7.75 hours at $36.81, which is $285.28. You were due 7.75 hours at $44.18, which is $342.40. Saturday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.3). This covers your shift on 19 December 2026 and leaves you $57.12 short.\n\nTogether, the two shortfalls make up the $241.12 underpayment.\n\nI assumed the workplace is in metropolitan Melbourne, that only the meal break shown on your roster is unpaid, and that you are an adult employee under the Restaurant Industry Award 2020. I didn't check rostering rules or overtime.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHhyHmNMdqfsrhvpe12K",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T00:25:34.696276Z",
+      "run_id": "01a2a04a-02e6-772b-b5f4-ba3e57ec983a",
+      "state": "complete",
+      "timestamp": "2026-12-23T00:25:38.140211Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.010154",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2757,
+          "output_tokens": 464
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2757,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 464
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2757,
+    "output_tokens": 464,
+    "requests": 1
+  },
+  "user": "main"
+}

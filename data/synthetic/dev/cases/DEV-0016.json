@@ -1,0 +1,169 @@
+{
+  "answer": {
+    "expected_gross": "384.59",
+    "expected_payslip": {
+      "classification": "part_time Level 3",
+      "employee_code": "EMP-0016",
+      "employer_code": "ER-10",
+      "gross": "384.59",
+      "lines": [
+        {
+          "amount": "384.59",
+          "count": null,
+          "kind": "ordinary",
+          "minutes": 825,
+          "rate": "27.97"
+        }
+      ],
+      "pay_date": "2027-01-20",
+      "period_end": "2027-01-17",
+      "period_start": "2027-01-11"
+    },
+    "expected_verdict": "underpaid",
+    "paid_gross": "363.61",
+    "planted_errors": [
+      {
+        "dollar_effect": "20.98",
+        "error_type": "hours_underpaid",
+        "payslip_lines": [
+          "ordinary"
+        ],
+        "shift_ids": [
+          "DEV-0016-S01"
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "265.72",
+        "pay_lines": [
+          {
+            "amount": "265.715",
+            "day_kind": "weekday",
+            "hours": "9.5",
+            "minutes": 570,
+            "rate": "27.97",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.97",
+              "level": "Level 3",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0016-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "118.87",
+        "pay_lines": [
+          {
+            "amount": "118.8725",
+            "day_kind": "weekday",
+            "hours": "4.25",
+            "minutes": 255,
+            "rate": "27.97",
+            "rate_source": {
+              "clause": "B.1.1",
+              "day_kind": "weekday",
+              "employment_group": "ft_pt",
+              "hourly": "27.97",
+              "level": "Level 3",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Ordinary hours",
+              "penalty_fixed_id": "5083",
+              "percent": "100",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0016-S02",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "20.98"
+  },
+  "case_id": "DEV-0016",
+  "employee": {
+    "code": "EMP-0016",
+    "employment_type": "part_time",
+    "level": "Level 3"
+  },
+  "employer": {
+    "code": "ER-10",
+    "name": "Synthetic Restaurant 10"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:part_time",
+      "error:hours_underpaid",
+      "frequency:weekly",
+      "level:Level 3",
+      "verdict:underpaid"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-01-17",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-01-20",
+    "start": "2027-01-11"
+  },
+  "payslip": {
+    "classification": "part_time Level 3",
+    "employee_code": "EMP-0016",
+    "employer_code": "ER-10",
+    "gross": "363.61",
+    "lines": [
+      {
+        "amount": "363.61",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 780,
+        "rate": "27.97"
+      }
+    ],
+    "pay_date": "2027-01-20",
+    "period_end": "2027-01-17",
+    "period_start": "2027-01-11"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-01-11",
+        "finish": "21:00:00",
+        "meal_break_end": "16:00:00",
+        "meal_break_start": "15:30:00",
+        "shift_id": "DEV-0016-S01",
+        "start": "11:00:00"
+      },
+      {
+        "date": "2027-01-14",
+        "finish": "22:00:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0016-S02",
+        "start": "17:45:00"
+      }
+    ]
+  }
+}

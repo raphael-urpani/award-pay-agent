@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3463,
+      "output_tokens": 316,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0140",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "bec7c1f44e2f",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a097-2e11-7211-a7ea-1bb582599473",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I couldn't check your pay for 26 July to 8 August 2027. Your payslip shows a paid gross of $2475.64 for this period, but I can't compare it with what was due.\n\nThe reason is that I only have award rates from 1 July 2026 to 30 June 2027. All nine of your shifts, from 26 July 2027 to 8 August 2027, fall after that, so I couldn't work out what was due for any of them. Nothing has been compared with what you were paid.\n\nI used the roster details you gave me for each shift, including the unpaid meal breaks, but without rates for those dates I couldn't price them.\n\nNext step: I can check that shift once I have award rates for its date.\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult full-time employee at Level 4 under the Restaurant Industry Award 2020.\n- Rostering rules and overtime are not checked.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "df92677f1bac3f704d9c410f15ee6f48",
+          "id": "msgbatch_01LnW6YQPjnBUrgAqYFm4Zkg"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpR1Q3ikUADZ1goyi3J",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a097-2e11-7211-a7ea-1bb46257054d",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:51:10.968408Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005043",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3463,
+          "output_tokens": 316
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3463,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 316
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3463,
+    "output_tokens": 316,
+    "requests": 1
+  },
+  "user": "main"
+}

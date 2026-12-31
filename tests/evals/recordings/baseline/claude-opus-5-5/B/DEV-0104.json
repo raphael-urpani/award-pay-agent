@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3440,
+      "output_tokens": 994,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0104",
+  "followed_up": false,
+  "latency_s": 13.507,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b8-427b-75a0-b968-67ab36499854",
+      "duration": "PT13.501605S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSwQoKEAgkGAI4AUIIdGhpbmtpbmcSDJVBDGwwT6TigN4CXBoMQ9Pxh3C6d28eBSsmIjB+y12Re71YtOV+M/ccJ4wKJNdl0urTgJpkikRUKvYGu9M2wxHrQ7VgEAMT6D2+WTIq3gl49ph9JeH8GhncBvYgQmAmEsCotmHyD/sIRKy1FWSv4eIMdrOTOnXU6lO6NViEOGREL+syBOx/nX7TL6YVW6nrVHBZKpdi1c27Y0nVLq/F9a/NQy5Qbhl8YKMHg8qpSSSTWrkp39gvVeJPC8vleACKS725WkiHZ2+/DwoagbBbWaA8uBnDXDE6Rq/I6rXjDlPwSq9C2WV8Izip0yn8OVZc2A08FHJuxzFnyF/2QXj5V9Ida59QSdRcQDG7qV3MHDfcuttO+aUApc+gShiNw5syUjYcdaVQOrwbFKKuSIEt2CbrrSPstOwolOJ3JJ7Dy4n2ziuJeekm0ptyHJ8GttyED/PAF0Ier/pROIEg4uiJNClY/hqkowh4E1e5lWePAOHjy5+5c0FGI2vYWavUyP4lQG3VmjCSrWxo849k3+Hh2PPgHbqzevXQrRGPTYSvw9kIcU8/yBj9oWUq+Zd8RCAQBo8zGvymVq6Z4iWB9RxTLwbuj/WfbIl6PcDT9rCbipN65IdTQVJSmThrnPjDfdvH1qB9F70IcIPfjvMvsc1Fiuvjpz/qZx0TETDUlDY6AcB2d1mPm7QDBLg0maFXtNEcFT8HP8yNJVpMHU/WFH3PogM6IoAP0oDpwsUnpu7Ktef4Hn/+6/H3AFdylKua0RuSwp8Q4dDN+v3n8SjxEJZeAlROI0TBNjYB9oKV6ixCxL64R6gGMoveSAneor/69+ca4wrCkdbjOTx6WbXaB381Q7KsLpadvs5GKYxsv4EDDPJDryff2rDUfgRyfsrLuiBMJ2OLWOXnlfcwhnv3HLrQRgKY9hRAdhr6cF1vADf3Gws/zZ6SMq7Ul3O5IOBGJLY1/+8bOBrKGn9LIqjobQoebgAi673u5dXX6BYzVvbXUDpqvb9/tySF2poUDPqud3NskrfGc4wqlxTFPe/d3NlrTHXssP2WRu5TqgQBclzlHMPybJ9ImUEDIHqJPp1wxpreN7t76cThugnKYlgnaby5IbwIEaxRvkN+wlOjyWqCc2uu4G5XQ/sx2fiCjFrafkCV3JjbXF65K3lqumcD4NxQi6UM2Ptg83QShLVlUjBdIJq/o0t0gPyTHW6xKo9agJKOsVckZi+sb/veslhP1FdsDD4Bx1Ic2/j6WD6c19/7rdMi43eAoG5i11qPZlpDV2tmwOkFuNeSwH1RUML9UhcQhp4Mccmdr8DvRoZHXkx3qMviLRkNdY8LBoJQt+NrdLzcY0Z5UpyemNStPFKbITYZtWCVgpHh97+XbGlHkLCNBLTPHLJfCJNaP9weu7Nr5xzhAlu9rjrIBXgeKaPEDIIkdE5354H149eECiCSSMlrqYYWh3YqALbyl3u3VkurpklrSDB7DH/BoycLW0i8LKMd+ZFv26F4y3J2bVEaKR+elnwQnx7vqTe4q6LuCDW9QaWayvuOAqNssfu6bwk4UQwe4fL4p1d10yTFeV/p6zlKqD1VQ4dCut6WPA809+tlWtQoy0nXnJped5herCW7O1QJCnHVeKLYJ1QqahAf3be/DKjMv8tvtOPQDM7AvTyjc6zpVenx9AE0ddEQCPwmc8COiCI3Zd2mEou1ZqKkL2gY+D0Ddld+Wntwc70T5VDxn4PFC/uBCpDi/bDPTLK35EP5t1iVKb2rbFBK97ILpdX3GAE="
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"257.79\",\"paid_gross\":\"214.83\",\"underpayment\":\"42.96\",\"lines\":[{\"kind\":\"Saturday (casual Level 1), 14 Nov 2026, 07:45-14:45 less 30-minute meal break\",\"paid_hours\":\"6.50\",\"paid_rate\":\"33.05\",\"paid_amount\":\"214.83\",\"correct_hours\":\"6.50\",\"correct_rate\":\"39.66\",\"correct_amount\":\"257.79\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were underpaid by $42.96 this week.\\n\\nYour roster shows one shift on Saturday 14 November 2026, from 7:45 am to 2:45 pm. Your 30-minute meal break (9:45 to 10:15) is unpaid, which leaves 6.5 hours worked. The payslip also shows 6.5 hours, so the hours are right.\\n\\nThe rate is wrong. You were paid $33.05 an hour. That is the ordinary weekday rate for a casual Level 1 employee: the minimum wage for Level 1 (clause 18 and Schedule A) plus the 25% casual loading (clause 11).\\n\\nUnder clause 29 (penalty rates, Table 10) of the Restaurant Industry Award 2020, casuals get a higher rate for work on a Saturday. The Fair Work Ombudsman pay guide that applies from 1 July 2026 sets the casual Level 1 Saturday rate at $39.66 an hour.\\n\\nWhat you should have been paid:\\n- 6.5 hours \u00d7 $39.66 = $257.79\\n- You were paid $214.83\\n- Shortfall: $42.96\\n\\nThe shift is longer than the 2-hour casual minimum engagement. There were no public holidays in this pay period.\\n\\nYou may want to ask your employer to correct this. You can also contact the Fair Work Ombudsman for help.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhmkA3XFgVaLCLxQk73",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:44:06.013575Z",
+      "run_id": "01a2a5b8-427b-75a0-b968-67aac4581834",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:44:11.621858Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0556192",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 3440,
+          "output_tokens": 994,
+          "thinking_tokens": 341
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 113336,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 341,
+        "output_tokens": 994
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3440,
+    "output_tokens": 994,
+    "requests": 1
+  },
+  "variant": "B"
+}

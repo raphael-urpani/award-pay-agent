@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3133,
+      "output_tokens": 598,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0025",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "bab4733c9b78",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a092-0925-75c2-964b-256ee4b44640",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 5 to 18 October 2026 as a casual employee at the Introductory level, and you were underpaid by $46.08. I worked out $955.17 was due, and your paid gross was $909.09.\n\nOn Saturday, 10 October 2026, 6.25 hours were paid as ordinary hours at $32.18 an hour instead of $38.61. Saturday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.3). You were due 6.25 hours at $38.61, which is $241.31, and nothing was paid on a separate Saturday line.\n\nYou were also due a late-night addition for your shift on 9 October 2026. Monday to Friday work between 10 pm and midnight earns an extra amount for each hour or part of an hour (cl. 24.2). That is 2 at $2.95, or $5.90, and none was paid.\n\nYour ordinary hours line shows 28.25 hours paid at $32.18, which is $909.09, against 22 hours due at $32.18, which is $707.96. The difference of -$201.13 is not an overpayment. It covers the Saturday hours that were paid on that line instead (cl. 18.1, cl. 11.1, Schedule B.1.3).\n\nYou were due $241.31 for those hours but were paid $201.13 for them as ordinary hours, and you were also due $5.90 more for late-night addition, so you are $46.08 short ($241.31 \u2212 $201.13 + $5.90 = $46.08).\n\nI assumed the workplace is in metropolitan Melbourne, only the meal break shown on the roster is unpaid, and you are an adult employee under the Restaurant Industry Award 2020. I did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "b702acfa8020df4e61705125907ad63f",
+          "id": "msgbatch_011pNp6aGDY4kTqk1XUedtqT"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHoze8T8iKMPe4PznkWD",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a092-0925-75c2-964b-256df66df84a",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:45:35.033851Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006123",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3133,
+          "output_tokens": 598
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3133,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 598
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3133,
+    "output_tokens": 598,
+    "requests": 1
+  },
+  "user": "main"
+}

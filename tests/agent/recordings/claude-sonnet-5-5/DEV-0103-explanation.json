@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2247,
+      "output_tokens": 413,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0103",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "7c4e5802de0a",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a097-2dc7-71cc-b24a-816b1bfc999a",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 17 May 2027 to 23 May 2027 as a part-time Level 6 employee. You were underpaid by $24.10.\n\nYour expected gross was $293.18 and your paid gross was $269.08.\n\nThe shortfall is on ordinary hours (cl. 18.1, Schedule B.1.1). On 19 May 2027 you worked 4.75 hours, but you were paid for 4 hours at $32.13, which is $128.52. You were due 4.75 hours at $32.13, which is $152.62. Ordinary hours are paid at the minimum hourly rate for your classification. The whole $24.10 shortfall is on ordinary hours.\n\nYour Saturday hours on 22 May 2027 were paid correctly. You were paid 3.5 hours at $40.16, which is $140.56. That is what was due under cl. 24.2 and Schedule B.1.1.\n\nI made these assumptions:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "8a2766a2dead878b1f6fb403db3b4907",
+          "id": "msgbatch_01LnW6YQPjnBUrgAqYFm4Zkg"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpR1NJpWxzKaaq4122p",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a097-2dc7-71cc-b24a-816ac002a328",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:51:10.957516Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.004312",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2247,
+          "output_tokens": 413
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2247,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 413
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2247,
+    "output_tokens": 413,
+    "requests": 1
+  },
+  "user": "main"
+}

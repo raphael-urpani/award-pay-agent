@@ -1,0 +1,100 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 9524,
+      "output_tokens": 1804,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0007",
+  "followed_up": false,
+  "latency_s": 410.256,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a0d0-a8d9-772b-8396-8fd9868f9b56",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSrRQKEAgkGAI4AUIIdGhpbmtpbmcSDBDWgMJm156DJt9lmBoMOn5BCdHE8Z7jp1UWIjCcSlogYGDN7bW3rbWJI8oy/kMa/6i8BxEvjTi1CyULCNRSAE9suiZF/MX+ner8Mh4qyhMEKyESF+gio9BnxuIv/+rvJtRYwrECchhcqwy6NY/KhkPdjfPuAUBWWPXMgShSdBKPWywOXNoyBAQ+Tw8wXHDrwRoykNFmnY3mj5IJ3+Vg8ljh8QJM5SYWMCLO52s0PabzN0i67OD5K1RaCt67kSNbyFecO9NR+R/uGRglqFpP93tyD1ekOqJZ/Bp41A5eKIpPKC6uWyCKeohaNV1A2INWHZN00OhXdeooMOYHPXvBwFxk+MgZR2wxDpPhMtwozDAy5Kt1xZbh9EVvIyDTqXg1Vnrs+NoPuvN0vkuvvdwYu+1B8dg6rUlDN/TcxGqFnXJcPgxPfM4mulI0+ph7CgDjra2cPvdTvGr2fNfZSXJacucpvq5QfEl5NJbUToMHDAhVOhsa1ZccRKv7jzJG6nIHRoobOs5l2oN6zXEMNSfNjTxP9evNq2n5pCldHR3/U2wd7myuSzem02KKjN72JBEMTGDCTWB6amJl9n/vLugjRJ2FvglH+luxYJ9Z3qiA6us4Q1TmRH7IUHP1QL3J3Vkxac4lRK5ku9reLC+WHqDtKb6fZfJ7IQNTAMgL7xvv/1/Arcbq6zvgQ7sVbQxoVihZua4JnT2y7GFx+3wOT8cFX8TkApgC9yo+pK7sm1XCZ14vfKWRJfzuFn8CUPM2qUJ8Z9Ds5Vpl5jCwikxDxYHiHsOW0km6wjkfLmG1qoQpLbXt9lkW/51FxeFLdKlOCMi4JFGSamP1RYPDfzyxpMr06M28Ji+ui3HksTCDvv9UKcPxCFkwIefTDKUhldkzimWa8xFCSNTrST5eKc5x8/+fnUCgRHi2VaiPIlZJUQR0gLYWOg48bQ1uijVZB0HydiduVPsHjLoLUN8PIo9q8mX6PxnPfX/xy2JKIJq8CPj/x//zPhWL/ZbPf+t2H+KmmlXGWAOxtTaa9u+FWCmUOKgdauX1qHLpD2+mxbsjdA2MeUIKhieh03MaiBQd4P5YRpOk6KKQ88VtEFNzaM1SLYoitKI3aky40IdceueiVl6yV5GH/JQbVOztRrkBZ++tEafZJdTibcqP0hPSstixYx+phWBdEkrU+s/LQRX0EFeUDqDenyTStEZ5WJtqaG5J8LvtwSmHW9ZngCse3KtOHJV3NeANeZ/rCpKrSHlzaIn2sFC8CDLEDXcADeJMjFr3hIHFEC+X3eN6KBfmSK/vQUIoK0CCEoxWMZt8jz0tDV5tPR1H4UQtihfiBnPdnZ7W2fUQsEnUiPYOg8AqG3itFJTjOvMwMCyZK10s6TjeIopoWCgE/JriRuDyc/p7qMJcl/7yo32UVLS7Nype4rX2VSQSa0UPlQC+gpmYzTK0wdLD95NH8I1teY7wIEghgyhPKn/vVnc2YX7CnzP72m+R0P6mbZLbA2gPHuYeiqeeRVYv+vmdxT8ex1Fv3WceuD+25N/TMCzQdIGxmwKO/wC4JCJuKHzFzjZx4Flpnh6cKcoBEICy1UbenN9likFgCKmo4ALDbcsXo0qbbC3EaziDp36MTGf1ZmRUgGYHWYabW7rCTNpn3YYJL3IB7J7IOOFnqixqwn1umOGUIOXBm2XJA5LVcsT/6Y2JPZYnswnhAqPrCW5OfpbYJLHyPWADFSsaQd6w25J2H80PhM/Llmd5GABn3F0d1ynzFXZBehKE0VDadNsjQfp0ZlchuXcCZ45uj3vTohskzu9RappW+V9/B8pKdct8HTfUMAe3Y8RkZr2TFFfPR1zM9lzvr5B1mXccHlY1QnNugZxMFDXxKoYAO1HzoKvLz97OJHzRXXWlUyidcUvEcUFTPFZo3Ix0FwIRb0gCa4hoSO12H5CeW7NlqO61MVTUOPUjZh59CXzmVLLIpYOtiFokKxcsL0wjnn34KFIiASjFOhde/2RoO63eP1yeNQRhATOVMVLebht39lKO/CxkE1MPQKedREU85AxYMbd3p7mrzra08PyyW+2rxbkoDRJQEknMEOqsvJo4mdD8r5uunlUkcLu73LrN7BoI9jfCep+Di/iHQri4BD8Z9gcVLHRUtjE0rbYe9fVkTOAR711MnsX1+qjvlXmhmARonYGMcGNAnx4G35l26p2grd6GI+KwaF39SXNBORTxltHs3TDQ0EUwWMvIKOlSEEQ8KyeuNBeT+GaZs0YFmkjo5U+ftvn3GOoGN8x6OlJip1hZquqDsIKGDw7+WcdmuzbkfSNf5+4ZTl+oCtP0qbDcSZYCKgzSeU8fyPHfL7QcaCqzcDyGfA6JcMQ3RI0epGjlkrLcZ/omQIEsdOJ5TmiCHW+PlBxBS1WO7RN33+2pizvDkobeIEgqrmHTmwCvl8Z+j+LUCc8qFdPC4hVRH2ECgZspJ0bUl+GACVb4Yk1OaFVgcljMimLBaotnAGNkjOuurF5TSSqeKKlwofm7GHpobPLFT6Tfg4Nc7dSf4vPmOwEJZG9C9KKNtGifCw6CxHH8BtV52FxzQL5GtnJ8AgDE0N9FTXFY0gaS44AddveLKiuKVO1LqGY32ckn6lUhJOID2SrAGLmk/GYTSsxdg5y4HSf8hOx+EH3hGCHBpuFbD59XpN50F2myq87ljCKNyzPuLNIj1WvG3usixDv+lcOi3PXwNw7MgT8JUvZtQaJ0DUScYkXRPXZShvdO3KeJrcUGBk2O3YfVAWwzeOP+vCPAT+MrsGmjV/HNF2EFSs19vN5SdqnCMiLHgYbxPLGpRriIremUgEUsrgyo9XFG0RQMzE+yQT0toywezVvFFcsWwCOXFOjY5nIXq+0dfm2g+PR5Y9bNsydSnumAn6dVPs/WtDfVZp54hsivTOqgoMxELMddGJL8IMfznAopqjOAgKXehUtyQL4onR97XaVRsn52ALQdfaGozVAmhHDSGw+6HMOQkNPxP7aAJkMdYc6G9YsnYSd6mnio1ItU77Bph0JmDZJhVsJUK+thh2xJBeaGDMikj9/r+pvZPKL3BTxazcxVJCevYisH7wGwoRRM2CtrIAk7QhWEdsi/KedgZ2K3M2lfWbNuEMAbSIuKsXi04pPibKNNVPn3nB/UGBk83rEW/JCKgEJKHQ9zmemeivKSMcz3l0tO6qChFNYBTWVcHbkcKvVUKEzitM2YmQpQuJ9SLjxRUZWwhO/a1PVznapVttP0vVAXwLvDTB3skq8fmsKNTEkdes3tsU0WuE3pfnzOvokSl6gKOXJ2jZZECZYa5e6G5B+bJfAUVtlaJjUsRAh+5NU9+04ZosriBS86IHen9nbgzM+EtpJGgvBs0wr2R+vtRLXFHsv30qrHn5eMSnFFszZIyMAAAiGiqt6LuvZhfrd0QEnnjc44BxVoPSGnl/hyQlY4dRGbPAynZsLAGAE="
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"1262.65\",\"paid_gross\":\"1021.53\",\"underpayment\":\"241.12\",\"lines\":[{\"kind\":\"Ordinary hours Mon-Fri (casual Level 4)\",\"paid_hours\":\"25.00\",\"paid_rate\":\"29.45\",\"paid_amount\":\"736.25\",\"correct_hours\":\"25.00\",\"correct_rate\":\"36.81\",\"correct_amount\":\"920.25\"},{\"kind\":\"Saturday (casual Level 4)\",\"paid_hours\":\"7.75\",\"paid_rate\":\"36.81\",\"paid_amount\":\"285.28\",\"correct_hours\":\"7.75\",\"correct_rate\":\"44.18\",\"correct_amount\":\"342.40\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were underpaid by $241.12 for the week of 14 to 20 December 2026. Your timesheet shows Monday 8:15am-2:45pm (6 hours after the 30-minute break), Tuesday 4:30pm-8:45pm (4.25 hours), Wednesday 10:00am-5:15pm (6.75 hours after the break), Thursday 6:45am-3:15pm (8 hours after the break) and Saturday 10:00am-6:15pm (7.75 hours after the break). That is 25 weekday hours and 7.75 Saturday hours, which matches the hours on your payslip. None of these hours fall between 10pm and 6am, and there were no public holidays. The problem is the pay rates. You are a casual Level 4 employee. Under the award's minimum wages clause (clause 18) and the casual loading in clause 11, a casual Level 4 employee must get at least $36.81 an hour for weekday work. Your payslip paid $29.45, which is the full-time/part-time rate with no 25% casual loading. Under the award's penalty rates clause, Saturday work for a casual Level 4 employee is $44.18 an hour. Your payslip paid $36.81, which is the full-time/part-time Saturday rate. Your minimum pay works out as follows: weekday work is 25 x $36.81 = $920.25, and Saturday work is 7.75 x $44.18 = $342.40. That gives a total of $1,262.65. Your payslip gross was $1,021.53, so you were paid $241.12 less than the award minimum.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "fe00cfb25058428248f492d884740005",
+          "id": "msgbatch_01DKCvvZ5Yk7AyBsVxjPL1en"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHuWHgoMeQHN2pJdxJXz",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a0d0-a8d9-772b-8396-8fd849d98096",
+      "state": "complete",
+      "timestamp": "2026-12-23T02:59:29.244466Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0480776",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 9524,
+          "output_tokens": 1804,
+          "thinking_tokens": 1028
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 119420,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1028,
+        "output_tokens": 1804
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9524,
+    "output_tokens": 1804,
+    "requests": 1
+  },
+  "variant": "B"
+}

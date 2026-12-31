@@ -1,0 +1,69 @@
+{
+  "case_id": "DEV-0151",
+  "document": "payslip",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e78-9023-7587-b56a-c20156272c15",
+      "duration": "PT3.551253S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "{\"employer_code\":{\"status\":\"read\",\"text\":\"ER-08\"},\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0151\"},\"classification\":{\"status\":\"read\",\"text\":\"Part-time Introductory\"},\"period_start\":{\"status\":\"read\",\"text\":\"2026-11-30\"},\"period_end\":{\"status\":\"read\",\"text\":\"2026-12-06\"},\"pay_date\":{\"status\":\"read\",\"text\":\"2026-12-09\"},\"frequency\":{\"status\":\"read\",\"text\":\"Weekly\"},\"lines\":[{\"label\":{\"status\":\"read\",\"text\":\"Ordinary hours\"},\"kind\":\"ordinary\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"9.00\"},\"rate\":{\"status\":\"read\",\"text\":\"$25.74\"},\"amount\":{\"status\":\"read\",\"text\":\"$231.66\"}},{\"label\":{\"status\":\"read\",\"text\":\"Late night addition\"},\"kind\":\"late_night\",\"loading_for\":null,\"quantity\":{\"status\":\"read\",\"text\":\"3\"},\"rate\":{\"status\":\"read\",\"text\":\"$2.95\"},\"amount\":{\"status\":\"read\",\"text\":\"$8.85\"}}],\"gross\":{\"status\":\"read\",\"text\":\"$240.51\"}}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiBA3DUGCwjtNWvu15j42",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T13:23:15.624264Z",
+      "run_id": "01a28e78-9023-7587-b56a-c2008568a292",
+      "state": "complete",
+      "timestamp": "2026-12-19T13:23:17.294914Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.016826",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6473,
+          "output_tokens": 388
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 6473,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 388
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 6473,
+    "output_tokens": 388,
+    "requests": 1
+  }
+}

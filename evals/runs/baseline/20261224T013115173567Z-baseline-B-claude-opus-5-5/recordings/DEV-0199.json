@@ -1,0 +1,165 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3596,
+      "output_tokens": 1911,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5549,
+      "output_tokens": 1456,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0199",
+  "followed_up": true,
+  "latency_s": 37.796,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b5-dbcc-70d7-bde3-62486e432688",
+      "duration": "PT22.304437S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSsg8KEAgkGAI4AUIIdGhpbmtpbmcSDKel27ghdWuBvHuH7xoMSNCPsw8NZ2Wk46G7IjAGHvEjd60kRX6Tfd40uMBsaGyrqlfOorqSrSB4An+5spJ6V8QEpCtyvkXFiyRVyMcqzw6Nv/Xk38EhhrCYqj1u24v45l2MlDGgqLwf6tDGSTwsDD86SyHc31uGnMnlyR2kpkqy6+f5We8VdBMw0vgKjN+CQoV/EZY1+toIM3dVHztSkCrsqB1hkOIagUOYprqG8Qy6QlWYB7CpmNGMIJ6c6tlnzeCjYJVQyfmk8P2pr66XLeO+ZroHsnejewBorfx8nburVrXQaFZRTkGpWD1s0BSNhCUBYbsPKENwiJb4VpwPmW5Jz3S1/zi1ROJVD0SlSP5h1QAerFxsSEpB3qh462jS5zpgGXzZFj9m0Y9YNi8DDzbFllNu8ZykEijuHLMIEiKJFFnM8ypxqMJbi0KJtisA6Hy8O6lvQd8qvPk8DQFvPEr/oXwTO2VqcYE0z4F3C7GGAAmTI/1VxlngdH0hUBh0McPS0WM0sArP+cTRjoqgflmleBP126d8oGdWH0jz3doBD/4l0Y8iJ2SPSF4HITC2ddEzXKH0MLHXcldv8nLMzFMGobFv7b7Go7+PX4G32sPBkuV25f2H5d8KAkZ92x+knwB6tsYSs6+wqt6w5n2+xrzyYK5U341QT+J5EZGE28FQ5kkU23iXclMHrrgbe+PGrf9rRReeL8u2A+QM4/pwyzVs3KQDFPD9CqjenLiakb53RVrecOabJkGrAnQfHI60MEs86Z7s79MA7jvjORcsITqNLInmuWUw8DJRVDCsDC0uptoC9uQdCmQCmlTEe0CeYq778twHfSyVi3tyC92ZrX4ZBPtU3YfDjc6hiNLs5HXaKGn8ULKW5z/lZcQkZL5+IejEZXaON0tx5Pehk8X6JERrEmXRpIBytclsdGZGy7C5EQ+s4f+JPjALqeBnAwSOQrh5s2sTs+YerKTA5X0I3mr8G2R/VQbv2B1e4fCuTq5C+/zK0saOSN/FHfzuUukDzIr56xfEPQEGZC1SHBUvaJhRJxYexiCs92vQ7U2la3IidsiisbkLWcYixj7tggvjYCuPvfeoo5p/2PLYKPZpgrJ59dhxOmqrD3zzWut22kF7RMGMZFbUiuaeX2ArJj9KK09tnxb/OqHO8sBqMRf9OqUYIIBqP7m925qm4sVvgEhFrEt70Uzf8JxxeTZpnDq90v99azmaPDW2OANK3vbooR1c5iLRb50h03lJ19B67DHdfIQVVBqZ1PwYzOKmZ6rpnFs9GhYQGnSLKDETOZ0K/gfCz5e0R4vb2z8bTGfxXQW5b/A8xc9mKM29Z1v7WMZNmyWZ1tDNDWfYHP0gnjUhz+sO9/ZHgZ61u2qW6RgO5jmIEunhtakCHcjn4Fkr4rFI5fwAXGFWoEDoT7Upo46o9smdvXL+mxKTANwrXw5xDCy0JmIenFVGpw0iOAnUirLeDBBD1UZDzQI2ltZ1pJUxLPUkCT6Zc9DuCiTrK5p0QYrvRmRh6nWABrxSqCHVWS78hNmXN0WjrAe6Plk+I9ekrTrUQvY1q5TVjced7uzyuRw79jVUV1wV+X5pt2QpV99Cnsly9jDbsTpPu8r31Tr5iBejE5zsbtvy58HQx7hVRAUKhpbHYRs2nW8rtrnk5k14bJCzCip7wguF8aQ5CKh82e4IqhwtgkEBfGfGx49IkPmeBtDxPjCLtsLelDga+K/lsCTf7p9pIszlJCab75eyDEyeZKfas4Ye3bDdrYZ/0CmtOEEAneRrE0xdWoaAgf2dh5mbfbvEvUWo75J+AXHtiTzneLZRfzy6CDQLKF1uQVjOBjA2fnnM1Pyt8gupEkTOeQJ0AaExzpmrvMi0jjzjmqogmrTAkXjiSKOFIOJ/i4VdJ6kHyuC4Ut4YnR92Utkn3VHKObQ2EVKpvX7uhPb2l6SQa/dgd9fhSU7O2PAyeWm34ZgEHCUYfBMNARUKLd/PRaauyrJVNVhFIExXdcTYy0E+G8Hvf31kbaG2H3iWMdJPykpQ1xGRq6hQm03gzdOLcBhVpXFIczZghRWbs5g0MrBlrQn87QPFJh50dTjiq3HHiqd1EhWU5ltWSBznjKQclmv55wXspjbl4Zjmt6tHVGsqakBuGp/8V/OzJoxbFLCislntE65NvJZyA44teSra0i/E+9cH60nr3c14Tn3QhyRrCts96VDFSDAQ02twXKlxkkGOa7gpD5V9NgrgmJV60YrdOOah8w3EBhkFQRam1mosHFgh7HiNMYgyKxYSGKRgQUEZ5o870av8UXXm4JLcgVUdvd1D0+8DgfDYmfjodhMlSPYZIoDfYbjFRmTrQnlStd84bOX3ZJBlePiw4tlVUhjIc6TqVeqqjM+BTnBvl9gdJcVvIlYO+J4+gkbFRmAlpgoax3vbrwMF0c5fDiDCT2AX/gN1q/Gtt+E6PMaN9JAztgPoIPb6mwB7XdMo/0vA4E4LXRxRPF0GIfp/2IxGEyE95XIg0n0eMeojOIzz/yRMyq7FMubRw01X9HgH9QV40ts7ZErpL36Bt7MViWkdPyWPBAFgJHxtNZu+DOB+dzyiXKhuMueIFC8oBR2SIxgB"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"need_information\",\"paid_gross\":\"1193.52\",\"lines\":[{\"kind\":\"Ordinary casual hours Mon-Fri (Thu 1 Apr 18:00-24:00 less 30 min break; Fri 2 Apr 00:00-01:30; Fri 2 Apr 09:45-18:00 less 30 min break)\",\"paid_hours\":\"14.75\",\"paid_rate\":\"40.16\",\"paid_amount\":\"592.36\",\"correct_hours\":\"14.75\",\"correct_rate\":\"40.16\",\"correct_amount\":\"592.36\"},{\"kind\":\"Saturday casual (Sat 3 Apr 11:30-15:45)\",\"paid_hours\":\"4.25\",\"paid_rate\":\"48.20\",\"paid_amount\":\"204.85\",\"correct_hours\":\"4.25\",\"correct_rate\":\"48.20\",\"correct_amount\":\"204.85\"},{\"kind\":\"Late night addition Mon-Fri 10pm-midnight (Thu 1 Apr 22:00-24:00)\",\"paid_hours\":\"2\",\"paid_rate\":\"2.95\",\"paid_amount\":\"5.90\",\"correct_hours\":\"2\",\"correct_rate\":\"2.95\",\"correct_amount\":\"5.90\"},{\"kind\":\"Early morning addition Mon-Fri midnight-6am (Fri 2 Apr 00:00-01:30, 2 hours or part)\",\"paid_hours\":\"2\",\"paid_rate\":\"4.42\",\"paid_amount\":\"8.84\",\"correct_hours\":\"2\",\"correct_rate\":\"4.42\",\"correct_amount\":\"8.84\"},{\"kind\":\"Public holiday casual (Mon 29 Mar, Easter Monday) - cannot be worked out\",\"paid_hours\":\"4.75\",\"paid_rate\":\"80.33\",\"paid_amount\":\"381.57\",\"correct_hours\":null,\"correct_rate\":\"80.33\",\"correct_amount\":null}],\"missing_information\":[{\"field\":\"Finish (OUT) time for the shift on Monday 29/03/2027\",\"reason\":\"The timesheet shows a start time of 10:45 on Easter Monday but no finish time or break, so the hours worked on the public holiday cannot be calculated. That also stops me checking the casual minimum engagement and whether any of that work fell between 10pm and 6am on a weekday public holiday.\"}],\"explanation\":\"I can't finish this check yet because your timesheet is missing the finish time for your Easter Monday shift (29 March 2027). It only shows that you started at 10:45. Everything else on your payslip matches the minimum for a Level 6 (cook grade 5) casual under the Restaurant Industry Award 2020, using the 1 July 2026 pay guide rates. Your weekday hours come to 14.75 hours at $40.16 = $592.36. That is the casual hourly rate including the 25% casual loading (clause 10.5). The hours are Thursday 6pm to midnight less a 30-minute break, Friday midnight to 1:30am, and Friday 9:45am to 6pm less a 30-minute break. Your Saturday hours are 4.25 hours at $48.20 = $204.85 (clause 29 penalty rates). The late-night addition for Thursday 10pm to midnight is 2 x $2.95 = $5.90. The early-morning addition for Friday midnight to 1:30am is 2 hours or part x $4.42 = $8.84. Both additions are paid per hour or part of an hour (clause 29). Your payslip pays 4.75 hours on Easter Monday at the casual public holiday rate of $80.33 = $381.57, which would fit a 10:45 to 3:30pm shift. Without the finish time on the timesheet, I can't confirm how long you actually worked that day. I also can't confirm that the shift met the 2-hour casual minimum (clause 10.6) or that none of it fell between 10pm and 6am. Please provide the finish time (and any meal break) for 29 March 2027 so the check can be completed.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhaFa2fAjtAXuiPLZKi",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:41:28.654735Z",
+      "run_id": "01a2a5b5-dbcc-70d7-bde3-6247d8af4776",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:41:35.813696Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0745832",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 3596,
+          "output_tokens": 1911,
+          "thinking_tokens": 609
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 113492,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 609,
+        "output_tokens": 1911
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b5-dbcc-70d7-bde3-62486e432688",
+      "duration": "PT15.479789S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSrQoKEAgkGAI4AUIIdGhpbmtpbmcSDAMOAAUfeMXONa5EBxoMiIMCUz3qiy++RGkcIjDebWX6x+wxsQZG5xy5Gz8KZVz1SyHL/1Y0ZWI9so3NNzgM4UiViGdj/5BCxBplMdoqygkq4fLCjgfCdz4ojGSwffRrTsTdA/6QTfz+9CRBFFv1SZtK37lVCMkCpIB15w6Y0TWvbF1Rr3wG9AKApBfVYYiqY2s2mYR4tMGoYIJeuRTXdTevBgVWG3OdVW2paa0MEv7XEKtYleMdOi40xbWvQo29f7eZinD8OyokolAKaxe1o1xmwutv8R93poFAPYrnXkviYcmY4e3PEcjrs7HYxboYG52tVlEupMB9Z/qwvNybZKy2Z5IMsqBOwka7s8HaLJ27Na7gEWsHXX//PY313v1l2jOD0w1KJ09yYnHbW75rHTb6ichEYM3In+RNKv1jUshgbOJb7Jxk6BKmGtiBWIJpVp+ACBvVlYSpbKfW3jh13R8oly45WbTR2mFkPcK3Rt65tUEqTIPLMjdisXsSKGJTxgfn+qWxkt1C//R0+zOGGjK0rkpkcUuZP5F72cF6BWoJmwd0VIi5IRlxcD+Uhh59SF8rbuSwblPRODkNt9i3iM62Cksplc30Ct/i8f92vuUrm5/NpL7O4U4D5c1oDokgkAxuSvXizfrraj17+mTTnt+/6nIkn+X+C0KHOPGsdmvvSA85vkXN6kFKRaqDg2uLI76m9R7Ke+/b8lFTdJGjP1puJwTNonzqLNG+az+2VE8HiKDa4/kYcmliin3r8GZqVtI8xmvr8KMiyA1WeoCou1OcZbTMRf6mXaTfW/yAN6plp3+8sSg2S1XVPbqp7alKhP+rQmx+BXGDIIgRqy5H2uh7Ex3uCIGGQc6jY0Qa98y9VXWBgBzqOx+d/sliBjRaPL0Xtzq7fIapGALFKkk/ctGgRo++dJPrZNx8T2oYUZzPMLGics9btLAbLSAiGm2y7vrLcR27yfdc2xS1eMUyD6iVIxA3zUw01N/QHzoQoxZ805efm+NJgQT0nvjwjf4dTOmwd+5F6SGwTO96FOESLqhxtZ9LzvKDEKDv5FbKKSo2FZPfU1r29cDVOPZgn4kz9mXzUnEBS2qxqAx9hWnkPVluhOYj18GFllI+2Gt18RnZhpxOrRQ2uQiajgeY820Vtl6sxwngFFuoWwtTXBKBHfZL6P3TeAmc3eNtJzNrmJMVUX0u+rVDDieG4GgM0MhpOyWtVS4Z8zOnsVn4z+rLrJCe/BJd/95GD3Fo5O7qnXCJiJh+sqT85KPT6O/dCVAHg6pqofZGp8ZrKfkxOyBnJBf2beeACeVr8lMr7hN2e/jPd8weKLlXZsiKD8UcI0v+iuyatUNVnLXa3z0tv+yq+5bX5sV7X2b38/fdPHhQl3mY19RKA/xQu1DJlsNwVY4l0vhJjPG+xWqUsT8jFfG1e44BRcxlDiGAxESs/c1d2Ogv3jfeG+lYJRbQDfzMBEMB6R8E+32+xdU0PTqh07bQ6liDRBEaPIgkhlpcK+717IQeRI8hiljirR9E/EZYmlZlN2X36X0Mw0c3ikNuN2HKV6PrAjP/nWq8iL8XZQomE4jygJok9xmnesFjPjcZgeNxi7539FP4QlsgHZnevKYfkHgomzTepsFQGHreGRgM01NAap0PYx21PhCtH5ffiYJChqIBZG2ZX/fnI3Wq24lqD/dTncbq13GaS6hFUI6BmebIHq/Vl537DkHIz7abI65EguBOZC8xx3xGGRgB"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"1193.52\",\"paid_gross\":\"1193.52\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Public holiday casual (Mon 29 Mar, Easter Monday, 10:45-15:30)\",\"paid_hours\":\"4.75\",\"paid_rate\":\"80.33\",\"paid_amount\":\"381.57\",\"correct_hours\":\"4.75\",\"correct_rate\":\"80.33\",\"correct_amount\":\"381.57\"},{\"kind\":\"Ordinary casual hours Mon-Fri (Thu 1 Apr 18:00-24:00 less 30 min break; Fri 2 Apr 00:00-01:30; Fri 2 Apr 09:45-18:00 less 30 min break)\",\"paid_hours\":\"14.75\",\"paid_rate\":\"40.16\",\"paid_amount\":\"592.36\",\"correct_hours\":\"14.75\",\"correct_rate\":\"40.16\",\"correct_amount\":\"592.36\"},{\"kind\":\"Saturday casual (Sat 3 Apr 11:30-15:45)\",\"paid_hours\":\"4.25\",\"paid_rate\":\"48.20\",\"paid_amount\":\"204.85\",\"correct_hours\":\"4.25\",\"correct_rate\":\"48.20\",\"correct_amount\":\"204.85\"},{\"kind\":\"Late night addition Mon-Fri 10pm-midnight (Thu 1 Apr 22:00-24:00)\",\"paid_hours\":\"2\",\"paid_rate\":\"2.95\",\"paid_amount\":\"5.90\",\"correct_hours\":\"2\",\"correct_rate\":\"2.95\",\"correct_amount\":\"5.90\"},{\"kind\":\"Early morning addition Mon-Fri midnight-6am (Fri 2 Apr 00:00-01:30, 2 hours or part)\",\"paid_hours\":\"2\",\"paid_rate\":\"4.42\",\"paid_amount\":\"8.84\",\"correct_hours\":\"2\",\"correct_rate\":\"4.42\",\"correct_amount\":\"8.84\"}],\"explanation\":\"Your gross pay of $1,193.52 is exactly the minimum required, so you were paid correctly for this period. You answered '4.75', which is not a clock time. I have read it as 4.75 hours worked with no meal break, so your Easter Monday shift ran from 10:45am to 3:30pm. If that's wrong, please let me know your actual finish time and I'll redo the check. On that basis, here is how the minimum works out under the Restaurant Industry Award 2020, for a Level 6 (cook grade 5) casual using the 1 July 2026 pay guide rates. Easter Monday: 4.75 hours at the casual public holiday rate of $80.33 = $381.57 (clause 29). This is above the 2-hour casual minimum (clause 10.6), and none of it was between 10pm and 6am. Weekday hours: 14.75 hours at $40.16 = $592.36. That is the casual hourly rate including the 25% casual loading (clause 10.5). The hours are Thursday 6pm to midnight less a 30-minute break, Friday midnight to 1:30am, and Friday 9:45am to 6pm less a 30-minute break. Saturday: 4.25 hours at $48.20 = $204.85 (clause 29). Late-night addition for Thursday 10pm to midnight: 2 x $2.95 = $5.90. Early-morning addition for Friday midnight to 1:30am: 2 hours or part x $4.42 = $8.84. Both additions are paid per hour or part of an hour (clause 29). The total minimum is $1,193.52, which matches your payslip to the cent.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhbnLycV7fL6rDBpYhN",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:41:50.965678Z",
+      "run_id": "01a2a5b6-32f2-7599-930d-9cfd1c5cefaa",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:41:56.138461Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0732952",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 5549,
+          "output_tokens": 1456,
+          "thinking_tokens": 274
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 115445,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 274,
+        "output_tokens": 1456
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 219792,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 9145,
+    "output_tokens": 3367,
+    "requests": 2
+  },
+  "variant": "B"
+}

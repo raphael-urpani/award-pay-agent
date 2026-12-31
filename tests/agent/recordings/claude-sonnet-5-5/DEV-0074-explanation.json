@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2563,
+      "output_tokens": 439,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0074",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "b769a9b1f77c",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a095-f96c-741a-b92a-a14e4949333c",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 22 March to 28 March 2027 as a casual Level 6 employee. The expected gross is $756.02 and the paid gross is $756.02, so your pay matches the award minimum.\n\nHere is how it broke down:\n\n- **Ordinary hours:** 4.75 hours on 24 March 2027 at $40.16 an hour, which is $190.76. This is the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3).\n- **Public holiday hours:** 7 hours on 28 March 2027 at $80.33 an hour, which is $562.31. Public holiday work is paid at 250% of the minimum hourly rate (cl. 24.2, Schedule B.1.3).\n- **Late-night addition:** 1 addition of $2.95 for the 24 March 2027 shift. Monday to Friday work between 10 pm and midnight earns an extra amount for each hour or part of an hour (cl. 24.2).\n\nI assumed the following:\n\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You are an adult employee under the Restaurant Industry Award 2020.\n- I did not check rostering rules or overtime.\n\nNothing more is needed for this pay period.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "5e81dd153886e0e0c395123825f06e0c",
+          "id": "msgbatch_016hiS6JGP3iubntcfVsyZFm"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpLBuBNVrCPzHHC9Pus",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a095-f96c-741a-b92a-a14dde9b371e",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:49:51.692659Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.004758",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2563,
+          "output_tokens": 439
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2563,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 439
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2563,
+    "output_tokens": 439,
+    "requests": 1
+  },
+  "user": "main"
+}

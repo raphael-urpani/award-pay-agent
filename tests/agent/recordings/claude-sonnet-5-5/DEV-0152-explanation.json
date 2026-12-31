@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4959,
+      "output_tokens": 629,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0152",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "28247ab0fb4f",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09a-0bdf-7187-8466-ba25f8eeff7d",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 25 January to 7 February 2027 (full-time, Level 4) and found you were underpaid by $300.38. You were due $2890.57 gross but were paid $2590.19.\n\n8 hours worked on the public holiday, 26 January 2027, were paid as ordinary hours at $29.45 an hour instead of $66.26.\n\nHere is how the lines compare:\n- Ordinary hours: you were paid for 45.25 hours at $29.45 ($1332.61), but 37.25 hours were due at $29.45 ($1097.01). The extra 8 hours were the public holiday hours above (cl. 18.1, Schedule B.1.1).\n- Public holiday hours: nothing was paid on this line. 8 hours were due at $66.26 ($530.08), because public holiday work is paid at 225% of the minimum hourly rate (cl. 24.2, Schedule B.1.1).\n- Late-night addition: you were paid for 2 at $2.95 ($5.90), but 4 were due at $2.95 ($11.80). Monday to Friday work between 10 pm and midnight earns an extra amount for each hour or part of an hour (cl. 24.2).\n\nYou were due $530.08 for those hours but were paid $235.60 for them as ordinary hours, and you were also due $5.90 more for late-night addition, so you are $300.38 short ($530.08 \u2212 $235.60 + $5.90 = $300.38).\n\nYour Saturday hours (14.5 hours at $36.81) and Sunday hours (16.25 hours at $44.18) were paid correctly.\n\nI assumed the workplace is in metropolitan Melbourne, only the meal break shown on the roster is unpaid, and you are an adult employee under the Restaurant Industry Award 2020. I did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "74a0e7dc4b31272f1bd9593b2e7e6fc6",
+          "id": "msgbatch_01DWJ5zyDuSxaZVgkFWVkNBS"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpfiyExkzL7igq1vJgx",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a09a-0bdf-7187-8466-ba246f8d9d10",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:55:28.398470Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.008104",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4959,
+          "output_tokens": 629
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4959,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 629
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4959,
+    "output_tokens": 629,
+    "requests": 1
+  },
+  "user": "main"
+}

@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1176,
+      "output_tokens": 342,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0037",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "bc77739801c0",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "16c085fc1945",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a072-e79b-7111-95f5-cfbb9c64d394",
+      "duration": "PT4.076933S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I couldn't finish checking this pay yet. Your pay period runs from 15 March 2027 to 28 March 2027. You're a full-time Level 2 employee, and your payslip shows a paid gross of $2524.50.\n\nThe problem is that your payslip doesn't show the amount on the \"Sunday hours\" line. Without that amount, I can't tell what you were actually paid for those hours, so I can't compare your pay with what was due. I haven't worked out an expected gross or decided whether there's an underpayment.\n\nTo check your pay, I need the dollar amount shown on the \"Sunday hours\" line. If you can find it on your payslip, or in your pay records or payroll system, I can run the check again.\n\nI made a few assumptions in looking at this:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- You're an adult employee under the Restaurant Industry Award 2020.\n- I don't check rostering rules or overtime.\n\nIf any of these are wrong, let me know, because they could change the result.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHmNsshd6HiDdX3kUDWm",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:10:14.685270Z",
+      "run_id": "01a2a072-e79b-7111-95f5-cfba358cdec2",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:10:18.762073Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005772",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1176,
+          "output_tokens": 342
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1176,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 342
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1176,
+    "output_tokens": 342,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

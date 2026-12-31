@@ -1,0 +1,165 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5750,
+      "output_tokens": 1144,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 6933,
+      "output_tokens": 1007,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0097",
+  "followed_up": true,
+  "latency_s": 37.596,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5da-6986-7485-a27a-d5aaebb17369",
+      "duration": "PT18.649664S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSwAgKEAgkGAI4AUIIdGhpbmtpbmcSDCoPn9ZO3P6YUmZHqxoM9rn3J9fXss0ipLijIjAh1JQal5qJDPKpm5zNwO1HUXydPBAFmuHngjWZ+zS3bYEv3aqsXXsfIJj8CP7SA6gq3Qc1FfBN+m7DYpyTgLbngGvQn90pkZlt+im/IISULDanX2SSw+ZjB51NCa++zzHhY5KhhRxffrX914jYvzqofL/1RB6Cc6G6QI/zd+Fy+o8HW/cQAvtI4R06k8cNLtVyUMYZSCtUXouWufftM+oJOYkHlR6yG0N+sin5+eReKaCKmZxxWQO/7SfVO1U/KgB1sBnW/tvug0DYG0YkUod3IdE6EUG7Syiww8Wb6E0epL22inpUKAXttAKchybLt9IUyK4Kw5Sz85ZPZe0dPHUt2CjZpvFxZfm3PbzMZ7R88Gjr09/OFNFrtD3GILDcXACnnwaz3A3/GrQlaXhidrIS5zQBnt+QK2LneTZgdu0IgsHASST41pdQb1Crlr2nrpUVIh01tIB1y5I7R44FCP0T63Cu0w/BVTQHJBVEt2di3IimDCR+Os1HwfVtP5OGdD5fmTI3cDQAbfIBvw++F5jGLy+RYdC4v5u3pzvstDvIq55bwYQfmB/qbA2FZdxzXDtTz8KaVFRwOgkjPpJdwvvxnO4flTwHu9Q2hqKanI2ut9MVRicM56RpYmSfRfRv6utPe3+MG8aP4ekmz5nJARJCGncfiFZp0QVzuv2OhrudkC2a1mKEpwp7RKFuymp+9G5flFHpF5VwpSesp1goL0LfZ6JWL25LN0I0x0co5QBJ7lKFWWabt6b3l+DWIaHqnTQ/z3tsjZzpXBpdmavlV8/SR/S+Sw0pTqpLAvO2hT2Wm6t2wX7FcQrVn9dbB/WEssl91f2naG7jYOhx1pbAOznZICBYtA2RpLU7gJf7mR60alVwGIIyWS7k/0yiiy8Pkpo/CjB7Il1rDJfsJqeBgQD8LyRpv6AmYlcULflyU8jfUUD+Ptp64ps75lcMnr6c+32hW0LO/vSCNC/XndE0hxkw+48bchQHsdYp2VkFaUamh4vJU1NfXjCeHcJXAlwTQFBaAfS6Z34xL9kT4EN1zmWHx1RV4zz/QKZGzVyKlQ6To8+/E2gZBuv72ujCcOvL/UsEJoHVJaI+TYTNMHpFYGjl9hyuwdoTLs1HKuD0VVFPoYUyfGqB0rbALlB7fJiu/9JUkmEJ4yZyyvP6tIyqRqvNUMcIvTSJOKHM7V+zB/+sEt3fAF2nocY+quIHwU8aBx8NYLoWznLW3MnYdZWJ5/JCIF6Cgv2fmY8prPFl9Vf536+81JoyFRTpx4xlM+RnbbiFNybeuscZiZ2a+dwhqY44lS2+uaByoGKuwhSgyyVmqzM6vOTvyvF9+kgDxc+BMfmBgHB06NGY7oqrNTdP/R94uoTUky4+L02+Zt9zSw/VCBgB"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"need_information\",\"expected_gross\":null,\"paid_gross\":\"602.43\",\"underpayment\":null,\"lines\":[{\"kind\":\"Ordinary hours - Wed 30 Dec 2026 (9:30 am-5:30 pm, less 30 min unpaid break)\",\"paid_hours\":\"7.50\",\"paid_rate\":\"32.13\",\"paid_amount\":\"240.98\",\"correct_hours\":\"7.50\",\"correct_rate\":\"32.13\",\"correct_amount\":\"240.98\"},{\"kind\":\"Public holiday - Fri 1 Jan 2027 (New Year's Day), 4:15 pm to unknown finish, less 30 min unpaid break\",\"paid_hours\":\"5.00\",\"paid_rate\":\"72.29\",\"paid_amount\":\"361.45\",\"correct_hours\":null,\"correct_rate\":\"72.29\",\"correct_amount\":null}],\"cant_check_reasons\":[],\"missing_information\":[{\"field\":\"Finish time of the Friday 1 January 2027 shift\",\"reason\":\"The roster shows the shift starting at 4:15 pm with a 7:45-8:15 pm unpaid break, but no finish time is written after 'to'. Without it we can't work out how many public holiday hours you worked. We also can't tell whether any of the shift ran past 10 pm. Under the checking rules, work between 10 pm and 6 am on a weekday public holiday means the pay can't be checked.\"}],\"explanation\":\"You are a part-time Level 6 cook grade 5 (tradesperson) under the Restaurant Industry Award 2020. This pay period (28 Dec 2026 to 3 Jan 2027) is after 1 July 2026, so the 2026 pay guide rates apply.\\n\\nYour Wednesday 30 December shift checks out. It ran 9:30 am to 5:30 pm with a 30-minute unpaid meal break, which is 7.5 hours. The ordinary rate for Level 6 is $32.13 an hour (clauses 18 and 20). That comes to $240.98, which matches your payslip.\\n\\nYour Friday 1 January shift was on New Year's Day, a public holiday. Part-time employees get the public holiday rate of $72.29 an hour for Level 6 (225% of the ordinary rate, clause 29 and the penalty rate table). Your payslip pays 5.00 hours at that rate, which is $361.45. However, the roster shows only a start time of 4:15 pm and a meal break from 7:45 to 8:15 pm. The finish time is missing.\\n\\nWithout the finish time we can't work out:\\n- how many hours you should have been paid for that day;\\n- whether any of the shift ran past 10 pm. Late-night work on a weekday public holiday is something this check can't assess.\\n\\nTo finish the check, please provide the time your 1 January shift ended. A timesheet or a corrected roster would do. Your payslip gross pay was $602.43.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKkcwxYp4o2rZdT2X8C4",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T02:21:24.241444Z",
+      "run_id": "01a2a5da-6986-7485-a27a-d5a9b5bc12dc",
+      "state": "complete",
+      "timestamp": "2026-12-24T02:21:33.475091Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0678592",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 5750,
+          "output_tokens": 1144,
+          "thinking_tokens": 177
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 115646,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 177,
+        "output_tokens": 1144
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5da-6986-7485-a27a-d5aaebb17369",
+      "duration": "PT18.888536S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQS9AoKEAgkGAI4AUIIdGhpbmtpbmcSDMFBVbnLsMuruXFHqhoMnnSvNrCASBVkjmCjIjA86g7wHwc77/8+kLhnZQ6F+QIXGXFJK6K11ywp6xCO3fQ3gCEXNEcllSbaU8BP64gqkQrqi2uemxCADnh5K1zQ2/8aDe5X2kgVLCcuFtOtNS0hWw3c6uKcgPph1ioIAMooyXCPVjB6uUWIGHtbnyQevqg0lleqOCKesrOxWzjs66RmbkM0g+7LxkNOnoBT3ekfmMGv1qa2Em5v06Vw093JJPwLvxPAiEO/LkPHxBM2Cy5mi8I1QjYEE3YLn8NzrBKy/qmd4Vr03y5ZGDLFBvtc+CngZ0YKgcrRpdGPwknLZHNIGXGZcExwVuKSUbnJP9FNZLuHX7HNCFjb3gySg96G82vIrLToAGGI1bP5yq4inZDdKhX/tKsUpL+0hn70DsfqTD/UAWW7wmBoBFYsHRWppl1PfKbPZGX7WLhpgiLftakJ3sWBmqZiwZbldD6ZNuO1WopUn1qlbs4VelSEE4snRNNJBdVIYK/PbdR1OdyjbmFmpwpaGfL55KLZKR2Ep/uR2U9oa0pXcQ/7EVKEPWwohv8SY6OGhDpMVvRc2ySmJ+Q1ralnGZVbF4tL0dQ15JlZ0sEY9X8iuip4inRGDJ8Q8GPws3DClM7CyWnjA2XQgntIJ6LYlT0d7osI5M5N2dmOYL2R0oANzkOIvhnWNG6NieH6fV40kYHQTRzbciY4UKQDiUwArjQfJTrQfErT4qVECPEb310q6oMxHgjwxofnCMhjX6dqG19p2YyrcDNc88AdEwghLujKAJd1BwNNr6N6B9j7o09EXG0S6brqIGNQ7mQfim+CQTZCHZdhJmnXbNT6TwR5TpmneBpq88733s9NqB6U/2r/bcbbx9JZc+81kuhgecRmofW77HfkglGUqwHQZpxy32rUjePW6FHDhta3ztWDH4o0ycJFTeWq5fZbbr+n3JKiGfK/EdWQa+YVIkY2n2Z2lvdHnrs0uel1AwzImfQuhxfovpv1d0X6WpDUzalWnSbUNKQwabiaFoERpWUlbTUNSe7j35i0Sm14Fle8a7Z5jAttM9UEMJf4pSdRe529cWoJjV/3ApPWuRIX+xPZ+ax52jfFzySxJu+ELNMUSa7p+i2ayQ7nutzz5EK9ca482D0yilXz46/gJBbyHgkotJrPL/Y7uDIvL1a5Xn5YJ6RZkpQ9RfAmPwDDybpI94N8xMN78eAsDqPGm8DJwqlmZAFFNdrKqzjhBoLA2zTFXTVeqenbQMfA7GdxobBZY4QxTqEMetSqDgTjtVzEcctaBd88ejsW+YsfCesMe09LH2ocBg3GpWDHm0wn3Wg/djYCXdI+ky4UCGUeM/P7jrP8taEDUYxfmNbILXkLSOjwzhaZpydibMjsPwPA0entpKUBJiIfQM3jGWQj8dD4QsjChiELq6vmhdXT5Ej5UBRDco2xibQAyHnKvB2nX83/C/dQF5ENUZH8lmvwbLmqDcNoBrtAUArmW4iIr+NzQzFWylZ5EpXXyWkAPhgS63SMCKJf+w284oClkAyZJbxn1lPWoF3yF++dEYsyHpcyKnmyJh+i0UdBJBziy8g8MmlRY5ZkoeYZkUclVFO4EwDow78APMeNalwXM4RfY74h2Uaf6hIMiy5UQLbqlbZNWyuS77erhVNp7TINyh3mINkdGQnhCITbFxpYjKDT1uYYmo6BcZNlImPn2ddmdeuUYpaZibubAfof8wMHP6HULfRsFjBUYOa/IOLguTH2XS2ZTH8QIihUtdZgjFFMuj234Yu2gHK4u4eES04aumKEIaZxGw32nelBwCNsXzESOn7nnnrTbW+nGAE="
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"correct\",\"expected_gross\":\"602.43\",\"paid_gross\":\"602.43\",\"underpayment\":\"0.00\",\"lines\":[{\"kind\":\"Ordinary hours - Wed 30 Dec 2026 (9:30 am-5:30 pm, less 30 min unpaid break)\",\"paid_hours\":\"7.50\",\"paid_rate\":\"32.13\",\"paid_amount\":\"240.98\",\"correct_hours\":\"7.50\",\"correct_rate\":\"32.13\",\"correct_amount\":\"240.98\"},{\"kind\":\"Public holiday - Fri 1 Jan 2027 (New Year's Day), 4:15 pm-9:45 pm, less 30 min unpaid break\",\"paid_hours\":\"5.00\",\"paid_rate\":\"72.29\",\"paid_amount\":\"361.45\",\"correct_hours\":\"5.00\",\"correct_rate\":\"72.29\",\"correct_amount\":\"361.45\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"You were paid correctly for this pay period. Your payslip gross of $602.43 matches the minimum due under the Restaurant Industry Award 2020 for a part-time Level 6 cook grade 5 (tradesperson), using the rates that apply from 1 July 2026.\\n\\nHow we worked it out:\\n- Wednesday 30 December: you worked 9:30 am to 5:30 pm with a 30-minute unpaid meal break, which is 7.5 hours. At the Level 6 ordinary rate of $32.13 an hour (clauses 18 and 20), that is $240.98.\\n- Friday 1 January (New Year's Day, a public holiday): you worked 4:15 pm to 9:45 pm with a 30-minute unpaid break (7:45 to 8:15 pm), which is 5 hours. Public holiday work is paid at 225% of the ordinary rate (clause 29 and the penalty rate table). For Level 6 that is $72.29 an hour, so $361.45. You finished before 10 pm, so the late-night addition doesn't apply.\\n\\nThe total minimum due is $602.43, the same as what you were paid. Monday 28 December (Boxing Day) was also a public holiday, but you weren't rostered to work that day.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKkeY8tXDC2PBMSsMefS",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T02:21:42.898130Z",
+      "run_id": "01a2a5da-b26f-763c-8196-84b85562239f",
+      "state": "complete",
+      "timestamp": "2026-12-24T02:21:53.954740Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0698512",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 6933,
+          "output_tokens": 1007,
+          "thinking_tokens": 268
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 116829,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 268,
+        "output_tokens": 1007
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 219792,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 12683,
+    "output_tokens": 2151,
+    "requests": 2
+  },
+  "variant": "B"
+}

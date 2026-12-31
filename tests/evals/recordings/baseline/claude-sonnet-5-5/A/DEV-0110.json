@@ -1,0 +1,175 @@
+{
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5597,
+      "output_tokens": 2385,
+      "requests": 1
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 8044,
+      "output_tokens": 874,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0110",
+  "followed_up": true,
+  "latency_s": 264.42,
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "8626b3433112",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a60e-737c-7493-ae8f-69455e2b86cd",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"need_information\",\"expected_gross\":null,\"paid_gross\":\"1776.35\",\"underpayment\":null,\"lines\":[{\"kind\":\"ordinary hours (Mon 22, Tue 23, Wed 24 Mar)\",\"paid_hours\":\"23.00\",\"paid_rate\":\"31.30\",\"paid_amount\":\"719.90\",\"correct_hours\":\"23.00\",\"correct_rate\":null,\"correct_amount\":null},{\"kind\":\"public holiday hours (Fri 26 Mar Good Friday, Sun 28 Mar Easter Sunday)\",\"paid_hours\":\"15.00\",\"paid_rate\":\"70.43\",\"paid_amount\":\"1056.45\",\"correct_hours\":\"15.00\",\"correct_rate\":null,\"correct_amount\":null}],\"cant_check_reasons\":[],\"missing_information\":[{\"field\":\"Level 5 full-time minimum hourly rate in force from 1 July 2026 (applies to 22-28 March 2027)\",\"reason\":\"This pay period falls after the 2026 annual wage review increase, and the new Level 5 base rate is not on the payslip or roster. I can't confirm from the documents that $31.30 is at or above the award minimum, so I can't set the minimum gross pay.\"}],\"explanation\":\"I could check your hours, but I can't give a final answer without the current Level 5 award rate. The hours on your payslip match the roster after unpaid meal breaks (clause 17 requires only time worked to be paid). Mon 22 Mar is 8h15, Tue 23 Mar is 7h00 and Wed 24 Mar is 7h45, which is 23h00 at the ordinary rate. Good Friday 26 Mar is 7h45 and Easter Sunday 28 Mar is 7h15, which is 15h00 on public holidays. Nothing was worked after 7:30 pm on a weekday, so no night-work additions apply (clause 24 and Schedule B). Under clause 29 and the penalty rates clause, a full-time employee working on a public holiday is paid 225% of the ordinary hourly rate. This replaces the weekend penalty, so Sunday is not paid on top of the holiday rate. Your payslip rate of $70.43 is 225% of $31.30 (70.425 rounded to the cent). Each line is also calculated correctly: 23 x 31.30 = 719.90 and 15 x 70.43 = 1056.45, which gives total gross of $1776.35. The one thing I can't confirm is whether the $31.30 base rate meets the Level 5 minimum that applies from 1 July 2026 (the rates in Schedule B). If it does, you were paid correctly. If the award minimum is higher than $31.30, you were underpaid at both the ordinary and the 225% holiday rate. Please provide the current Level 5 full-time hourly rate, or check it on the Fair Work Pay Guide, and I can finish the check.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "58af7d0d97b76763b0ea0526dc0871ad",
+          "id": "msgbatch_01BRE6g7VweGKYbyS1es6AFR"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKpznny5LxRLfsJ8ZtaT",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a60e-737c-7493-ae8f-694423879256",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:20:48.296865Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.017522",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5597,
+          "output_tokens": 2385,
+          "thinking_tokens": 1426
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 5597,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 1426,
+        "output_tokens": 2385
+      },
+      "workspace_ref": null
+    },
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a60e-737c-7493-ae8f-69455e2b86cd",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSmgcKEAgkGAI4AUIIdGhpbmtpbmcSDD2VP9d0gsF5pIIwpxoM1j1yQHi9z72GxO5DIjBAKo0Z/dRPro/9bdsOCWhkBGlmM1mWjJ+I9YrVqvOfBwIw6M1YA4WEHlnYs/f7u6wqtwZw60s9SaIN08lhk0laf4/DzBnZYEcrR67ms1T+gMUgcgW/t06PxGC2rSaSvM/v0YjS6/t+tnWvkSljxZmXJd2tPl1Z41KYtKz0dC6GbSP1ZvwHR94tsX10Un2+YNCEo42X/lHcE5vzlexAleoHw4ZpUXCep+zwCQxCSqndZVwsl0U7BZnjSdN0nNrHO1F3OYhpv0H5qb8AKmmtHoz11xafl3j8Szm6O6MWlm+d+3A8i/1fbhpObNVLHEvdeXiyRhn7huam3fsVXEMLMjgAVH52AFJJZYpb1EQ4U7yLzUcblQ9wuLKDn9IXFnygkGLNmXyDKwS1Qp+80IFZayRP/h59HcO0Pe8wpWXYKYhD/f6sqad3JxhObKY2kfaoF9v3q+wl3hJBBXPWVIa9Fp1hTvkhfao9XYNtv6/V+Z+gjtdu+sau8OPggb4tBAJjssWn/gW7RZdWOAcwBMwldWOZfKL2hrlIBksSCVYeGFqMC3HCmo1VhO3uM81hhQNRE73XXtHnLOTlG7GZdgL1VqVa3ymRn+FBZ3ljHJ8uZ680vv2MYbqJLIXN/zjDKR1/ChkzsyzKYSVT+CcSVEy14az5XxABY2ggEhr0MM8blsz+FkTnx/bmbpeZNgEuazwNWba6leNWZkQGtf0Sxw15olsdsld3HDor3uEN9Z2yvut3w3J+DGjX1oYPj77TUsJ7DLW1O9jf2+erpyVX7VXeQ3arUzOHzHikbJwwMizHu9oo/592BZunpd5zgw2CEhcGF/nWNt/QCRa5rQeq8K3SOQm+yKTvT5J52BsCnmBuowfkDIt/7bjlI1zyA3OXaFzjHvU9+6aAIXcRLDf5xMz2792yRlC4ZVLgLeRcqzpd8P3vzeuTOSYDFWV3xpOtBfXeypy9W5AJrB43EHqMSyXUoRDjw/SVPsdbd+Um0cwBw/VwkpRNu6OHtZQLFxIs5OH7rHty4oAYJAIVeNqHjBGAwIxAldelaNLxzTJ5aQ4+z/o2Lzzt3htPKu7GX/F7VRC8pCeYnrVW6WtPKZh89JwuEvzhVz5vDOwqCvemWsUMcP+1U2D8y+nPaWWaJfvCN87DTpdrEwGV7MJABsH4GAE="
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"need_information\",\"expected_gross\":null,\"paid_gross\":\"1776.35\",\"underpayment\":null,\"lines\":[{\"kind\":\"ordinary hours (Mon 22, Tue 23, Wed 24 Mar)\",\"paid_hours\":\"23.00\",\"paid_rate\":\"31.30\",\"paid_amount\":\"719.90\",\"correct_hours\":\"23.00\",\"correct_rate\":null,\"correct_amount\":null},{\"kind\":\"public holiday hours (Fri 26 Mar Good Friday, Sun 28 Mar Easter Sunday)\",\"paid_hours\":\"15.00\",\"paid_rate\":\"70.43\",\"paid_amount\":\"1056.45\",\"correct_hours\":\"15.00\",\"correct_rate\":null,\"correct_amount\":null}],\"cant_check_reasons\":[],\"missing_information\":[{\"field\":\"Level 5 full-time minimum hourly rate in force from 1 July 2026 (applies to 22-28 March 2027), in dollars per hour\",\"reason\":\"The reply only repeats the classification (Full-time Level 5), which is already on the payslip and roster. It does not give the dollar rate. Without that figure I can't work out the minimum gross pay or compare it with the $1776.35 on the payslip.\"}],\"explanation\":\"Thanks, but your answer repeats your classification (Level 5, full-time) and doesn't give the hourly rate I need. Your classification was already on the payslip. What I need is the dollar amount per hour that the Restaurant Industry Award 2020 sets for Level 5 full-time employees from 1 July 2026 (Schedule B, minimum rates). It is published on the Fair Work Ombudsman Pay Guide. Your hours are not in question. After the unpaid meal breaks (clause 17), the roster shows 23h00 on Mon 22, Tue 23 and Wed 24 Mar, and 15h00 on the Good Friday and Easter Sunday public holidays. These match the payslip. Public holiday work for a full-time employee is paid at 225% of the ordinary rate. Your payslip uses $70.43, which is 225% of its $31.30 base rate. The arithmetic on both payslip lines is correct. The only open question is whether $31.30 is at least the award's current Level 5 rate. If it is, your pay is correct. If the award rate is higher, you have been underpaid on all 38 hours. Please send the dollar hourly rate and I'll complete the check.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "fe0ab72fa3ac32fa301c9cef3a93863b",
+          "id": "msgbatch_01LRSYrw4ts5wYd9L3v51Lca"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKqD9QYKX7cutRdK7qte",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a610-cbb0-7489-81a9-3e0514ba685b",
+      "state": "complete",
+      "timestamp": "2026-12-24T03:22:39.056169Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.012414",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 8044,
+          "output_tokens": 874,
+          "thinking_tokens": 68
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 8044,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 68,
+        "output_tokens": 874
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 13641,
+    "output_tokens": 3259,
+    "requests": 2
+  },
+  "variant": "A"
+}

@@ -1,0 +1,316 @@
+{
+  "classification": {
+    "reason": null,
+    "status": "printed",
+    "text": "Full-time – L6"
+  },
+  "document": "roster",
+  "employee_code": {
+    "reason": null,
+    "status": "printed",
+    "text": "EMP-0020"
+  },
+  "format": "scan",
+  "gaps": [],
+  "layout": "C",
+  "period_end": {
+    "reason": null,
+    "status": "printed",
+    "text": "06/06/2027"
+  },
+  "period_start": {
+    "reason": null,
+    "status": "printed",
+    "text": "24/05/2027"
+  },
+  "shifts": [
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "25/05/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "1700"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1445"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1415"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1015"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "26/05/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "1745"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1400"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1330"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "0930"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "27/05/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "2130"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1700"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1630"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1300"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "28/05/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "2115"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1615"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1545"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1145"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "30/05/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "1400"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1130"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1100"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "0630"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "01/06/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "2245"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1745"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1715"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1245"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "02/06/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "2245"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1745"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1715"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1245"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "05/06/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "2045"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1545"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1515"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1045"
+      }
+    },
+    {
+      "date": {
+        "reason": null,
+        "status": "printed",
+        "text": "06/06/2027"
+      },
+      "finish": {
+        "reason": null,
+        "status": "printed",
+        "text": "1715"
+      },
+      "hours_shown": {
+        "reason": "layout",
+        "status": "missing",
+        "text": null
+      },
+      "meal_break_end": {
+        "reason": null,
+        "status": "printed",
+        "text": "1215"
+      },
+      "meal_break_start": {
+        "reason": null,
+        "status": "printed",
+        "text": "1145"
+      },
+      "start": {
+        "reason": null,
+        "status": "printed",
+        "text": "0715"
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4374,
+      "output_tokens": 498,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0050",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "6ad6173b9155",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "c9179a6b00cf",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a049-f242-70dd-80cc-1be9bcfafb71",
+      "duration": "PT4.244184S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 18 to 31 January 2027 against the Restaurant Industry Award 2020 (Level 2, full-time). You were underpaid by $321.58. I worked out $2575.56 was due, and your paid gross was $2253.98.\n\nThe shortfall is on the public holiday. 9.5 hours worked on 26 January 2027 were paid as ordinary hours at $27.08 an hour instead of $60.93. Public holiday work is paid at 225% of the minimum hourly rate (cl. 24.2, Schedule B.1.1). You were due $578.84 for those hours but were paid $257.26 for them as ordinary hours, so you are $321.58 short ($578.84 \u2212 $257.26 = $321.58).\n\nOn the ordinary hours line, you were paid for 57 hours at $27.08 ($1543.56), but only 47.5 hours were due on that line ($1286.30), under cl. 18.1 and Schedule B.1.1. The difference is those public holiday hours, which belong on the public holiday line. The public holiday line itself shows nothing paid.\n\nYour Saturday hours (9.5 hours at $33.85, $321.58), Sunday hours (9.5 hours at $40.62, $385.89) and late-night addition ($2.95) all matched what was due.\n\nI assumed:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break on the roster is unpaid.\n- You are an adult employee.\n- I didn't check rostering rules or overtime.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHhxyZzQz3fLed1dBt2m",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T00:25:30.435450Z",
+      "run_id": "01a2a049-f242-70dd-80cc-1be8a36fa5d4",
+      "state": "complete",
+      "timestamp": "2026-12-23T00:25:34.679560Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.013728",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4374,
+          "output_tokens": 498
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4374,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 498
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4374,
+    "output_tokens": 498,
+    "requests": 1
+  },
+  "user": "main"
+}

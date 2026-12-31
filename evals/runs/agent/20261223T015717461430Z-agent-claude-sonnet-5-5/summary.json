@@ -1,0 +1,96 @@
+{
+  "run_id": "20261223T015717461430Z-agent-claude-sonnet-5-5",
+  "model": "claude-sonnet-5-5",
+  "user": "scripted",
+  "batch": false,
+  "cases": [
+    {
+      "case_id": "DEV-0005",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 4.242,
+      "cost_usd": "0.010354"
+    },
+    {
+      "case_id": "DEV-0028",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 4.075,
+      "cost_usd": "0.010192"
+    },
+    {
+      "case_id": "DEV-0049",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 4.277,
+      "cost_usd": "0.007408"
+    },
+    {
+      "case_id": "DEV-0137",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 3.87,
+      "cost_usd": "0.012452"
+    },
+    {
+      "case_id": "DEV-0148",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 3.876,
+      "cost_usd": "0.012052"
+    },
+    {
+      "case_id": "DEV-0173",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 3.368,
+      "cost_usd": "0.010206"
+    },
+    {
+      "case_id": "DEV-0200",
+      "outcome": "correct",
+      "underpayment": "0.00",
+      "expected": "correct",
+      "match": true,
+      "explanation_source": "llm",
+      "first_attempt_passed": true,
+      "fallback_used": false,
+      "latency_s": 6.293,
+      "cost_usd": "0.009944"
+    }
+  ],
+  "stopped": null,
+  "spent_usd": "0.072608",
+  "prompt_version": "095ec2129a8c",
+  "schema_version": "3ae03e183fbf"
+}

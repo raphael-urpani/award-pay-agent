@@ -1,0 +1,78 @@
+{
+  "case_id": "DEV-0117",
+  "document": "payslip",
+  "model": "claude-opus-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e51-92ef-7746-a693-7c06fc384d2d",
+      "duration": "PT5.208614S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQShQYKEAgkGAI4AUIIdGhpbmtpbmcSDCw/8I/LLxG/KMkwUhoMW2YZcHnrEQo5/LzQIjAt3d3TG58vAXOpGx4j+Tn9ZdU76iQtcsfy3NkJnWEk7Fcd6yWAbJOSuOLdsMTnz70qogUMjDskNsWBO1r5L1Sc8tFnGeYlfkK3RNWJ2OUgsmoh6+65dKgBvWs9/MGbihPQL8OfHncfPs04bhhnEJIrXMo2jH2I82PZxTkryghZ0wVc8e3Tg1IfvDiq3D5SfRQ/gGAu4FCoNgSudEt1/Kbehmk+XwrG108RKxvM+ee1uyvITBamvxrKyuWrZ9FPiYSDJeidxOyZj6UBNoj74MPWFYHFuW0mFZ9CJWW2OeXFiWaZaYSzu3l7nYtfgMD28J/cm8iXHc2gKsN38MnV4lmbQGCpcEXSXs18N9BQFw2Elf5IsjSwXV/Astd2Vy3fTOBMlsgA8FIvQFK71tDgAuyDA+lv1BeJvEbgVs6PYyDmy4rMZSh1FMVfAjkLFPuEzFDg9tQrBDCvstDO3RRtEpVhM7fkPv2ydB6Qpq664J03lXX2sYuFvUljHMMBWhTkBLVygow47OI5B/KUkIfAurfzo8VbAY4dNigu0LwuGhmLtvEwXCy+5ZTHcfUM97I4xZkK4biW7IVYtFFgCirNWPEoobmEtFNGB9Gi0Yif18Bol98ySVGAlxQ1LjTjSE4HxXy3AbyXObanUn4xYqYGNWan7HG+7nEQdCvPaJigfrY05LFUL57DZrspiTFC51CYdC+BUL5B6VfHUP/tjYRl+tfMelZRYUVIP/DMCKX29LaepNOk2+6um0AtFQCs9vGuHh82AjCGM9v08Z41+SzqGjBB06CtRhPBNc/rlDiT8GW0BVniVt6kFFKXZN6LgALXZcoXFoTBX4HBZL91TfOahZ8J774TUnoAK17oqg4XSMDgZgmLtHIwE8SfPqxdPyVS20oJl4Z0LtyvNvfwTb+Ds0eg7wLxSc/rQJI+Gr/tPFUuEMYsl0VSDOUpqEpnrZJSxR+SL4q9UhgB"
+        },
+        {
+          "citations": null,
+          "content": "{\"employer_code\":{\"status\":\"read\",\"text\":\"ER-07\"},\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0117\"},\"classification\":{\"status\":\"read\",\"text\":\"Introductory (Part-time)\"},\"period_start\":{\"status\":\"read\",\"text\":\"12/07/2027\"},\"period_end\":{\"status\":\"read\",\"text\":\"18/07/2027\"},\"pay_date\":{\"status\":\"read\",\"text\":\"21/07/2027\"},\"frequency\":{\"status\":\"not_shown\"},\"lines\":[{\"label\":{\"status\":\"read\",\"text\":\"Base rate\"},\"kind\":\"ordinary\",\"quantity\":{\"status\":\"read\",\"text\":\"9:15\"},\"rate\":{\"status\":\"read\",\"text\":\"25.7400\"},\"amount\":{\"status\":\"read\",\"text\":\"238.10\"}},{\"label\":{\"status\":\"read\",\"text\":\"Weekend penalty \u2013 Sat\"},\"kind\":\"saturday\",\"quantity\":{\"status\":\"read\",\"text\":\"4:30\"},\"rate\":{\"status\":\"read\",\"text\":\"32.1800\"},\"amount\":{\"status\":\"read\",\"text\":\"144.81\"}},{\"label\":{\"status\":\"read\",\"text\":\"Weekend penalty \u2013 Sun\"},\"kind\":\"sunday\",\"quantity\":{\"status\":\"read\",\"text\":\"5:00\"},\"rate\":{\"status\":\"unreadable\"},\"amount\":{\"status\":\"read\",\"text\":\"193.05\"}}],\"gross\":{\"status\":\"read\",\"text\":\"575.96\"}}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB6nrqJMFygg7GBy2jZK",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T12:40:40.436766Z",
+      "run_id": "01a28e51-92ef-7746-a693-7c0571db3ebd",
+      "state": "complete",
+      "timestamp": "2026-12-19T12:40:41.957237Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.035992",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6473,
+          "output_tokens": 505,
+          "thinking_tokens": 44
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 6473,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 44,
+        "output_tokens": 505
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 6473,
+    "output_tokens": 505,
+    "requests": 1
+  }
+}

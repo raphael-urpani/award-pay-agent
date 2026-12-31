@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1166,
+      "output_tokens": 290,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0097",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "a3f5c1fd23d7",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "16c085fc1945",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a073-1c4e-76a6-a334-1614da95075e",
+      "duration": "PT3.4026S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't finish checking this pay yet. Your roster doesn't show the finish time of your shift on Friday 1 January 2027, and I need it to work out what was due for that day.\n\nOnce I have that finish time, I can compare what you should have received with the $602.43 gross you were paid for 28 December 2026 to 3 January 2027. Friday 1 January 2027 is a public holiday, so the exact hours worked that day matter. You can get the finish time from your employer or from your own records of the shift.\n\nSo far I've assumed that:\n- your workplace is in metropolitan Melbourne;\n- only the meal break shown on the roster is unpaid;\n- you are an adult part-time employee at Level 6 under the Restaurant Industry Award 2020.\n\nI haven't checked rostering rules or overtime. You didn't give me any other details to use.\n\nSend me the missing finish time and I'll run the check again.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHmPqQecGMV971LdbK8s",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:10:28.175570Z",
+      "run_id": "01a2a073-1c4e-76a6-a334-1613cbf7505c",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:10:31.578033Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005232",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1166,
+          "output_tokens": 290
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1166,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 290
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1166,
+    "output_tokens": 290,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

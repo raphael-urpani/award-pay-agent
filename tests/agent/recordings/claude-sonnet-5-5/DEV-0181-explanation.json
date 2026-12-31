@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4336,
+      "output_tokens": 519,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0181",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "012b40d300b4",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09a-0bfd-7487-ad64-97a2c95af223",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 15 to 28 February 2027 as a Level 2 casual. You were underpaid $301.27. I worked out $2087.68 was due, and $1786.41 was paid.\n\n**Ordinary hours:** You were paid for 28.5 hours at $27.08, which is $771.78. I worked out 28.5 hours at $33.85 was due, which is $964.73. Casual ordinary hours are paid at the minimum hourly rate plus the 25% casual loading (cl. 18.1, cl. 11.1, Schedule B.1.3). This covers your shifts on 15, 17, 19, 22 and 26 February 2027.\n\n**Saturday hours:** You were paid for 16 hours at $33.85, which is $541.60. I worked out 16 hours at $40.62 was due, which is $649.92. Saturday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.3). This covers 20 and 27 February 2027.\n\nThe $301.27 is $192.95 short on ordinary hours plus $108.32 short on Saturday hours.\n\nYour Sunday hours (11.5 hours at $40.62) and the late-night addition (2 at $2.95) were paid as due.\n\nFor this check I assumed the workplace is in metropolitan Melbourne, only the meal break shown on the roster is unpaid, and you are an adult employee under the Restaurant Industry Award 2020. I did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "c6143c570227d347df01bfe2b1ad14a8",
+          "id": "msgbatch_01DWJ5zyDuSxaZVgkFWVkNBS"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpfj3Tmu2L4fV3CdVx8",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a09a-0bfd-7487-ad64-97a13ff4affd",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:55:28.415394Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.006931",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4336,
+          "output_tokens": 519
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4336,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 519
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4336,
+    "output_tokens": 519,
+    "requests": 1
+  },
+  "user": "main"
+}

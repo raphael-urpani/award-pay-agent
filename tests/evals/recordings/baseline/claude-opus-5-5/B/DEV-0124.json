@@ -1,0 +1,95 @@
+{
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 109896,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 5823,
+      "output_tokens": 1778,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0124",
+  "followed_up": false,
+  "latency_s": 19.511,
+  "model": "claude-opus-5-5",
+  "prompt_version": "a834c2dd93fc",
+  "recorded_on": "2026-12-24",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a5b9-35f5-70e0-9479-33fb0073e685",
+      "duration": "PT19.505886S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-opus-5-5",
+      "model_name": "claude-opus-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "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"
+        },
+        {
+          "citations": null,
+          "content": "{\"verdict\":\"underpaid\",\"expected_gross\":\"771.72\",\"paid_gross\":\"751.37\",\"underpayment\":\"20.35\",\"lines\":[{\"kind\":\"Ordinary hours Mon\u2013Fri (casual, incl. 25% loading) \u2013 Tue 19, Thu 21, Fri 22 Jan\",\"paid_hours\":\"13.75\",\"paid_rate\":\"32.18\",\"paid_amount\":\"442.48\",\"correct_hours\":\"13.75\",\"correct_rate\":\"33.05\",\"correct_amount\":\"454.44\"},{\"kind\":\"Saturday (casual) \u2013 Sat 23 Jan\",\"paid_hours\":\"3.50\",\"paid_rate\":\"38.61\",\"paid_amount\":\"135.14\",\"correct_hours\":\"3.50\",\"correct_rate\":\"39.66\",\"correct_amount\":\"138.81\"},{\"kind\":\"Sunday (casual) \u2013 Sun 24 Jan\",\"paid_hours\":\"4.50\",\"paid_rate\":\"38.61\",\"paid_amount\":\"173.75\",\"correct_hours\":\"4.50\",\"correct_rate\":\"39.66\",\"correct_amount\":\"178.47\"}],\"cant_check_reasons\":[],\"missing_information\":[],\"explanation\":\"Your payslip says you are a casual at Level 1, but you were paid at the Introductory level rates. These are $25.74 base, $6.44 loading, and $38.61 for Saturday and Sunday. Level 1 is either food and beverage attendant grade 1 or kitchen attendant grade 1. Both have the same rates in the 1 July 2026 pay guide, and those rates apply to this January 2027 pay period.\\n\\nUnder the Restaurant Industry Award 2020, a Level 1 casual must get these minimum rates:\\n- $33.05 an hour for Monday to Friday work. This is the minimum wage under clause 18 plus the 25% casual loading under clause 11.\\n- $39.66 an hour for Saturday and for Sunday, under the weekend penalty rates in clause 29.\\n\\nYour roster shows the following work:\\n- 13.75 weekday hours: Tuesday 10:00\u201316:45 less a 30-minute meal break (6.25 hours), Thursday 4.5 hours and Friday 3 hours.\\n- 3.5 hours on Saturday.\\n- 4.5 hours on Sunday.\\n\\nNone of these hours fall between 10 pm and 6 am. Every shift is at least the 2-hour casual minimum, and there were no public holidays.\\n\\nYour minimum pay works out as:\\n- Weekdays: 13.75 \u00d7 $33.05 = $454.44\\n- Saturday: 3.5 \u00d7 $39.66 = $138.81\\n- Sunday: 4.5 \u00d7 $39.66 = $178.47\\n- Total: $771.72\\n\\nYour payslip shows gross pay of $751.37. That means you were underpaid by $20.35 for this week, because the wrong (lower) classification rates were used. You may want to ask your employer to correct this and to check other pay periods.\"}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiKhrM86Cv6vqBQqAXU9K",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-24T01:45:08.343964Z",
+      "run_id": "01a2a5b9-35f5-70e0-9479-33fa2ef909e2",
+      "state": "complete",
+      "timestamp": "2026-12-24T01:45:14.025255Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 109896,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.0808312",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 109896,
+          "input_tokens": 5823,
+          "output_tokens": 1778,
+          "thinking_tokens": 786
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 115719,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 786,
+        "output_tokens": 1778
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "b63ae1f2bc01",
+  "unanswered": false,
+  "unanswered_reason": null,
+  "usage": {
+    "cache_read_tokens": 109896,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 5823,
+    "output_tokens": 1778,
+    "requests": 1
+  },
+  "variant": "B"
+}

@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 2065,
+      "output_tokens": 328,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0049",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "8b518a432222",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "16c085fc1945",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a069-5fdc-736e-b2c6-4fb5cc1801c7",
+      "duration": "PT3.00208S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 6 to 12 July 2026, and it was at least the award minimum. The expected gross pay is $446.82 and the gross pay you were paid is $446.82.\n\nYou worked three shifts, on 7, 8 and 9 July 2026, totalling 16.5 ordinary hours. All of them fell on weekdays and were paid at $27.08 an hour, which is the minimum hourly rate for a Level 2 part-time adult employee (cl. 18.1 and Schedule B.1.1). That comes to $446.82, matching what you were paid.\n\nYou told me that your first full pay period starts from 6 July 2026, and I used that date.\n\nI made a few assumptions:\n- Your workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid. On 7 July that was 3:00 pm to 3:30 pm.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nI did not check rostering rules or overtime.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHkaoWVF93s35NkpoKi3",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T00:59:50.109737Z",
+      "run_id": "01a2a069-5fdc-736e-b2c6-4fb4f2f8ff7f",
+      "state": "complete",
+      "timestamp": "2026-12-23T00:59:53.111733Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.00741",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2065,
+          "output_tokens": 328
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 2065,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 328
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "f84b16e3ea7a",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 2065,
+    "output_tokens": 328,
+    "requests": 1
+  },
+  "user": "scripted"
+}

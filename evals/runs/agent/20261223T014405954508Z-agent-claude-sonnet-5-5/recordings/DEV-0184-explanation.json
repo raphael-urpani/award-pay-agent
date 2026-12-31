@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3375,
+      "output_tokens": 426,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0184",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "d219a0f21950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09a-0bf5-702e-8c80-4b2e15809c09",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 10 to 23 August 2026 and found you were underpaid by $4.42.\n\nThe shortfall is on the early-morning addition. I worked out that 1 early-morning addition was due at $4.42, which is $4.42 in total, but nothing was paid for it. That's because Monday to Friday work between midnight and 6 am earns an extra amount for each hour or part of an hour (cl. 24.2). It relates to your shift on 10 August 2026, which ran from 7:15 pm to 1:00 am. The whole $4.42 shortfall is on the early-morning addition.\n\nThe other lines matched what I worked out was due:\n- Ordinary hours: 16.5 hours at $32.18, which is $530.97.\n- Sunday hours: 4.25 hours at $38.61, which is $164.09.\n- Late-night addition: 4 at $2.95, which is $11.80.\n\nThe expected gross is $711.28, and the paid gross was $706.86.\n\nI assumed the workplace is in metropolitan Melbourne, that only the meal break shown on the roster is unpaid, and that you are an adult employee under the Restaurant Industry Award 2020. I didn't check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "e46cd603b51008d4ffc486b5cc49b33f",
+          "id": "msgbatch_01DWJ5zyDuSxaZVgkFWVkNBS"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpfizyut8oymPxZrgyb",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a09a-0bf5-702e-8c80-4b2d50601ae6",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:55:28.412040Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005505",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3375,
+          "output_tokens": 426
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3375,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 426
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3375,
+    "output_tokens": 426,
+    "requests": 1
+  },
+  "user": "main"
+}

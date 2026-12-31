@@ -1,0 +1,197 @@
+{
+  "answer": {
+    "expected_gross": "479.41",
+    "expected_payslip": {
+      "classification": "casual Introductory",
+      "employee_code": "EMP-0175",
+      "employer_code": "ER-03",
+      "gross": "479.41",
+      "lines": [
+        {
+          "amount": "125.48",
+          "count": null,
+          "kind": "saturday",
+          "minutes": 195,
+          "rate": "38.61"
+        },
+        {
+          "amount": "353.93",
+          "count": null,
+          "kind": "public_holiday",
+          "minutes": 330,
+          "rate": "64.35"
+        }
+      ],
+      "pay_date": "2027-03-17",
+      "period_end": "2027-03-14",
+      "period_start": "2027-03-08"
+    },
+    "expected_verdict": "underpaid",
+    "paid_gross": "283.17",
+    "planted_errors": [
+      {
+        "dollar_effect": "19.30",
+        "error_type": "hours_underpaid",
+        "payslip_lines": [
+          "saturday"
+        ],
+        "shift_ids": [
+          "DEV-0175-S02"
+        ]
+      },
+      {
+        "dollar_effect": "176.94",
+        "error_type": "public_holiday_as_ordinary",
+        "payslip_lines": [
+          "ordinary",
+          "public_holiday"
+        ],
+        "shift_ids": [
+          "DEV-0175-S01"
+        ]
+      }
+    ],
+    "shifts": [
+      {
+        "additions": [],
+        "expected_pay": "353.93",
+        "pay_lines": [
+          {
+            "amount": "353.925",
+            "day_kind": "public_holiday",
+            "hours": "5.5",
+            "minutes": 330,
+            "rate": "64.35",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "public_holiday",
+              "employment_group": "casual",
+              "hourly": "64.35",
+              "level": "Introductory",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Public holiday",
+              "penalty_fixed_id": "5098",
+              "percent": "250",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0175-S01",
+        "status": "calculate"
+      },
+      {
+        "additions": [],
+        "expected_pay": "125.48",
+        "pay_lines": [
+          {
+            "amount": "125.4825",
+            "day_kind": "saturday",
+            "hours": "3.25",
+            "minutes": 195,
+            "rate": "38.61",
+            "rate_source": {
+              "clause": "B.1.3",
+              "day_kind": "saturday",
+              "employment_group": "casual",
+              "hourly": "38.61",
+              "level": "Introductory",
+              "operative_from": "2026-07-01",
+              "operative_to": null,
+              "penalty_description": "Saturday",
+              "penalty_fixed_id": "5095",
+              "percent": "150",
+              "version_number": "8"
+            }
+          }
+        ],
+        "reasons": [],
+        "shift_id": "DEV-0175-S02",
+        "status": "calculate"
+      }
+    ],
+    "underpayment": "196.24"
+  },
+  "case_id": "DEV-0175",
+  "employee": {
+    "code": "EMP-0175",
+    "employment_type": "casual",
+    "level": "Introductory"
+  },
+  "employer": {
+    "code": "ER-03",
+    "name": "Synthetic Restaurant 03"
+  },
+  "meta": {
+    "generator_version": "0.2.0",
+    "holidays_file": "data/processed/victorian_public_holidays_2019_2028.ics",
+    "rates_files": [
+      "data/mapd_api/ma000119_penalty_rates_2026.csv",
+      "data/mapd_api/ma000119_additions_2026.csv"
+    ],
+    "seed": 20261218,
+    "tags": [
+      "employment_type:casual",
+      "error:hours_underpaid",
+      "error:public_holiday_as_ordinary",
+      "frequency:weekly",
+      "has_public_holiday",
+      "level:Introductory",
+      "two_errors",
+      "verdict:underpaid"
+    ]
+  },
+  "pay_period": {
+    "end": "2027-03-14",
+    "first_full_pay_period_start": null,
+    "frequency": "weekly",
+    "pay_date": "2027-03-17",
+    "start": "2027-03-08"
+  },
+  "payslip": {
+    "classification": "casual Introductory",
+    "employee_code": "EMP-0175",
+    "employer_code": "ER-03",
+    "gross": "283.17",
+    "lines": [
+      {
+        "amount": "176.99",
+        "count": null,
+        "kind": "ordinary",
+        "minutes": 330,
+        "rate": "32.18"
+      },
+      {
+        "amount": "106.18",
+        "count": null,
+        "kind": "saturday",
+        "minutes": 165,
+        "rate": "38.61"
+      }
+    ],
+    "pay_date": "2027-03-17",
+    "period_end": "2027-03-14",
+    "period_start": "2027-03-08"
+  },
+  "roster": {
+    "shifts": [
+      {
+        "date": "2027-03-08",
+        "finish": "14:45:00",
+        "meal_break_end": "10:30:00",
+        "meal_break_start": "10:00:00",
+        "shift_id": "DEV-0175-S01",
+        "start": "08:45:00"
+      },
+      {
+        "date": "2027-03-13",
+        "finish": "19:45:00",
+        "meal_break_end": null,
+        "meal_break_start": null,
+        "shift_id": "DEV-0175-S02",
+        "start": "16:30:00"
+      }
+    ]
+  }
+}

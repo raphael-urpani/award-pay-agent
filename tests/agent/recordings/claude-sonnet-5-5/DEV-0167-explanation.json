@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 3905,
+      "output_tokens": 636,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0167",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "601f547c3b43",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09a-0bea-74c9-9131-dce2b5a9bd5d",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 11 to 24 January 2027 against the Restaurant Industry Award 2020 (Level 4, part-time). You were underpaid by $136.19. I worked out $1630.78 was due, and your paid gross was $1494.59.\n\nOrdinary hours: you were paid for 40 hours at $29.45 ($1178.00), but 32 hours were due at $29.45 ($942.40). Ordinary hours are paid at the minimum hourly rate for your classification (cl. 18.1, Schedule B.1.1).\n\nSaturday hours: you were paid for 6.5 hours at $36.81 ($239.27), but 14.5 hours were due at $36.81 ($533.75). Saturday work is paid at 125% of the minimum hourly rate (cl. 24.2, Schedule B.1.1).\n\nSunday hours: you were paid for 1.75 hours at $44.18 ($77.32), but 3.5 hours were due at $44.18 ($154.63). Sunday work is paid at 150% of the minimum hourly rate (cl. 24.2, Schedule B.1.1).\n\n8 hours of the 14.5 hours worked on Saturdays (16 January 2027 and 23 January 2027) were paid as ordinary hours at $29.45 an hour instead of $36.81.\n\nYou were due $294.48 for those hours but were paid $235.60 for them as ordinary hours, and you were also due $77.31 more for Sunday hours, so you are $136.19 short ($294.48 \u2212 $235.60 + $77.31 = $136.19).\n\nI assumed the following:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "718ddea0e6f9a182e05496bc83395f81",
+          "id": "msgbatch_01DWJ5zyDuSxaZVgkFWVkNBS"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpfj2iUvPpeVeFPqMrW",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a09a-0bea-74c9-9131-dce15b6e1b2b",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:55:28.406940Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.007085",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3905,
+          "output_tokens": 636
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3905,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 636
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 3905,
+    "output_tokens": 636,
+    "requests": 1
+  },
+  "user": "main"
+}

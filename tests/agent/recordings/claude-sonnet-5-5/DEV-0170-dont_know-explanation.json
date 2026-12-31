@@ -1,0 +1,87 @@
+{
+  "attempts": 1,
+  "batch": false,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 1267,
+      "output_tokens": 249,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0170",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "6844d4b78fa8",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09f-cc6a-7676-bfe8-95a34a1ede9c",
+      "duration": "PT2.633878S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I can't finish checking this pay yet. Your payslip for 22 March 2027 to 28 March 2027 shows a paid gross of $548.89, and I checked it as a casual employee at Level 4. I need to confirm one detail first: the payslip doesn't show the rate on the \"Public holiday hours\" line.\n\nUntil I know that rate, I can't say whether the pay is right or wrong.\n\nIf you can tell me the rate on the \"Public holiday hours\" line, I can finish the check.\n\nI made these assumptions:\n- The workplace is in metropolitan Melbourne.\n- Only the meal break shown on the roster is unpaid.\n- Rostering rules and overtime are not checked.\n- You are an adult employee under the Restaurant Industry Award 2020.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHq7i97Ximz4qL8Scnbx",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-23T01:59:16.844726Z",
+      "run_id": "01a2a09f-cc6a-7676-bfe8-95a2dc78b679",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:59:19.478582Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.005024",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1267,
+          "output_tokens": 249
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 1267,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 249
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 1267,
+    "output_tokens": 249,
+    "requests": 1
+  },
+  "user": "dont-know"
+}

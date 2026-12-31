@@ -1,0 +1,92 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "calls": [
+    {
+      "cache_read_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_write_5m_tokens": 0,
+      "input_tokens": 4686,
+      "output_tokens": 508,
+      "requests": 1
+    }
+  ],
+  "case_id": "DEV-0162",
+  "failures": [],
+  "fallback_used": false,
+  "input_hash": "93a876011213",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "095ec2129a8c",
+  "recorded_on": "2026-12-23",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a2a09a-0be6-715d-ad5a-63c037ac288a",
+      "duration": null,
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-sonnet-5-5",
+      "model_name": "claude-sonnet-5-5",
+      "parts": [
+        {
+          "citations": null,
+          "content": "I checked your pay for 31 August to 13 September 2026 against the Restaurant Industry Award 2020 (Level 4, full-time). You were underpaid by $58.88. The pay was $2,419.37, and I worked out $2,478.25 was due.\n\nThe problem is Saturday work. 8 hours of the 15.5 hours worked on Saturdays (5 September 2026 and 12 September 2026) were paid as ordinary hours at $29.45 an hour instead of $36.81.\n\n- **Ordinary hours:** you were paid for 60.75 hours at $29.45, which is $1,789.09. Only 52.75 hours were due at that rate, which is $1,553.49 (cl. 18.1, B.1.1).\n- **Saturday hours:** you were paid for 7.5 hours at $36.81, which is $276.08. 15.5 hours were due at $36.81, which is $570.56. Saturday work is paid at 125% of the minimum hourly rate (cl. 24.2, B.1.1).\n\nYou were due $294.48 for those hours but were paid $235.60 for them as ordinary hours, so you are $58.88 short ($294.48 \u2212 $235.60 = $58.88).\n\nYour Sunday hours and late-night additions matched what was due.\n\nI assumed the workplace is in metropolitan Melbourne, that only the meal break shown on the roster is unpaid, and that you are an adult employee. I did not check rostering rules or overtime.\n\nIf you want to follow up the difference, the Fair Work Ombudsman can help.",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "batch": {
+          "custom_id": "c06a08807c1c3bdf06dfec529a3c6a79",
+          "id": "msgbatch_01DWJ5zyDuSxaZVgkFWVkNBS"
+        },
+        "finish_reason": "end_turn",
+        "processing": "batch"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiHpfj4Swk9GNoERgDNQP",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": null,
+      "run_id": "01a2a09a-0be6-715d-ad5a-63bf6fbfe8b4",
+      "state": "complete",
+      "timestamp": "2026-12-23T01:55:28.404239Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.007226",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4686,
+          "output_tokens": 508
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 4686,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 0,
+        "output_tokens": 508
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "3ae03e183fbf",
+  "source": "llm",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_1h_tokens": 0,
+    "cache_write_5m_tokens": 0,
+    "input_tokens": 4686,
+    "output_tokens": 508,
+    "requests": 1
+  },
+  "user": "main"
+}

@@ -1,0 +1,78 @@
+{
+  "case_id": "DEV-0099",
+  "document": "roster",
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2202e1b315ac",
+  "responses": [
+    {
+      "canonical_system": null,
+      "conversation_id": "01a28e5a-87e7-77c9-950c-79044d75d646",
+      "duration": "PT5.607134S",
+      "failed_attempts": null,
+      "finish_reason": "stop",
+      "history_digest": null,
+      "kind": "response",
+      "metadata": null,
+      "model_id": "anthropic:claude-haiku-5-5",
+      "model_name": "claude-haiku-5-5",
+      "parts": [
+        {
+          "content": "",
+          "id": null,
+          "part_kind": "thinking",
+          "provider_details": null,
+          "provider_name": "anthropic",
+          "signature": "CAQSzwsKEAgkGAI4AUIIdGhpbmtpbmcSDF5lAg4/lEu+2GXkGhoMSQT+JAYC6f1Hx7V9IjCa/sOCFeJGEqwwPjhjezfU79Bt/5n3geZNk5z7G61viObAO80lIM4afSQVT4v2UE8q7ArJedccGj080sOjAP3UphdGEyipR0SJr++IJy4hvQt4b8M5a6cdCxah6qsuLGpywP3mSeOmugZ5tmkDpgeWuzjDAS3oPnj68GIJ0jybf2DZKCIG9g9jkfdXGR8Lo9nRww0vgK6YqfvjjV9z1aGQcW4WoYJp2V4g391sBVNhpcbFk01fE0jWjdkutgkMihOMMTZ9qvgRIZ9AqWOQiC+Qc4PaHW8yNX7ejHYO4sZPimTMsbLM4f82BW/oq3Xz5s1VcV+f05oawnrZql8+pKno5ho0Z5gWCb0dtH90fxjX9UJHW0AkiGXhxdmwy9/vsMXr/wjxwvMZpWtMquzdUhTVnHF2CSI55lFdGVH0rXNiwXm/RrimGBG9KvsPh7QjirReaucJ5/RuS9YuvGfcgCukJhvOiVG5C7nI2pM9ut9tan3VkMzxhOb4RTcQB6uhwQFyW+s5F8DLh4UJs+3h+kMFq7lAiV7HFStRbdBif6lNUw6E52pUHKmlWTF4QS9DEynvl+IUi+GwIf5aWNPdGVrifaM7jg6Mw5bKfJ7ohJnzJ1iVWipUD8pjKw1E7mcJ6BxkLUoUGF2/nUIl+EOEj2kExbyKX+85XOWhCz5vPEjky16GZCotYMAaw2OeRdliW6dkKlGbbAH4na0kL182KTDMQTPOfR7d0GDcrsbvnr2Bj1J3ZwqqNLxv7xNS6tm35ujuvJD5RxDfFINP0CPq6qqaJMe6Vm+xnyYHpt5xE+W03m6HzdxLSPP+5g0lQeNXZOHid0P8yMmBPrzBLpt0H1jQqxdddI9Qlu8Ae1DEGUuB1c6+Td8cqEcCdtnBQqjP9cf/q1mrHEt6oevC7zUxVtEHJmzGZCjn47t7weIwQ4+66VF/F0bW7y17Km6NLxlH1RkVZdzRL0iMCDBqA/maPo4QeXZRSrIzV0cMlfkQ7YwLWy13SOb1aG7YIbezIaZiSLC8t+QrARlR2VZ+DUYcxKVDGcfcs9UM9/cXeTmc9tm4xw/lYimC8/JDOhQqXQ3W+/tqgobLyuAEWqnXwDX3hT2y7xnU3LL+m4KUsChiMkor6R/DJuV+PBV8poXKCH4HZaVOPwAmvYe1+18TCbyfHwv/KOqswZC/9fJ5ZtdF2OZoXJFsumj3xo7eAIZQEMnEZPwMykhPUv/tHZUqtiODcLuz3uFoNKVP3b8c9RQIOE7+CWWfxtr1rOO9z/WdRl4QZjneEevgyg8YEKWApvmefuWDLO5Z10mjHizwIBlXlKfUbmI3EbSVFdWJ6BpgaykKsv+wwadDuEB+s3G+5fM8Se8Nhv15dWTMQMRcH8Z0JgUIkR4OZb7mUfmtLByMe3s8zIpohr0IHBjY0/D2WfNBdaoxnuBaduR+hUE+sEo3svbOlG3RiVvuRUfGfmJmUr3HldL8tfyw4maJ9tEOfiXfsisv/SQfD4GUrUQ3peNj9F+5VGETIUDfiDv0/LEr38Y0pY2nNNEqF9IzekLcU+Yljhmhd7CMnxmZdfraFKVUNlXNMP6i6+7gMlxCmPuNVC+5PJe/CTnKmLu1tDmoBXYLUarTF+FAf7e+rhIAS23p8pLBBI7MU56iQuI6psLoKZCnvKlz5LP7+YI+pnVfjLqsWkbuZCqweCEIe8eEIUjZKgNOCwJhQUzeIXd4npgqj3g9RhDX9hsK4q4P6FnH0Usu+NvX1QfshXUoXkGPKhZuBTm+3+yrIeBqqjrtVKlcR/isaM1pfEYjyCFOusPG6BhUoUTe8fWeLOQ1noy4ujPWArLePplMB4nMeJL9qrNvm68KQ/SIQn34V5ie31pTtUv3zyRiuqtemhPzFaS0bW2XG41ISA/b4F8U9Aq95wDFRPaTdRgB"
+        },
+        {
+          "citations": null,
+          "content": "{\"employee_code\":{\"status\":\"read\",\"text\":\"EMP-0099\"},\"classification\":{\"status\":\"read\",\"text\":\"Part-time \u2013 L1\"},\"period_start\":{\"status\":\"read\",\"text\":\"04/01/2027\"},\"period_end\":{\"status\":\"read\",\"text\":\"17/01/2027\"},\"shifts\":[{\"date\":{\"status\":\"read\",\"text\":\"06/01/2027\"},\"start\":{\"status\":\"read\",\"text\":\"1845\"},\"finish\":{\"status\":\"read\",\"text\":\"2215\"},\"meal_break_start\":{\"status\":\"not_shown\"},\"meal_break_end\":{\"status\":\"not_shown\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"08/01/2027\"},\"start\":{\"status\":\"read\",\"text\":\"1300\"},\"finish\":{\"status\":\"read\",\"text\":\"1915\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"1730\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"1800\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"10/01/2027\"},\"start\":{\"status\":\"read\",\"text\":\"0700\"},\"finish\":{\"status\":\"read\",\"text\":\"1315\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"0945\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"1015\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"12/01/2027\"},\"start\":{\"status\":\"read\",\"text\":\"0945\"},\"finish\":{\"status\":\"read\",\"text\":\"1915\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"1400\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"1430\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"13/01/2027\"},\"start\":{\"status\":\"read\",\"text\":\"0630\"},\"finish\":{\"status\":\"read\",\"text\":\"1215\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"0815\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"0845\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"15/01/2027\"},\"start\":{\"status\":\"read\",\"text\":\"0645\"},\"finish\":{\"status\":\"read\",\"text\":\"1645\"},\"meal_break_start\":{\"status\":\"read\",\"text\":\"1115\"},\"meal_break_end\":{\"status\":\"read\",\"text\":\"1145\"},\"hours_shown\":{\"status\":\"not_shown\"}},{\"date\":{\"status\":\"read\",\"text\":\"16/01/2027\"},\"start\":{\"status\":\"read\",\"text\":\"0830\"},\"finish\":{\"status\":\"read\",\"text\":\"1230\"},\"meal_break_start\":{\"status\":\"not_shown\"},\"meal_break_end\":{\"status\":\"not_shown\"},\"hours_shown\":{\"status\":\"not_shown\"}}]}",
+          "id": null,
+          "part_kind": "text",
+          "provider_details": null,
+          "provider_name": null
+        }
+      ],
+      "pricing_provider": null,
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_name": "anthropic",
+      "provider_response_id": "msg_011CiB7Y7hxaKpueTFDJCPcG",
+      "provider_url": "https://api.anthropic.com",
+      "request_timestamp": "2026-12-19T12:50:27.438165Z",
+      "run_id": "01a28e5a-87e7-77c9-950c-7903bd12c1d4",
+      "state": "complete",
+      "timestamp": "2026-12-19T12:50:28.735677Z",
+      "usage": {
+        "audio_seconds": 0.0,
+        "cache_audio_read_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_1h_tokens": 0,
+        "cache_write_tokens": 0,
+        "cost": "0.000958",
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3170,
+          "output_tokens": 1282,
+          "thinking_tokens": 350
+        },
+        "input_audio_tokens": 0,
+        "input_tokens": 3170,
+        "output_audio_tokens": 0,
+        "output_reasoning_tokens": 350,
+        "output_tokens": 1282
+      },
+      "workspace_ref": null
+    }
+  ],
+  "schema_version": "8f8107679aa3",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3170,
+    "output_tokens": 1282,
+    "requests": 1
+  }
+}
