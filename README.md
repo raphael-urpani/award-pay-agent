@@ -10,8 +10,9 @@ penalty or total is ever calculated by the model.
 It is not legal advice. For an official answer, use the Fair Work Ombudsman's
 [Pay and Conditions Tool](https://calculate.fairwork.gov.au).
 
-**Live app:** the link is added once it is deployed. Demo mode is open to
-anyone and makes no API calls; live mode needs an access code.
+**Live app:** [award-pay-agent.streamlit.app](https://award-pay-agent.streamlit.app/).
+Demo mode is open to anyone and makes no API calls; live mode needs an access
+code.
 
 ![The demo page](docs/screenshots/01-demo-page.png)
 
