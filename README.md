@@ -15,7 +15,7 @@ checks the pay against the Restaurant Industry Award 2020, line by line.
 <table>
 <tr>
 <td align="center" width="33%"><h2>50/50</h2>held-out verdicts right,<br>every underpayment amount exact</td>
-<td align="center" width="33%"><h2>0 vs 79</h2>numbers with no source in its explanations,<br>against baseline B (Opus 5.5)</td>
+<td align="center" width="33%"><h2>0 vs 79</h2>numbers with no source:<br>this agent vs baseline B</td>
 <td align="center" width="33%"><h2>~$0.04</h2>a check, end to end<br>($0.043 on the held-out set)</td>
 </tr>
 </table>
@@ -27,18 +27,23 @@ open to anyone and makes no API calls; live mode needs an access code.
 ## Architecture
 
 ```mermaid
-flowchart LR
-    D["Payslip and roster<br/>PDF, scan or photo"] --> E["Extraction<br/>Claude Sonnet 5.5"]
-    E --> C["Checks C1–C8"]
-    C -- "gap or mismatch" --> Q["Question to the user<br/>(up to 3 rounds)"]
-    Q --> C
-    C -- "all clear" --> R["Rules engine<br/>award rates from the MAPD"]
-    R --> V["Verdict"]
-    V --> X["Explanation<br/>Claude Sonnet 5.5"]
-    X --> G["Grounding check"]
-    G -- "rejected twice" --> T["Template"]
-    G -- "passes" --> O["Result"]
-    T --> O
+flowchart TB
+    subgraph read ["1. Read"]
+        direction LR
+        D["Payslip and roster<br/>PDF, scan or photo"] --> E["Extraction<br/>Claude Sonnet 5.5"]
+        E --> C["Checks C1–C8"]
+        C -- "gap or mismatch" --> Q["Question to the user<br/>up to 3 rounds"]
+        Q -- "answer" --> C
+    end
+    subgraph decide ["2. Check and explain"]
+        direction LR
+        R["Rules engine<br/>award rates"] --> V["Verdict"]
+        V --> X["Explanation<br/>Claude Sonnet 5.5"]
+        X --> G["Grounding check"]
+        G -- "passes" --> O["Result"]
+        G -- "rejected twice" --> T["Template"] --> O
+    end
+    C -- "all clear" --> R
     classDef ai fill:#E5F26B,stroke:#0B0B0C,color:#0B0B0C
     classDef code fill:#1E1E22,stroke:#A6A6AD,color:#F4F4EF
     class E,X ai
