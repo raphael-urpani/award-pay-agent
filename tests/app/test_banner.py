@@ -1,5 +1,7 @@
 """The README banner and GitHub social preview (rendered locally, no network)."""
 
+import itertools
+
 from PIL import Image, ImageChops
 
 from award_agent.app import banner
@@ -114,3 +116,24 @@ def test_the_architecture_stays_inside_the_margin():
     )
     w, h = banner.ARCH_SIZE
     assert box[0] >= 24 and box[2] <= w - 24 and box[1] >= 16 and box[3] <= h - 16
+
+
+def _points_along(polyline, step=1.0):
+    for (x0, y0), (x1, y1) in itertools.pairwise(polyline):
+        n = max(1, int(max(abs(x1 - x0), abs(y1 - y0)) / step))
+        for i in range(n + 1):
+            yield x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n
+
+
+def test_no_connector_crosses_a_heading():
+    drawn = {}
+    banner.render_architecture(record=drawn)
+    assert len(drawn["headings"]) == 2 and len(drawn["connectors"]) >= 10
+    pad = 6
+    for text, (x0, y0, x1, y1) in drawn["headings"].items():
+        for line in drawn["connectors"]:
+            for x, y in _points_along(line):
+                assert not (x0 - pad <= x <= x1 + pad and y0 - pad <= y <= y1 + pad), (
+                    text,
+                    line,
+                )

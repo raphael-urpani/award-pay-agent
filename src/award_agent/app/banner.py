@@ -184,10 +184,24 @@ def _label(draw, xy, text, font, *, anchor="mm"):
     draw.text(xy, text, font=font, fill=LIME, anchor=anchor)
 
 
-def render_architecture() -> Image.Image:
+def render_architecture(record: dict | None = None) -> Image.Image:
+    """The pipeline image. If given, `record` receives the heading text boxes
+    and every connector's polyline (for the layout tests)."""
     width, height = ARCH_SIZE
     img = _background(width, height)
     draw = ImageDraw.Draw(img)
+    drawn = record if record is not None else {}
+    drawn["headings"], drawn["connectors"] = {}, []
+    real_arrow = _arrow
+
+    def _arrow_rec(d, points, **kw):
+        drawn["connectors"].append(list(points))
+        real_arrow(d, points, **kw)
+
+    def heading(xy, text):
+        draw.text(xy, text, font=panel_font, fill=TEXT)
+        drawn["headings"][text] = draw.textbbox(xy, text, font=panel_font)
+
     px = ARCH_TEXT_PX
     fonts = {
         "title": _font("body", px["title"], 650),
@@ -212,7 +226,7 @@ def render_architecture() -> Image.Image:
     draw.rounded_rectangle(
         (40, 76, width - 40, 320), 22, fill=PANEL, outline=(0x2C, 0x2C, 0x32), width=2
     )
-    draw.text((64, 92), "1. Read", font=panel_font, fill=TEXT)
+    heading((64, 92), "1. Read")
     nw, nh, y = 220, 130, 150
     xs = [64, 324, 584, 1004]
     for name, x0 in zip(ARCH_ROWS["1. Read"], xs, strict=True):
@@ -225,13 +239,15 @@ def render_architecture() -> Image.Image:
         outline=(0x2C, 0x2C, 0x32),
         width=2,
     )
-    draw.text((64, 416), "2. Check and explain", font=panel_font, fill=TEXT)
     y2 = 474
     widths2 = (200, 160, 220, 220, 170)
     x0 = 64
     for name, w in zip(ARCH_ROWS["2. Check and explain"], widths2, strict=True):
         boxes[name] = (x0, y2, x0 + w, y2 + nh)
         x0 += w + 42
+    # Right of where the "all clear" arrow comes in, so no line crosses it.
+    entry = (boxes["Rules engine"][0] + boxes["Rules engine"][2]) / 2
+    heading((entry + 36, 416), "2. Check and explain")
     g = boxes["Grounding check"]
     boxes["Template"] = (g[0], y2 + nh + 50, g[2], y2 + nh + 50 + 84)
     # The template node is shorter: title and subtitle on one line each.
@@ -248,34 +264,34 @@ def render_architecture() -> Image.Image:
 
     gap = 4
     for a, b in (("Documents", "Extraction"), ("Extraction", "Checks")):
-        _arrow(
+        _arrow_rec(
             draw, [(mid_r(a)[0] + gap, mid_r(a)[1]), (mid_l(b)[0] - gap, mid_l(b)[1])]
         )
     c, q = boxes["Checks"], boxes["Question"]
-    _arrow(draw, [(c[2] + gap, c[1] + 40), (q[0] - gap, q[1] + 40)])
+    _arrow_rec(draw, [(c[2] + gap, c[1] + 40), (q[0] - gap, q[1] + 40)])
     _label(draw, ((c[2] + q[0]) / 2, c[1] + 18), "gap or mismatch", label_font)
-    _arrow(draw, [(q[0] - gap, q[3] - 40), (c[2] + gap, c[3] - 40)])
+    _arrow_rec(draw, [(q[0] - gap, q[3] - 40), (c[2] + gap, c[3] - 40)])
     _label(draw, ((c[2] + q[0]) / 2, c[3] - 12), "answer", label_font)
     # All clear: from the checks down to the rules engine.
     r = boxes["Rules engine"]
     cx, rx = (c[0] + c[2]) / 2, (r[0] + r[2]) / 2
-    _arrow(draw, [(cx, c[3] + gap), (cx, 360), (rx, 360), (rx, r[1] - gap)])
+    _arrow_rec(draw, [(cx, c[3] + gap), (cx, 360), (rx, 360), (rx, r[1] - gap)])
     _label(draw, (cx + 14, 340), "all clear", label_font, anchor="lm")
     row2 = ARCH_ROWS["2. Check and explain"]
     for a, b in itertools.pairwise(row2):
-        _arrow(
+        _arrow_rec(
             draw, [(mid_r(a)[0] + gap, mid_r(a)[1]), (mid_l(b)[0] - gap, mid_l(b)[1])]
         )
     g, res = boxes["Grounding check"], boxes["Result"]
     _label(draw, ((g[2] + res[0]) / 2, g[1] - 18), "passes", label_font)
     t = boxes["Template"]
     gx = (g[0] + g[2]) / 2
-    _arrow(draw, [(gx, g[3] + gap), (gx, t[1] - gap)])
+    _arrow_rec(draw, [(gx, g[3] + gap), (gx, t[1] - gap)])
     _label(
         draw, (gx - 14, (g[3] + t[1]) / 2), "rejected twice", label_font, anchor="rm"
     )
     rcx, ty = (res[0] + res[2]) / 2, (t[1] + t[3]) / 2
-    _arrow(draw, [(t[2] + gap, ty), (rcx, ty), (rcx, res[3] + gap)])
+    _arrow_rec(draw, [(t[2] + gap, ty), (rcx, ty), (rcx, res[3] + gap)])
     return img
 
 
